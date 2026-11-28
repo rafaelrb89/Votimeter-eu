@@ -20,7 +20,7 @@ ECO18,economic,eco_trade,-1,0
 ECO19,economic,eco_trade,-1,1
 ECO20,economic,eco_trade,1,0
 SOC01,social,soc_values,-1,1
-SOC02,social,soc_values,1,0
+SOC02,social,soc_values,-1,0
 SOC03,social,soc_values,-1,0
 SOC04,social,soc_values,1,0
 SOC05,social,soc_values,1,0
