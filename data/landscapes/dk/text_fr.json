@@ -9,7 +9,7 @@
   "entity_label": "Parti",
   "leader_label": "Dirigeant(e)(s) (réf. 2025)",
   "hashtags": "Votimeter,Denmark",
-  "hemicycle_note": "Sièges au parlement (Folketing) après les élections de 2022, disposés de gauche à droite. Approximatif. 179 membres.",
+  "hemicycle_note": "Sièges au parlement (Folketing) après les élections de mars 2026, disposés de gauche à droite. 179 membres. Autres : 4 sièges du Borgernes Parti (pas encore inclus dans le test) et 4 sièges du Groenland et des îles Féroé.",
   "unaffiliated_label": "Autres",
   "parties": {
     "EL": {
@@ -29,7 +29,7 @@
       "spectrum": "Gauche",
       "ideologies": "Écologie politique, Socialisme démocratique, Proeuropéisme",
       "priorities": "Action climatique, État-providence, Éducation",
-      "description": "Parti populaire socialiste, vert et de gauche, premier parti danois aux européennes de 2024, qui allie État-providence, climat et soutien ferme à l'Ukraine.",
+      "description": "Parti populaire socialiste, vert et de gauche, premier parti danois aux européennes de 2024, qui allie État-providence, climat et soutien ferme à l'Ukraine ; au gouvernement avec les sociaux-démocrates depuis juin 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Green%20Left%20%28Denmark%29"
     },
     "ALT": {
@@ -59,7 +59,7 @@
       "spectrum": "Centre",
       "ideologies": "Libéralisme social, Proeuropéisme",
       "priorities": "Éducation, Action climatique, Approfondir l'intégration européenne",
-      "description": "Parti social-libéral, proeuropéen et libéral sur l'immigration.",
+      "description": "Parti social-libéral, proeuropéen et libéral sur l'immigration ; au gouvernement avec les sociaux-démocrates depuis juin 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Danish%20Social%20Liberal%20Party"
     },
     "Volt": {
@@ -79,7 +79,7 @@
       "spectrum": "Centre",
       "ideologies": "Centrisme, Libéralisme, Proeuropéisme",
       "priorities": "Compétitivité et croissance, État-providence, Approfondir l'intégration européenne",
-      "description": "Parti centriste de l'ancien Premier ministre Lars Løkke Rasmussen, membre du gouvernement transpartisan depuis 2022.",
+      "description": "Parti centriste de l'ancien Premier ministre Lars Løkke Rasmussen, au gouvernement depuis 2022.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Moderates%20%28Denmark%29"
     },
     "V": {
@@ -89,7 +89,7 @@
       "spectrum": "Centre droit",
       "ideologies": "Libéralisme, Libéralisme économique, Libéralisme agrarien",
       "priorities": "Compétitivité et croissance, Agriculteurs et monde rural, Défense et soutien à l'Ukraine",
-      "description": "Parti libéral, force traditionnelle du centre droit, au gouvernement avec les sociaux-démocrates depuis 2022.",
+      "description": "Parti libéral, force traditionnelle du centre droit, au gouvernement avec les sociaux-démocrates de 2022 à 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Venstre%20%28Denmark%29"
     },
     "K": {

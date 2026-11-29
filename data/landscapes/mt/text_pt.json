@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimeter,Malta",
-  "hemicycle_note": "Lugares no parlamento (Kamra tad-Deputati) após as eleições de 2022, dispostos da esquerda para a direita. Aproximado. 79 deputados. Os partidos sem lugares estão incluídos por terem resultados relevantes nas sondagens.",
+  "hemicycle_note": "Lugares na Câmara dos Representantes (Kamra tad-Deputati) após as eleições de maio de 2026, dispostos da esquerda para a direita. 79 deputados, incluindo lugares acrescentados para garantir a proporcionalidade e o equilíbrio de género. A ADPD não tem lugares.",
   "unaffiliated_label": "Outros",
   "parties": {
     "ADPD": {
@@ -29,7 +29,7 @@
       "spectrum": "Centro-esquerda",
       "ideologies": "Social-democracia, Centrismo",
       "priorities": "Estado social, Competitividade e crescimento, Custo de vida",
-      "description": "Partido Trabalhista do primeiro-ministro Robert Abela, no poder desde 2013; legalizou o canábis para uso pessoal em 2021.",
+      "description": "Partido Trabalhista do primeiro-ministro Robert Abela, no poder desde 2013; legalizou o canábis para uso pessoal em 2021. Conquistou um quarto mandato inédito em maio de 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Labour%20Party%20%28Malta%29"
     },
     "Volt": {

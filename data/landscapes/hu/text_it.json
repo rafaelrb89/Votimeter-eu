@@ -9,7 +9,7 @@
   "entity_label": "Partito",
   "leader_label": "Leader (rif. 2025)",
   "hashtags": "Votimeter,Hungary",
-  "hemicycle_note": "Seggi in parlamento (Országgyűlés) dopo le elezioni del 2022, disposti da sinistra a destra. Dati approssimativi. 199 membri. Un'elezione più recente non è ancora riflessa in questi seggi; l'elenco include i partiti forti nei sondaggi attuali. I partiti senza seggi sono inclusi perché rilevanti nei sondaggi.",
+  "hemicycle_note": "Seggi all'Assemblea nazionale (Országgyűlés) dopo le elezioni di aprile 2026, disposti da sinistra a destra. 199 membri. DK, Momentum e MKKP non hanno seggi.",
   "unaffiliated_label": "Altri",
   "parties": {
     "DK": {
@@ -59,7 +59,7 @@
       "spectrum": "Centrodestra",
       "ideologies": "Conservatorismo liberale, Democrazia cristiana, Europeismo",
       "priorities": "Lotta alla corruzione, Stato di diritto, Sanità pubblica, Maggiore integrazione europea",
-      "description": "Partito Rispetto e Libertà di Péter Magyar, ex esponente di Fidesz; è diventato il principale sfidante di Viktor Orbán prima del voto del 2026, contro la corruzione e per i fondi UE.",
+      "description": "Partito Rispetto e Libertà di Péter Magyar, ex esponente di Fidesz. Con una campagna contro la corruzione e per lo sblocco dei fondi UE, ha conquistato una maggioranza di due terzi nell'aprile 2026, chiudendo 16 anni di governo Orbán; Magyar è primo ministro.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Tisza%20Party"
     },
     "Fidesz–KDNP": {
@@ -69,7 +69,7 @@
       "spectrum": "Destra-estrema destra",
       "ideologies": "Conservatorismo nazionale, Populismo di destra, Euroscetticismo moderato, Sovranismo",
       "priorities": "Sovranità nazionale, Valori della famiglia tradizionale, Ridurre l'immigrazione, Diplomazia con la Russia, niente armi",
-      "description": "L'alleanza nazional-conservatrice di Viktor Orbán, al potere dal 2010; definisce l'Ungheria una «democrazia illiberale», si scontra con l'UE sullo Stato di diritto e rifiuta gli aiuti militari all'Ucraina.",
+      "description": "L'alleanza nazional-conservatrice di Viktor Orbán, al potere dal 2010 al 2026; definiva l'Ungheria una 'democrazia illiberale', si è scontrata con l'UE sullo Stato di diritto e si è opposta agli aiuti militari all'Ucraina. Ha perso le elezioni dell'aprile 2026 contro Tisza ed è ora all'opposizione.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Fidesz"
     },
     "Mi Hazánk": {
