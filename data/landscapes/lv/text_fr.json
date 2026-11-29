@@ -9,7 +9,7 @@
   "entity_label": "Parti",
   "leader_label": "Dirigeant(e)(s) (réf. 2025)",
   "hashtags": "Votimeter,Latvia",
-  "hemicycle_note": "Sièges au parlement (Saeima) après les élections de 2022, disposés de gauche à droite. Approximatif. 100 membres.",
+  "hemicycle_note": "Sièges au parlement (Saeima) après les élections d'octobre 2026, disposés de gauche à droite. 100 membres. Les 15 sièges sous Autres appartiennent à Pouvoir souverain/Alliance des jeunes Lettons, une nouvelle liste prorusse pas encore incluse dans le test. ZZS et Stabilitātei! n'ont pas de siège.",
   "unaffiliated_label": "Autres",
   "parties": {
     "Prog": {
@@ -19,7 +19,7 @@
       "spectrum": "Centre gauche",
       "ideologies": "Social-démocratie, Progressisme, Proeuropéisme",
       "priorities": "État-providence, Éducation, Défense et soutien à l'Ukraine",
-      "description": "Les Progressistes, parti social-démocrate et libéral sur les questions de société, au gouvernement depuis 2023.",
+      "description": "Les Progressistes, parti social-démocrate et socialement libéral, au gouvernement de 2023 à 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=The%20Progressives%20%28Latvia%29"
     },
     "Volt": {
@@ -34,12 +34,12 @@
     },
     "JV": {
       "name": "Jaunā Vienotība",
-      "leader": "Evika Siliņa (Premier ministre)",
+      "leader": "Evika Siliņa (ancienne Première ministre)",
       "founded": "2021",
       "spectrum": "Centre droit",
       "ideologies": "Conservatisme libéral, Proeuropéisme, Atlantisme",
       "priorities": "Défense et soutien à l'Ukraine, Approfondir l'intégration européenne, Discipline budgétaire",
-      "description": "Nouvelle Unité de la Première ministre Evika Siliņa, proeuropéenne et axée sur la sécurité.",
+      "description": "Nouvelle Unité de l'ancienne Première ministre Evika Siliņa, pro-européenne et axée sur la sécurité ; son gouvernement est tombé en mai 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=New%20Unity"
     },
     "ZZS": {
@@ -49,17 +49,17 @@
       "spectrum": "Centre",
       "ideologies": "Agrarisme, Conservatisme",
       "priorities": "Agriculteurs et monde rural, Régions et services ruraux, Retraites et personnes âgées",
-      "description": "Union des Verts et des Paysans, alliance agrarienne centriste membre de la coalition au pouvoir.",
+      "description": "Union des Verts et des Paysans, alliance agrarienne centriste ; sans siège depuis les élections d'octobre 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Union%20of%20Greens%20and%20Farmers"
     },
     "AS": {
       "name": "Apvienotais saraksts",
-      "leader": "",
+      "leader": "Andris Kulbergs (Premier ministre)",
       "founded": "2022",
       "spectrum": "Centre droit",
       "ideologies": "Conservatisme, Conservatisme libéral",
       "priorities": "Discipline budgétaire, Régions et services ruraux, Sécurité et ordre public",
-      "description": "Liste unie, alliance conservatrice bâtie autour d'élus régionaux.",
+      "description": "Liste unie, alliance conservatrice bâtie autour d'élus régionaux. Son chef Andris Kulbergs est devenu Premier ministre en mai 2026, et elle a obtenu 41 sièges sur 100 en octobre 2026, le meilleur résultat d'une seule liste depuis 1991 ; elle gouverne avec l'Alliance nationale.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=United%20List%20%28Latvia%29"
     },
     "NA": {
@@ -69,7 +69,7 @@
       "spectrum": "Droite",
       "ideologies": "Conservatisme national, Nationalisme",
       "priorities": "Langue et culture nationales, Identité nationale, Défense et soutien à l'Ukraine",
-      "description": "Alliance nationale, parti national-conservateur axé sur la langue et l'identité lettones.",
+      "description": "Alliance nationale, parti national-conservateur centré sur la langue et l'identité lettones ; partenaire minoritaire du gouvernement Kulbergs.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=National%20Alliance%20%28Latvia%29"
     },
     "Stabilitātei!": {
@@ -79,7 +79,7 @@
       "spectrum": "Droite",
       "ideologies": "Populisme, Intérêts de la minorité russophone",
       "priorities": "Pouvoir d'achat, Droits de la minorité nationale, Diplomatie avec la Russie, pas de livraisons d'armes",
-      "description": "Pour la stabilité !, parti populiste apprécié des électeurs russophones, critique de la politique économique du gouvernement.",
+      "description": "Pour la stabilité !, parti populiste apprécié des russophones, critique de la politique économique du gouvernement ; sans siège depuis les élections d'octobre 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=For%20Stability%21"
     },
     "LPV": {
