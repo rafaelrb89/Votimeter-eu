@@ -9,7 +9,7 @@
   "entity_label": "Party",
   "leader_label": "Leader(s) (as of 2025)",
   "hashtags": "Votimeter,Latvia",
-  "hemicycle_note": "Seats in the parliament (Saeima) after the October 2026 election, arranged left to right. 100 members. The 15 seats under Other belong to Sovereign Power/Alliance of Young Latvians, a new pro-Russian list not yet included in the test. ZZS and Stabilitātei! have no seats.",
+  "hemicycle_note": "Seats in the parliament (Saeima) after the October 2026 election, arranged left to right. 100 members. ZZS and Stabilitātei! have no seats.",
   "unaffiliated_label": "Other",
   "parties": {
     "Prog": {
@@ -91,6 +91,16 @@
       "priorities": "Traditional family values, Cost of living, National sovereignty",
       "description": "Latvia First, a right-wing populist party of businessman Ainārs Šlesers.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Latvia%20First"
+    },
+    "SV/AJ": {
+      "name": "Suverēnā vara / Apvienība Jaunlatvieši",
+      "leader": "Jūlija Stepaņenko (Chair)",
+      "founded": "2026 (joint list)",
+      "spectrum": "Right",
+      "ideologies": "Right-wing populism, Russian-speaking minority interests, Social conservatism",
+      "priorities": "National sovereignty, Diplomacy with Russia, no arms deliveries, Cost of living, Traditional values",
+      "description": "Joint list of Sovereign Power and the Alliance of Young Latvians, popular with Russian-speaking voters. It came third in October 2026 with 15 seats, calling for an end to support for Ukraine, lower defence spending, no tax rises for five years and a review of Latvia's place in supranational organisations.",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Sovereign%20Power%20(Latvia)"
     }
   }
 }

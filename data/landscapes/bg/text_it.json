@@ -9,7 +9,7 @@
   "entity_label": "Partito",
   "leader_label": "Leader (rif. 2025)",
   "hashtags": "Votimeter,Bulgaria",
-  "hemicycle_note": "Seggi in parlamento (Narodno sabranie) dopo le elezioni del 2024, disposti da sinistra a destra. Dati approssimativi. 240 membri. Un'elezione più recente non è ancora riflessa in questi seggi; l'elenco include i partiti forti nei sondaggi attuali.",
+  "hemicycle_note": "Seggi all'Assemblea nazionale (Narodno sabranie) dopo le elezioni di aprile 2026, disposti da sinistra a destra. 240 membri. BSP, ITN e MECh non hanno seggi.",
   "unaffiliated_label": "Altri",
   "parties": {
     "BSP": {
@@ -19,8 +19,18 @@
       "spectrum": "Centrosinistra",
       "ideologies": "Socialdemocrazia, Conservatorismo sociale",
       "priorities": "Pensioni e anziani, Costo della vita, Servizi pubblici",
-      "description": "Erede del Partito comunista; socialmente conservatore per un partito socialista europeo e storicamente vicino alla Russia.",
+      "description": "Erede del Partito comunista; socialmente conservatore per un partito socialista europeo e storicamente vicino alla Russia. Non ha seggi dopo le elezioni dell'aprile 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Bulgarian%20Socialist%20Party"
+    },
+    "PB": {
+      "name": "Progressive Bulgaria",
+      "leader": "Rumen Radev (Primo ministro)",
+      "founded": "2026",
+      "spectrum": "Centro-sinistra",
+      "ideologies": "Populismo di sinistra, Lotta alla corruzione, Sovranismo",
+      "priorities": "Lotta alla corruzione, Riforma della giustizia, Costo della vita, Diplomazia con la Russia, niente armi",
+      "description": "Partito dell'ex presidente Rumen Radev, fondato nel 2026. Ha conquistato la maggioranza assoluta nell'aprile 2026, la prima di un solo partito dal 1997, promettendo di smantellare il modello oligarchico e sostituire il consiglio giudiziario; si oppone all'invio di armi all'Ucraina e vuole rapporti pragmatici con la Russia.",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Progressive%20Bulgaria"
     },
     "PP–DB": {
       "name": "We Continue the Change – Democratic Bulgaria",
@@ -69,7 +79,7 @@
       "spectrum": "Destra",
       "ideologies": "Populismo, Conservatorismo",
       "priorities": "Lotta alla corruzione, Riforma democratica",
-      "description": "Partito populista fondato dal conduttore e cantante Slavi Trifonov, contro l'establishment politico.",
+      "description": "Partito populista fondato dal conduttore e cantante Slavi Trifonov, contro l'establishment politico. Non ha seggi dopo le elezioni dell'aprile 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=There%20Is%20Such%20a%20People"
     },
     "MECh": {
@@ -79,7 +89,7 @@
       "spectrum": "Destra",
       "ideologies": "Conservatorismo, Populismo",
       "priorities": "Lotta alla corruzione, Riforma della giustizia, Sicurezza e ordine pubblico",
-      "description": "Partito anticorruzione entrato per la prima volta in parlamento nel 2024.",
+      "description": "Partito anticorruzione entrato per la prima volta in parlamento nel 2024. Non ha seggi dopo le elezioni dell'aprile 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Morality%2C%20Unity%2C%20Honour"
     },
     "Vazrazhdane": {

@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimeter,Latvia",
-  "hemicycle_note": "Lugares no parlamento (Saeima) após as eleições de outubro de 2026, dispostos da esquerda para a direita. 100 deputados. Os 15 lugares em Outros pertencem à lista Poder Soberano/Aliança dos Jovens Letões, nova e pró-russa, ainda não incluída no teste. A ZZS e o Stabilitātei! não têm lugares.",
+  "hemicycle_note": "Lugares no parlamento (Saeima) após as eleições de outubro de 2026, dispostos da esquerda para a direita. 100 deputados. A ZZS e o Stabilitātei! não têm lugares.",
   "unaffiliated_label": "Outros",
   "parties": {
     "Prog": {
@@ -91,6 +91,16 @@
       "priorities": "Valores da família tradicional, Custo de vida, Soberania nacional",
       "description": "Letónia Primeiro, partido populista de direita do empresário Ainārs Šlesers.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Latvia%20First"
+    },
+    "SV/AJ": {
+      "name": "Suverēnā vara / Apvienība Jaunlatvieši",
+      "leader": "Jūlija Stepaņenko (Presidente)",
+      "founded": "2026 (joint list)",
+      "spectrum": "Direita",
+      "ideologies": "Populismo de direita, Interesses da minoria russófona, Conservadorismo social",
+      "priorities": "Soberania nacional, Diplomacia com a Rússia, sem envio de armas, Custo de vida, Valores tradicionais",
+      "description": "Lista conjunta do Poder Soberano e da Aliança dos Jovens Letões, popular entre os eleitores russófonos. Ficou em terceiro em outubro de 2026, com 15 lugares, defendendo o fim do apoio à Ucrânia, menos despesa com defesa, nenhum aumento de impostos durante cinco anos e a revisão do lugar da Letónia nas organizações supranacionais.",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Sovereign%20Power%20(Latvia)"
     }
   }
 }

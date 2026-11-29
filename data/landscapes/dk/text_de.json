@@ -9,7 +9,7 @@
   "entity_label": "Partei",
   "leader_label": "Vorsitz (Stand 2025)",
   "hashtags": "Votimeter,Denmark",
-  "hemicycle_note": "Sitze im Parlament (Folketing) nach der Wahl im März 2026, von links nach rechts angeordnet. 179 Abgeordnete. Sonstige: 4 Sitze der Borgernes Parti (noch nicht im Test) und 4 Sitze aus Grönland und von den Färöern.",
+  "hemicycle_note": "Sitze im Parlament (Folketing) nach der Wahl im März 2026, von links nach rechts angeordnet. 179 Abgeordnete. Sonstige: 4 Sitze aus Grönland und von den Färöern.",
   "unaffiliated_label": "Sonstige",
   "parties": {
     "EL": {
@@ -131,6 +131,16 @@
       "priorities": "Weniger Einwanderung, Sozialstaat, Nationale Identität",
       "description": "Dänische Volkspartei, nationalistisch und einwanderungskritisch, die Sozialleistungen für Ältere mit Euroskepsis verbindet.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Danish%20People%27s%20Party"
+    },
+    "BP": {
+      "name": "Borgernes Parti",
+      "leader": "Lars Boje Mathiesen (Vorsitz)",
+      "founded": "2024",
+      "spectrum": "Rechts",
+      "ideologies": "Rechtspopulismus, Nationalkonservatismus, Libertarismus",
+      "priorities": "Begrenzung der Zuwanderung, Niedrigere Steuern, Weniger Bürokratie, Autofahrer",
+      "description": "Bürgerpartei, 2024 von Lars Boje Mathiesen nach seinem Austritt aus den Neuen Bürgerlichen gegründet. Sie zog im März 2026 mit vier Sitzen ins Parlament ein und verbindet einen harten Kurs bei Zuwanderung und Islam mit weniger Steuern und Abgaben, weniger Bürokratie und Politik für Autofahrer.",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Citizens%27%20Party%20(Denmark)"
     }
   }
 }

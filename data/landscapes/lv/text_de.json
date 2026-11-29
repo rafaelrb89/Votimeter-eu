@@ -9,7 +9,7 @@
   "entity_label": "Partei",
   "leader_label": "Vorsitz (Stand 2025)",
   "hashtags": "Votimeter,Latvia",
-  "hemicycle_note": "Sitze im Parlament (Saeima) nach der Wahl im Oktober 2026, von links nach rechts angeordnet. 100 Abgeordnete. Die 15 Sitze unter Sonstige gehören Souveräne Macht/Bündnis der Jungen Letten, einer neuen prorussischen Liste, die noch nicht im Test enthalten ist. ZZS und Stabilitātei! haben keine Sitze.",
+  "hemicycle_note": "Sitze im Parlament (Saeima) nach der Wahl im Oktober 2026, von links nach rechts angeordnet. 100 Abgeordnete. ZZS und Stabilitātei! haben keine Sitze.",
   "unaffiliated_label": "Sonstige",
   "parties": {
     "Prog": {
@@ -91,6 +91,16 @@
       "priorities": "Traditionelle Familienwerte, Lebenshaltungskosten, Nationale Souveränität",
       "description": "Lettland zuerst, eine rechtspopulistische Partei des Unternehmers Ainārs Šlesers.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Latvia%20First"
+    },
+    "SV/AJ": {
+      "name": "Suverēnā vara / Apvienība Jaunlatvieši",
+      "leader": "Jūlija Stepaņenko (Vorsitz)",
+      "founded": "2026 (joint list)",
+      "spectrum": "Rechts",
+      "ideologies": "Rechtspopulismus, Interessen der russischsprachigen Minderheit, Sozialkonservatismus",
+      "priorities": "Nationale Souveränität, Diplomatie mit Russland, keine Waffenlieferungen, Lebenshaltungskosten, Traditionelle Werte",
+      "description": "Gemeinsame Liste von Souveräne Macht und dem Bündnis der Jungen Letten, beliebt bei russischsprachigen Wählern. Im Oktober 2026 wurde sie mit 15 Sitzen Dritte; sie fordert ein Ende der Unterstützung für die Ukraine, geringere Verteidigungsausgaben, fünf Jahre ohne Steuererhöhungen und eine Überprüfung der Rolle Lettlands in supranationalen Organisationen.",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Sovereign%20Power%20(Latvia)"
     }
   }
 }

@@ -9,7 +9,7 @@
   "entity_label": "Parti",
   "leader_label": "Dirigeant(e)(s) (réf. 2025)",
   "hashtags": "Votimeter,Denmark",
-  "hemicycle_note": "Sièges au parlement (Folketing) après les élections de mars 2026, disposés de gauche à droite. 179 membres. Autres : 4 sièges du Borgernes Parti (pas encore inclus dans le test) et 4 sièges du Groenland et des îles Féroé.",
+  "hemicycle_note": "Sièges au parlement (Folketing) après les élections de mars 2026, disposés de gauche à droite. 179 membres. Autres : 4 sièges du Groenland et des îles Féroé.",
   "unaffiliated_label": "Autres",
   "parties": {
     "EL": {
@@ -131,6 +131,16 @@
       "priorities": "Réduire l'immigration, État-providence, Identité nationale",
       "description": "Parti populaire danois, nationaliste et anti-immigration, qui allie protection sociale des aînés et euroscepticisme.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Danish%20People%27s%20Party"
+    },
+    "BP": {
+      "name": "Borgernes Parti",
+      "leader": "Lars Boje Mathiesen (président(e))",
+      "founded": "2024",
+      "spectrum": "Droite",
+      "ideologies": "Populisme de droite, National-conservatisme, Libertarianisme",
+      "priorities": "Contrôle de l'immigration, Baisse des impôts, Moins de bureaucratie, Automobilistes",
+      "description": "Parti des citoyens, fondé en 2024 par Lars Boje Mathiesen après son départ de la Nouvelle Droite. Entré au parlement en mars 2026 avec quatre sièges, il allie une ligne dure sur l'immigration et l'islam à moins d'impôts et de taxes, moins de bureaucratie et la défense des automobilistes.",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Citizens%27%20Party%20(Denmark)"
     }
   }
 }
