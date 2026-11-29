@@ -4,7 +4,7 @@
   "intro": "confrontarlo con i partiti politici portoghesi nel 2025",
   "results_title": "Accordo con i partiti portoghesi",
   "included_label": "Partiti inclusi",
-  "inclusion_note": "Il test include i partiti che hanno ottenuto più di 7.000 voti alle elezioni legislative del 2024 (il numero minimo di firme per fondare un partito in Portogallo).",
+  "inclusion_note": "Il test include i principali partiti nazionali del Portogallo: quelli rappresentati all'Assemblea della Repubblica e quelli con un seguito nazionale significativo. Le posizioni sono stime del gruppo e possono essere riviste.",
   "details_title": "Scopri di più sui partiti",
   "entity_label": "Partito/Coalizione",
   "leader_label": "Leader (rif. aprile 2025)",
@@ -111,17 +111,6 @@
       "program_url": "https://adn.com.pt/programa-eleitoral/",
       "wiki_url": "https://pt.wikipedia.org/wiki/Alternativa_Democr%C3%A1tica_Nacional"
     },
-    "RIR": {
-      "name": "Reagire-Includere-Riciclare",
-      "leader": "Márcia Henriques (presidente)",
-      "founded": "2019",
-      "spectrum": "Centro",
-      "ideologies": "Centrismo, Umanesimo, Riformismo, Decentramento, Ecologia",
-      "priorities": "Riforma di politica e giustizia, Trasparenza, Lotta alla corruzione",
-      "description": "Si presenta come alternativa ai grandi partiti, puntando sulla riforma della giustizia e del sistema politico per più trasparenza; moderato negli altri ambiti.",
-      "program_url": "https://partido-rir.pt/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Reagir_Incluir_Reciclar"
-    },
     "JPP": {
       "name": "Insieme per il Popolo",
       "leader": "Lina Pereira (presidente), Élvio Sousa (segretario generale)",
@@ -132,28 +121,6 @@
       "description": "Partito radicato a Madeira che difende gli interessi della regione e una maggiore autonomia, con posizioni pragmatiche e centriste.",
       "program_url": "https://juntospelopovo.pt/",
       "wiki_url": "https://pt.wikipedia.org/wiki/Juntos_pelo_Povo"
-    },
-    "Nova Direita": {
-      "name": "Nuova Destra",
-      "leader": "Ossanda Liber (presidente)",
-      "founded": "2023",
-      "spectrum": "Destra",
-      "ideologies": "Conservatorismo cristiano, Contrarietà all'immigrazione, Liberalismo economico, Nazionalismo",
-      "priorities": "Meno immigrazione, Meno tasse, Sicurezza, Famiglia tradizionale, Controllo del debito",
-      "description": "Partito fondato da fuoriusciti del CDS-PP; conservatore sui costumi e liberale in economia.",
-      "program_url": "https://novadireita.pt/legislativas-2025/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Nova_Direita_(Portugal)"
-    },
-    "PCTP/MRPP": {
-      "name": "Partito Comunista dei Lavoratori Portoghesi",
-      "leader": "Direzione collettiva",
-      "founded": "1970 (MRPP), 1976 (PCTP/MRPP)",
-      "spectrum": "Estrema sinistra",
-      "ideologies": "Comunismo, Marxismo-leninismo, Maoismo",
-      "priorities": "Rivoluzione socialista, Dittatura del proletariato, Antimperialismo",
-      "description": "Partito maoista con un classico discorso rivoluzionario a favore della nazionalizzazione dei mezzi di produzione.",
-      "program_url": "https://www.pctpmrpp.com/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Partido_Comunista_dos_Trabalhadores_Portugueses"
     },
     "Volt": {
       "name": "Volt Portogallo",
