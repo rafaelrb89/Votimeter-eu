@@ -138,5 +138,6 @@
   "sub_pol_checks_desc": "Des institutions qui limitent le pouvoir ou des dirigeants forts qui décident vite.",
   "sub_pol_liberties_desc": "Les droits individuels et la liberté d'expression ou l'ordre et la sanction.",
   "sub_pol_world_desc": "Agir avec des alliés et des organisations internationales ou rester à l'écart des affaires du monde.",
-  "sub_pol_sovereignty_desc": "Approfondir l'intégration européenne et internationale ou garder les décisions au niveau national."
+  "sub_pol_sovereignty_desc": "Approfondir l'intégration européenne et internationale ou garder les décisions au niveau national.",
+  "web_privacy": "**Confidentialité :** Votimeter n'utilise ni cookies, ni outils d'analyse, ni pistage. Vos réponses restent uniquement dans votre navigateur et ne sont jamais envoyées nulle part."
 }

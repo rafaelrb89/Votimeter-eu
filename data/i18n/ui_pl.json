@@ -138,5 +138,6 @@
   "sub_pol_checks_desc": "Instytucje ograniczające władzę czy silni przywódcy, którzy szybko decydują.",
   "sub_pol_liberties_desc": "Prawa jednostki i wolność słowa czy porządek i kara.",
   "sub_pol_world_desc": "Współpraca z sojusznikami i organizacjami międzynarodowymi czy trzymanie się z dala od spraw świata.",
-  "sub_pol_sovereignty_desc": "Głębsza integracja europejska i międzynarodowa czy decyzje na poziomie krajowym."
+  "sub_pol_sovereignty_desc": "Głębsza integracja europejska i międzynarodowa czy decyzje na poziomie krajowym.",
+  "web_privacy": "**Prywatność:** Votimeter nie używa plików cookie, narzędzi analitycznych ani śledzenia. Twoje odpowiedzi są przechowywane tylko w Twojej przeglądarce i nigdzie nie są wysyłane."
 }

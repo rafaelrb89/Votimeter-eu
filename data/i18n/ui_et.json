@@ -138,5 +138,6 @@
   "sub_pol_checks_desc": "Võimu piiravad institutsioonid või tugevad kiiresti otsustavad juhid.",
   "sub_pol_liberties_desc": "Inimõigused ja sõnavabadus või kord ja karistus.",
   "sub_pol_world_desc": "Koostöö liitlaste ja rahvusvaheliste organisatsioonidega või maailmaasjadest eemale hoidmine.",
-  "sub_pol_sovereignty_desc": "Sügavam Euroopa ja rahvusvaheline lõimumine või otsuste hoidmine riigi tasandil."
+  "sub_pol_sovereignty_desc": "Sügavam Euroopa ja rahvusvaheline lõimumine või otsuste hoidmine riigi tasandil.",
+  "web_privacy": "**Privaatsus:** Votimeter ei kasuta küpsiseid, analüütikat ega jälgimist. Sinu vastused salvestatakse ainult sinu enda brauserisse ja neid ei saadeta kuhugi."
 }

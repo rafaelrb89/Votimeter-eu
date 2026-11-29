@@ -236,7 +236,8 @@
       <p class="small">${md(lt("inclusion_note"))}</p>
       <p class="small">${md(t("positions_note", { contact: "ribeirobarbosarafael@gmail.com" }))}</p>
       <p class="small">${md(t("affinity_note"))}</p>
-      <p class="small">${md(t("details_disclaimer"))}</p>`;
+      <p class="small">${md(t("details_disclaimer"))}</p>
+      <p class="small">${md(t("web_privacy"))}</p>`;
   }
 
   function render() {
