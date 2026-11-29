@@ -9,7 +9,7 @@
   "entity_label": "Partito",
   "leader_label": "Leader (rif. 2025)",
   "hashtags": "Votimeter,Malta",
-  "hemicycle_note": "Seggi in parlamento (Kamra tad-Deputati) dopo le elezioni del 2022, disposti da sinistra a destra. Dati approssimativi. 79 membri. I partiti senza seggi sono inclusi perché rilevanti nei sondaggi.",
+  "hemicycle_note": "Seggi alla Camera dei rappresentanti (Kamra tad-Deputati) dopo le elezioni di maggio 2026, disposti da sinistra a destra. 79 membri, compresi i seggi aggiunti per garantire proporzionalità ed equilibrio di genere. ADPD non ha seggi.",
   "unaffiliated_label": "Altri",
   "parties": {
     "ADPD": {
@@ -29,7 +29,7 @@
       "spectrum": "Centrosinistra",
       "ideologies": "Socialdemocrazia, Centrismo",
       "priorities": "Stato sociale, Competitività e crescita, Costo della vita",
-      "description": "Partito Laburista del premier Robert Abela, al potere dal 2013; nel 2021 ha legalizzato la cannabis per uso personale.",
+      "description": "Partito Laburista del premier Robert Abela, al potere dal 2013; nel 2021 ha legalizzato la cannabis per uso personale. Ha conquistato un record quarto mandato nel maggio 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Labour%20Party%20%28Malta%29"
     },
     "Volt": {
