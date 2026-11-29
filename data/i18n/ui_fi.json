@@ -138,5 +138,6 @@
   "sub_pol_checks_desc": "Valtaa rajoittavat instituutiot vai vahvat, nopeasti päättävät johtajat.",
   "sub_pol_liberties_desc": "Yksilön oikeudet ja sananvapaus vai järjestys ja rangaistukset.",
   "sub_pol_world_desc": "Yhteistyö liittolaisten ja kansainvälisten järjestöjen kanssa vai pysyminen erossa maailmanpolitiikasta.",
-  "sub_pol_sovereignty_desc": "Syvempi eurooppalainen ja kansainvälinen yhdentyminen vai päätösvallan pitäminen kansallisella tasolla."
+  "sub_pol_sovereignty_desc": "Syvempi eurooppalainen ja kansainvälinen yhdentyminen vai päätösvallan pitäminen kansallisella tasolla.",
+  "web_privacy": "**Tietosuoja:** Votimeter ei käytä evästeitä, analytiikkaa eikä seurantaa. Vastauksesi tallentuvat vain omaan selaimeesi, eikä niitä lähetetä minnekään."
 }

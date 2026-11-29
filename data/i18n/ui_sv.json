@@ -138,5 +138,6 @@
   "sub_pol_checks_desc": "Institutioner som begränsar makten eller starka ledare som beslutar snabbt.",
   "sub_pol_liberties_desc": "Individens rättigheter och yttrandefrihet eller ordning och straff.",
   "sub_pol_world_desc": "Att samarbeta med allierade och internationella organisationer eller hålla sig utanför världspolitiken.",
-  "sub_pol_sovereignty_desc": "Att fördjupa den europeiska och internationella integrationen eller behålla besluten på nationell nivå."
+  "sub_pol_sovereignty_desc": "Att fördjupa den europeiska och internationella integrationen eller behålla besluten på nationell nivå.",
+  "web_privacy": "**Integritet:** Votimeter använder inga kakor, ingen analys och ingen spårning. Dina svar sparas bara i din egen webbläsare och skickas aldrig någonstans."
 }

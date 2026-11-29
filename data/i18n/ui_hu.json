@@ -138,5 +138,6 @@
   "sub_pol_checks_desc": "A hatalmat korlátozó intézmények vagy gyorsan döntő erős vezetők.",
   "sub_pol_liberties_desc": "Egyéni jogok és szólásszabadság vagy rend és büntetés.",
   "sub_pol_world_desc": "Együttműködés szövetségesekkel és nemzetközi szervezetekkel vagy távolmaradás a világ ügyeitől.",
-  "sub_pol_sovereignty_desc": "Mélyebb európai és nemzetközi integráció vagy a döntések nemzeti szinten tartása."
+  "sub_pol_sovereignty_desc": "Mélyebb európai és nemzetközi integráció vagy a döntések nemzeti szinten tartása.",
+  "web_privacy": "**Adatvédelem:** a Votimeter nem használ sütiket, elemzőeszközöket vagy követést. A válaszai csak a saját böngészőjében tárolódnak, és sehová sem kerülnek elküldésre."
 }

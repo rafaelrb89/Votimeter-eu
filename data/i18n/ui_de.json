@@ -138,5 +138,6 @@
   "sub_pol_checks_desc": "Institutionen, die Macht begrenzen, oder starke Führung, die schnell entscheidet.",
   "sub_pol_liberties_desc": "Grundrechte und Meinungsfreiheit oder Ordnung und Strafe.",
   "sub_pol_world_desc": "Mit Verbündeten und internationalen Organisationen handeln oder sich aus der Weltpolitik heraushalten.",
-  "sub_pol_sovereignty_desc": "Die europäische und internationale Integration vertiefen oder Entscheidungen auf nationaler Ebene halten."
+  "sub_pol_sovereignty_desc": "Die europäische und internationale Integration vertiefen oder Entscheidungen auf nationaler Ebene halten.",
+  "web_privacy": "**Datenschutz:** Votimeter verwendet keine Cookies, keine Analysewerkzeuge und kein Tracking. Ihre Antworten werden nur in Ihrem eigenen Browser gespeichert und nirgendwohin gesendet."
 }
