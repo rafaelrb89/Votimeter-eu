@@ -581,20 +581,33 @@
     label(t("web_progressive"), P - 14, P + 4, "end", true);
     label(t("web_conservative"), P - 14, P + S - 4, "start", true);
 
+    // The SVG is attached before labels are placed so each label's real width can be measured.
+    container.appendChild(root);
     const placed = [];
-    const overlaps = (b) => placed.some((o) => b.x < o.x + o.w && b.x + b.w > o.x && b.y < o.y + o.h && b.y + b.h > o.y);
+    const overlap = (b) => placed.reduce((sum, o) => {
+      const dx = Math.min(b.x + b.w, o.x + o.w) - Math.max(b.x, o.x);
+      const dy = Math.min(b.y + b.h, o.y + o.h) - Math.max(b.y, o.y);
+      return sum + (dx > 0 && dy > 0 ? dx * dy : 0);
+    }, 0);
     const addLabel = (txt, x, y, cls) => {
-      const w = txt.length * 7.2 + 2, h = 14;
-      const candidates = [[x + 9, y - h / 2], [x - 9 - w, y - h / 2], [x - w / 2, y - 10 - h], [x - w / 2, y + 10]];
-      let box = null;
-      for (const [bx, by] of candidates) {
-        const b = { x: bx, y: by, w, h };
-        if (!overlaps(b) && bx >= 0 && bx + w <= W) { box = b; break; }
-      }
-      box = box || { x: x + 9, y: y - h / 2, w, h };
-      placed.push(box);
-      const el = svg("text", { x: box.x, y: box.y + 11, class: cls }, root);
+      const el = svg("text", { x: 0, y: 0, class: cls }, root);
       el.textContent = txt;
+      let measured = 0;
+      try { measured = el.getComputedTextLength(); } catch (e) { /* not rendered */ }
+      const w = (measured || txt.length * 8) + 4, h = 14;
+      // Right, left, above, below, the four diagonals, then a second lane above and below.
+      const candidates = [
+        [x + 9, y - h / 2], [x - 9 - w, y - h / 2], [x - w / 2, y - 10 - h], [x - w / 2, y + 10],
+        [x + 6, y - 8 - h], [x + 6, y + 8], [x - 6 - w, y - 8 - h], [x - 6 - w, y + 8],
+        [x - w / 2, y - 12 - 2 * h], [x - w / 2, y + 12 + h],
+      ].map(([bx, by]) => ({ x: bx, y: by, w, h }))
+        .filter((b) => b.x >= 0 && b.x + b.w <= W && b.y >= 0 && b.y + b.h <= W);
+      // First candidate that touches nothing; otherwise the one with the least overlap.
+      let box = candidates.find((b) => overlap(b) === 0);
+      if (!box) box = candidates.reduce((best, b) => (overlap(b) < overlap(best) ? b : best), candidates[0] || { x: x + 9, y: y - h / 2, w, h });
+      placed.push(box);
+      el.setAttribute("x", box.x);
+      el.setAttribute("y", box.y + 11);
     };
     for (const p of parties) placed.push({ x: X(p.economic) - 6, y: Y(p.social) - 6, w: 12, h: 12 });
     placed.push({ x: X(you.economic) - 9, y: Y(you.social) - 9, w: 18, h: 18 });
@@ -608,7 +621,6 @@
     svg("path", { d: `M${yx} ${yy - 10} L${yx + 9} ${yy + 6} L${yx - 9} ${yy + 6} Z`, class: "you-mark" }, root);
     addLabel(t("you"), yx + 3, yy, "you-label");
     for (const p of parties) addLabel(p.code, X(p.economic), Y(p.social), "dot-label");
-    container.appendChild(root);
   }
 
   function drawStrip(container, axis, you, parties, label) {
