@@ -9,7 +9,7 @@
   "entity_label": "Party",
   "leader_label": "Leader(s) (as of 2025)",
   "hashtags": "Votimeter,Slovenia",
-  "hemicycle_note": "Seats in the parliament (Državni zbor) after the 2022 election, arranged left to right. Approximate. 90 members. A more recent election is not yet reflected in these seats; the party list includes parties that are strong in current polls. Parties shown without seats are included because they poll strongly.",
+  "hemicycle_note": "Seats in the National Assembly (Državni zbor) after the March 2026 election, arranged left to right. 90 members, including two seats reserved for the Italian and Hungarian minorities (shown as Other). Levica and Vesna ran on a joint list; its 5 seats are shown under Levica.",
   "unaffiliated_label": "Other",
   "parties": {
     "Levica": {
@@ -19,7 +19,7 @@
       "spectrum": "Left",
       "ideologies": "Democratic socialism, Eco-socialism",
       "priorities": "Affordable housing, Public services, Workers' rights and wages",
-      "description": "The Left, a democratic-socialist party in the governing coalition since 2022.",
+      "description": "The Left, a democratic-socialist party, in the governing coalition from 2022 to 2026; it ran on a joint list with Vesna in 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=The%20Left%20%28Slovenia%29"
     },
     "Vesna": {
@@ -39,7 +39,7 @@
       "spectrum": "Centre-left",
       "ideologies": "Social democracy, Pro-Europeanism",
       "priorities": "Welfare state, Pensions and the elderly, Workers' rights and wages",
-      "description": "Social Democrats, in the governing coalition since 2022.",
+      "description": "Social Democrats, in the governing coalition from 2022 to 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Social%20Democrats%20%28Slovenia%29"
     },
     "GS": {
@@ -49,7 +49,7 @@
       "spectrum": "Centre",
       "ideologies": "Social liberalism, Green politics, Pro-Europeanism",
       "priorities": "Climate action, Public healthcare, Rule of law",
-      "description": "Freedom Movement of Robert Golob, a liberal green party that won the 2022 election by a wide margin.",
+      "description": "Freedom Movement of Robert Golob, a liberal green party that won the 2022 election by a wide margin and narrowly came first in March 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Freedom%20Movement%20%28Slovenia%29"
     },
     "Volt": {
@@ -89,7 +89,7 @@
       "spectrum": "Right",
       "ideologies": "National conservatism, Right-wing populism, Anti-immigration",
       "priorities": "Reducing immigration, Security and law and order, National identity",
-      "description": "Slovenian Democratic Party of former prime minister Janez Janša, the largest opposition party; right-wing populist though a member of the EPP.",
+      "description": "Slovenian Democratic Party of former prime minister Janez Janša; right-wing populist though a member of the EPP. A close second in March 2026, one seat behind GS.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Slovenian%20Democratic%20Party"
     },
     "Resni.ca": {

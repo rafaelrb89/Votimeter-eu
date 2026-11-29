@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimeter,Slovenia",
-  "hemicycle_note": "Lugares no parlamento (Državni zbor) após as eleições de 2022, dispostos da esquerda para a direita. Aproximado. 90 deputados. Umas eleições mais recentes ainda não estão refletidas nestes lugares; a lista inclui os partidos fortes nas sondagens atuais. Os partidos sem lugares estão incluídos por terem resultados relevantes nas sondagens.",
+  "hemicycle_note": "Lugares na Assembleia Nacional (Državni zbor) após as eleições de março de 2026, dispostos da esquerda para a direita. 90 deputados, incluindo dois lugares reservados às minorias italiana e húngara (em Outros). A Levica e o Vesna concorreram numa lista conjunta; os seus 5 lugares aparecem na Levica.",
   "unaffiliated_label": "Outros",
   "parties": {
     "Levica": {
@@ -19,7 +19,7 @@
       "spectrum": "Esquerda",
       "ideologies": "Socialismo democrático, Ecossocialismo",
       "priorities": "Habitação acessível, Serviços públicos, Direitos e salários dos trabalhadores",
-      "description": "A Esquerda, partido socialista democrático na coligação de governo desde 2022.",
+      "description": "A Esquerda, partido socialista democrático, na coligação de governo de 2022 a 2026; concorreu em 2026 numa lista conjunta com o Vesna.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=The%20Left%20%28Slovenia%29"
     },
     "Vesna": {
@@ -39,7 +39,7 @@
       "spectrum": "Centro-esquerda",
       "ideologies": "Social-democracia, Europeísmo",
       "priorities": "Estado social, Pensões e idosos, Direitos e salários dos trabalhadores",
-      "description": "Sociais-Democratas, na coligação de governo desde 2022.",
+      "description": "Sociais-Democratas, na coligação de governo de 2022 a 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Social%20Democrats%20%28Slovenia%29"
     },
     "GS": {
@@ -49,7 +49,7 @@
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Ecologismo, Europeísmo",
       "priorities": "Ação climática, Saúde pública, Estado de direito",
-      "description": "Movimento Liberdade de Robert Golob, partido liberal e ecologista que venceu as eleições de 2022 com larga vantagem.",
+      "description": "Movimento Liberdade de Robert Golob, partido liberal e verde que venceu folgadamente as eleições de 2022 e ficou em primeiro, por pouco, em março de 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Freedom%20Movement%20%28Slovenia%29"
     },
     "Volt": {
@@ -89,7 +89,7 @@
       "spectrum": "Direita",
       "ideologies": "Conservadorismo nacional, Populismo de direita, Anti-imigração",
       "priorities": "Reduzir a imigração, Segurança e ordem pública, Identidade nacional",
-      "description": "Partido Democrático Esloveno do ex-primeiro-ministro Janez Janša, maior partido da oposição; populista de direita, embora membro do PPE.",
+      "description": "Partido Democrático Esloveno do ex-primeiro-ministro Janez Janša; populista de direita, embora membro do PPE. Segundo lugar renhido em março de 2026, a um lugar do GS.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Slovenian%20Democratic%20Party"
     },
     "Resni.ca": {
