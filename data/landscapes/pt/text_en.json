@@ -4,7 +4,7 @@
   "intro": "compare it with Portuguese political parties in 2025",
   "results_title": "Agreement with Portuguese Parties",
   "included_label": "Parties included",
-  "inclusion_note": "The test includes the parties that received more than 7,000 votes in the 2024 legislative elections (the minimum number of signatures needed to form a political party in Portugal).",
+  "inclusion_note": "The test includes the main national parties of Portugal: those represented in the Assembly of the Republic and those with a significant national following. Positions are the team's estimates and are open to review.",
   "details_title": "Learn more about the parties",
   "entity_label": "Party/Coalition",
   "leader_label": "Leader(s) (as of April 2025)",
@@ -100,28 +100,6 @@
       "program_url": "https://www.bloco.org/programa",
       "wiki_url": "https://pt.wikipedia.org/wiki/Bloco_de_Esquerda"
     },
-    "ADN": {
-      "name": "National Democratic Alternative",
-      "leader": "Bruno Fialho (President)",
-      "founded": "2015 (as PDR), 2021 (ADN)",
-      "spectrum": "Far-right",
-      "ideologies": "Conservatism, Nationalism, Anti-globalism, Anti-establishment",
-      "priorities": "Fighting corruption, Reducing the State, National sovereignty, Anti-vaccine positions, Opposition to \"global agendas\"",
-      "description": "Formerly the Democratic Republican Party. Conservative and nationalist party, highly critical of the current political system, of the State's role in society, of international organisations and agendas (World Health Organization, climate, etc.) and of scientific consensus.",
-      "program_url": "https://adn.com.pt/programa-eleitoral/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Alternativa_Democr%C3%A1tica_Nacional"
-    },
-    "RIR": {
-      "name": "React-Include-Recycle",
-      "leader": "Márcia Henriques (President)",
-      "founded": "2019",
-      "spectrum": "Centre",
-      "ideologies": "Centrism, Humanism, Reformism, Decentralisation, Ecology",
-      "priorities": "Reform of the political/justice system, Transparency, Fighting corruption",
-      "description": "Presents itself as an alternative to the centre-left and centre-right parties, focusing on reforming the justice and political systems to increase transparency and democratic representation. Generally holds moderate positions in other areas.",
-      "program_url": "https://partido-rir.pt/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Reagir_Incluir_Reciclar"
-    },
     "JPP": {
       "name": "Together for the People",
       "leader": "Lina Pereira (President), Élvio Sousa (Secretary-General)",
@@ -132,28 +110,6 @@
       "description": "Party with a strong base in Madeira, focused on defending the region's interests and fighting for greater autonomy. Holds pragmatic, centrist positions locally.",
       "program_url": "https://juntospelopovo.pt/",
       "wiki_url": "https://pt.wikipedia.org/wiki/Juntos_pelo_Povo"
-    },
-    "Nova Direita": {
-      "name": "New Right",
-      "leader": "Ossanda Liber (President)",
-      "founded": "2023",
-      "spectrum": "Right",
-      "ideologies": "Christian conservatism, Anti-immigration, Economic liberalism, Nationalism",
-      "priorities": "Reducing immigration, Tax cuts, Security, Defence of the traditional family, Public debt control",
-      "description": "Party founded by CDS-PP dissidents. Presents itself as socially conservative and economically liberal, defending right-wing values.",
-      "program_url": "https://novadireita.pt/legislativas-2025/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Nova_Direita_(Portugal)"
-    },
-    "PCTP/MRPP": {
-      "name": "Portuguese Workers' Communist Party",
-      "leader": "Collective leadership",
-      "founded": "1970 (MRPP), 1976 (PCTP/MRPP)",
-      "spectrum": "Far-left",
-      "ideologies": "Communism, Marxism-Leninism, Maoism",
-      "priorities": "Socialist revolution, Dictatorship of the proletariat, Anti-imperialism",
-      "description": "Maoist party that maintains a classic revolutionary discourse advocating the nationalisation of the means of production.",
-      "program_url": "https://www.pctpmrpp.com/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Partido_Comunista_dos_Trabalhadores_Portugueses"
     },
     "Volt": {
       "name": "Volt Portugal",

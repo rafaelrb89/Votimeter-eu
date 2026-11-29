@@ -4,7 +4,7 @@
   "intro": "le comparer aux partis politiques portugais en 2025",
   "results_title": "Accord avec les partis portugais",
   "included_label": "Partis inclus",
-  "inclusion_note": "Le test inclut les partis ayant obtenu plus de 7 000 voix aux élections législatives de 2024 (le nombre minimum de signatures pour créer un parti au Portugal).",
+  "inclusion_note": "Le test inclut les principaux partis nationaux du Portugal : ceux représentés à l'Assemblée de la République et ceux qui disposent d'une audience nationale significative. Les positions sont des estimations de l'équipe et peuvent être révisées.",
   "details_title": "En savoir plus sur les partis",
   "entity_label": "Parti/Coalition",
   "leader_label": "Dirigeant(e)(s) (réf. avril 2025)",
@@ -100,28 +100,6 @@
       "program_url": "https://www.bloco.org/programa",
       "wiki_url": "https://pt.wikipedia.org/wiki/Bloco_de_Esquerda"
     },
-    "ADN": {
-      "name": "Alternative démocratique nationale",
-      "leader": "Bruno Fialho (président)",
-      "founded": "2015 (PDR), 2021 (ADN)",
-      "spectrum": "Extrême droite",
-      "ideologies": "Conservatisme, Nationalisme, Antimondialisme, Anti-establishment",
-      "priorities": "Lutte contre la corruption, Réduction de l'État, Souveraineté nationale, Positions antivaccins, Opposition aux « agendas mondiaux »",
-      "description": "Ancien Parti démocratique républicain. Parti conservateur et nationaliste, très critique du système politique, des organisations internationales (OMS, climat, etc.) et du consensus scientifique.",
-      "program_url": "https://adn.com.pt/programa-eleitoral/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Alternativa_Democr%C3%A1tica_Nacional"
-    },
-    "RIR": {
-      "name": "Réagir-Inclure-Recycler",
-      "leader": "Márcia Henriques (présidente)",
-      "founded": "2019",
-      "spectrum": "Centre",
-      "ideologies": "Centrisme, Humanisme, Réformisme, Décentralisation, Écologie",
-      "priorities": "Réforme du système politique et judiciaire, Transparence, Lutte contre la corruption",
-      "description": "Se présente comme une alternative aux grands partis, centrée sur la réforme de la justice et du système politique pour plus de transparence et de représentativité ; modéré dans les autres domaines.",
-      "program_url": "https://partido-rir.pt/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Reagir_Incluir_Reciclar"
-    },
     "JPP": {
       "name": "Ensemble pour le peuple",
       "leader": "Lina Pereira (présidente), Élvio Sousa (secrétaire général)",
@@ -132,28 +110,6 @@
       "description": "Parti ancré à Madère, qui défend les intérêts de la région et une autonomie accrue avec des positions pragmatiques et centristes.",
       "program_url": "https://juntospelopovo.pt/",
       "wiki_url": "https://pt.wikipedia.org/wiki/Juntos_pelo_Povo"
-    },
-    "Nova Direita": {
-      "name": "Nouvelle Droite",
-      "leader": "Ossanda Liber (présidente)",
-      "founded": "2023",
-      "spectrum": "Droite",
-      "ideologies": "Conservatisme chrétien, Anti-immigration, Libéralisme économique, Nationalisme",
-      "priorities": "Réduire l'immigration, Baisses d'impôts, Sécurité, Famille traditionnelle, Maîtrise de la dette",
-      "description": "Parti fondé par des dissidents du CDS-PP, conservateur sur les mœurs et libéral en économie.",
-      "program_url": "https://novadireita.pt/legislativas-2025/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Nova_Direita_(Portugal)"
-    },
-    "PCTP/MRPP": {
-      "name": "Parti communiste des travailleurs portugais",
-      "leader": "Direction collective",
-      "founded": "1970 (MRPP), 1976 (PCTP/MRPP)",
-      "spectrum": "Extrême gauche",
-      "ideologies": "Communisme, Marxisme-léninisme, Maoïsme",
-      "priorities": "Révolution socialiste, Dictature du prolétariat, Anti-impérialisme",
-      "description": "Parti maoïste au discours révolutionnaire classique, favorable à la nationalisation des moyens de production.",
-      "program_url": "https://www.pctpmrpp.com/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Partido_Comunista_dos_Trabalhadores_Portugueses"
     },
     "Volt": {
       "name": "Volt Portugal",

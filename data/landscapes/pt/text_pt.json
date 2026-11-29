@@ -4,7 +4,7 @@
   "intro": "compará-lo com os partidos portugueses em 2025",
   "results_title": "Percentagem de Concordância com os Partidos Portugueses",
   "included_label": "Partidos incluídos",
-  "inclusion_note": "O teste inclui os partidos que tiveram mais do que 7000 votos nas eleições legislativas de 2024 (mínimo de assinaturas para a formação de um partido político em Portugal).",
+  "inclusion_note": "O teste inclui os principais partidos nacionais de Portugal: os representados na Assembleia da República e os que têm uma base de apoio nacional relevante. As posições são estimativas da equipa e estão abertas a revisão.",
   "details_title": "Descobre mais sobre os Partidos",
   "entity_label": "Partido/Coligação",
   "leader_label": "Líder(es) (ref. Abril 2025)",
@@ -100,28 +100,6 @@
       "program_url": "https://www.bloco.org/programa",
       "wiki_url": "https://pt.wikipedia.org/wiki/Bloco_de_Esquerda"
     },
-    "ADN": {
-      "name": "Alternativa Democrática Nacional",
-      "leader": "Bruno Fialho (Presidente)",
-      "founded": "2015 (como PDR), 2021 (ADN)",
-      "spectrum": "Extrema-direita",
-      "ideologies": "Conservadorismo, Nacionalismo, Anti-globalismo, Anti-establishment",
-      "priorities": "Combate à corrupção, Redução do Estado, Soberania Nacional, Anti-vacinas , Oposição a 'agendas globais'",
-      "description": "Anterior Partido Democrático Republicano. Partido conservador e nacionalista, muito crítico do sistema político atual, do papel do estado na sociedade, de organizações/agendas internacionais (Organizaçãp Mundial da Saúde, clima, etc.) e de consensos científicos.",
-      "program_url": "https://adn.com.pt/programa-eleitoral/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Alternativa_Democr%C3%A1tica_Nacional"
-    },
-    "RIR": {
-      "name": "Reagir-Incluir-Reciclar",
-      "leader": "Márcia Henriques (Presidente)",
-      "founded": "2019",
-      "spectrum": "Centro",
-      "ideologies": "Centrismo, Humanismo, Reformismo, Descentralização, Ecologia",
-      "priorities": "Reforma do sistema político/justiça, Transparência, Combate à corrupção",
-      "description": "Apresenta-se como alternativa aos partidos de centro esquerda e centro direita, com foco na reforma do sistema de justiça e político de forma a aumentar a transparência e a representatividade democrática. Adota posições geralmente moderadas noutras áreas.",
-      "program_url": "https://partido-rir.pt/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Reagir_Incluir_Reciclar"
-    },
     "JPP": {
       "name": "Juntos Pelo Povo",
       "leader": "Lina Pereira (Presidente), Élvio Sousa (Secretário Geral)",
@@ -132,28 +110,6 @@
       "description": "Partido com forte base na Madeira, focado na defesa dos interesses da região e na luta por maior autonomia. Adota posições pragmáticas e de centro localmente.",
       "program_url": "https://juntospelopovo.pt/",
       "wiki_url": "https://pt.wikipedia.org/wiki/Juntos_pelo_Povo"
-    },
-    "Nova Direita": {
-      "name": "Nova Direita",
-      "leader": "Ossanda Liber (Presidente)",
-      "founded": "2023",
-      "spectrum": "Direita",
-      "ideologies": "Conservadorismo cristão, Anti-imigração, Liberalismo económico, Nacionalismo",
-      "priorities": "Diminuição da imigração, Redução de impostos, Segurança, Defesa da família tradicional, Controlo da Dívida Pública",
-      "description": "Partido fundado por dissidentes do CDS-PP. Apresenta-se como conservador nos costumes e liberal na economia, defendendo valores da direita.",
-      "program_url": "https://novadireita.pt/legislativas-2025/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Nova_Direita_(Portugal)"
-    },
-    "PCTP/MRPP": {
-      "name": "Partido Comunista dos Trabalhadores Portugueses",
-      "leader": "Liderança coletiva",
-      "founded": "1970 (MRPP), 1976 (PCTP/MRPP)",
-      "spectrum": "Extrema-esquerda",
-      "ideologies": "Comunismo, Marxismo-Leninismo, Maoismo",
-      "priorities": "Revolução socialista, Ditadura do proletariado, Anti-imperialismo",
-      "description": "Partido de linha maoista, mantém discurso revolucionário clássico que advoga a nacionalização dos meios de produção.",
-      "program_url": "https://www.pctpmrpp.com/",
-      "wiki_url": "https://pt.wikipedia.org/wiki/Partido_Comunista_dos_Trabalhadores_Portugueses"
     },
     "Volt": {
       "name": "Volt Portugal",
