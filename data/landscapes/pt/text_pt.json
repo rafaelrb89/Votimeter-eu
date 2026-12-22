@@ -9,13 +9,13 @@
   "entity_label": "Partido/Coligação",
   "leader_label": "Líder(es) (ref. Abril 2025)",
   "hashtags": "ParadigmaPoliticoPT,PoliticaPortuguesa",
-  "hemicycle_note": "Lugares na Assembleia da República após as eleições legislativas de maio de 2025, dispostos da esquerda para a direita. 230 deputados.",
+  "hemicycle_note": "Lugares na Assembleia da República após as eleições legislativas de Maio de 2025, dispostos da esquerda para a direita. 230 deputados.",
   "unaffiliated_label": "Outros",
   "parties": {
     "PS": {
       "name": "Partido Socialista",
       "leader": "Pedro Nuno Santos (Secretário-Geral)",
-      "founded": "19 de abril de 1973",
+      "founded": "19 de Abril de 1973",
       "spectrum": "Centro-esquerda",
       "ideologies": "Social-democracia, Europeísmo",
       "priorities": "Reforço do Estado Social (SNS, Educação), Redistribuição de Rendimentos, Europeísmo",
@@ -26,7 +26,7 @@
     "AD": {
       "name": "Aliança Democrática - Coligação PPD-PSD/CDS-PP",
       "leader": "Luís Montenegro (Presidente PPD/PSD)",
-      "founded": "PPD/PSD: 6 de maio de 1974 (Coligação AD reeditada em 2023)",
+      "founded": "PPD/PSD: 6 de Maio de 1974 (Coligação AD reeditada em 2023)",
       "spectrum": "Centro-direita",
       "ideologies": "Conservadorismo Liberal, Democracia Cristã, Liberalismo Económico",
       "priorities": "Redução de Impostos (IRS/IRC), Manutenção do Estado Social, Crescimento Económico, Controlo da Dívida Pública",
@@ -84,8 +84,8 @@
       "founded": "2011",
       "spectrum": "Centro-esquerda",
       "ideologies": "Ambientalismo, Direitos dos Animais, Humanismo",
-      "priorities": "Proteção Animal e Ambiental, Saúde Única (Humana/Animal/Ambiental), Combate às Alterações Climáticas, Direitos Humanos",
-      "description": "Partido Pessoas-Animais-Natureza, focado na defesa dos direitos dos animais e na proteção ambiental como eixos centrais. Promove políticas de sustentabilidade, bem-estar animal, preservação dos ecosistemas e economia verde. Geralmente alinha com o centro-esquerda em questões sociais.",
+      "priorities": "Protecção Animal e Ambiental, Saúde Única (Humana/Animal/Ambiental), Combate às Alterações Climáticas, Direitos Humanos",
+      "description": "Partido Pessoas-Animais-Natureza, focado na defesa dos direitos dos animais e na protecção ambiental como eixos centrais. Promove políticas de sustentabilidade, bem-estar animal, preservação dos ecosistemas e economia verde. Geralmente alinha com o centro-esquerda em questões sociais.",
       "program_url": "https://2024.pan.com.pt/program",
       "wiki_url": "https://pt.wikipedia.org/wiki/Pessoas%E2%80%93Animais%E2%80%93Natureza"
     },
@@ -107,7 +107,7 @@
       "spectrum": "Centro (Regionalista)",
       "ideologies": "Regionalismo (Madeira), Social-democracia (local), Liberalismo, Autonomismo",
       "priorities": "Interesses da Madeira, Regionalismo, Centrismo, Transparência",
-      "description": "Partido com forte base na Madeira, focado na defesa dos interesses da região e na luta por maior autonomia. Adota posições pragmáticas e de centro localmente.",
+      "description": "Partido com forte base na Madeira, focado na defesa dos interesses da região e na luta por maior autonomia. Adopta posições pragmáticas e de centro localmente.",
       "program_url": "https://juntospelopovo.pt/",
       "wiki_url": "https://pt.wikipedia.org/wiki/Juntos_pelo_Povo"
     },

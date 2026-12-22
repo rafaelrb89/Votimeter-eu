@@ -1,26 +1,26 @@
 id,text
-ECO01,"Yksityinen johtaminen on yleensä tehokkaampaa kuin julkinen, joten julkisia palveluja, kuten sairaaloita, kouluja tai joukkoliikennettä, pitäisi hoitaa yksityisten toimijoiden toimesta julkisella rahoituksella."
-ECO02,"Julkisen ja yksityisen sektorin kumppanuudet eivät ole hyödyllinen väline maalle, vaikka ne olisi neuvoteltu ja valvottu hyvin."
-ECO03,"Anteliaat työttömyysetuudet vähentävät halua hakea töitä ja perustaa yrityksiä, ja pitkällä aikavälillä niistä on usein enemmän haittaa kuin hyötyä."
+ECO01,"Valtion pitäisi rahoittaa julkiset palvelut, kuten terveydenhuolto ja koulutus, mutta jättää niiden tuottaminen mahdollisuuksien mukaan keskenään kilpaileville yksityisille toimijoille."
+ECO02,"Julkisen ja yksityisen sektorin kumppanuudet eivät ole hyödyllinen väline maalle."
+ECO03,"On parempi taata anteliaammat ja pidempikestoiset työttömyysetuudet, vaikka se vähentäisi kannustinta hakea heti töitä."
 ECO04,"Monien infrastruktuurien ja yritysten pitää pysyä julkisessa omistuksessa, koska ne ovat strategisesti tärkeitä maan itsemääräämisoikeudelle."
-ECO05,"On ratkaisevan tärkeää pitää julkinen velka hallinnassa, vaikka se vaatisi leikkauksia julkisiin investointeihin, julkisen sektorin palkkoihin ja sosiaalimenoihin."
+ECO05,"Kun julkinen velka on suuri, sen vähentämisen pitäisi mennä julkisen sektorin palkkojen ja sosiaalietuuksien korottamisen edelle."
 ECO06,Irtisanomissuojan keventäminen kannustaisi yrityksiä palkkaamaan ja vauhdittaisi taloutta ja työllisyyttä.
 ECO07,"Valtion pitäisi käyttää verokannustimia ohjatakseen kulutusta tai investointeja strategisiin tavoitteisiin, vaikka verojärjestelmä monimutkaistuisi."
 ECO08,Valtion pitäisi torjua ilmastonmuutosta veroilla ja ympäristösääntelyllä.
 ECO09,"Talouden sääntely suojaa kuluttajia ja työntekijöitä, mutta se on usein liiallista ja tukahduttaa taloutta ja yrittäjyyttä."
-ECO10,"Yleisesti ottaen yksityinen sektori tekee parempia investointipäätöksiä kuin valtio, joka harvoin tietää, mihin resurssit kannattaa ohjata."
+ECO10,"Yleensä yksityinen sektori tekee parempia investointipäätöksiä kuin valtio."
 ECO11,"Tuloveron pitäisi olla vähemmän progressiivinen, jotta maahan houkuteltaisiin ja siellä pysyisi lahjakkaita, hyvätuloisia ja koulutettuja ihmisiä."
 ECO12,Yhteisöveron alentamisella on yleensä vain vähän myönteistä vaikutusta investointeihin ja talouden kansainväliseen kilpailukykyyn.
-ECO13,"Suuria perintöjä pitää verottaa, koska perillisillä ei ole ansiota tämän tulon saamisessa."
+ECO13,"Suurista perinnöistä pitäisi periä merkittäviä veroja, vaikka varallisuutta olisi jo verotettu omistajan elinaikana."
 ECO14,Kaikkein heikoimmassa asemassa oleville kohdennetut tuet voivat usein luoda riippuvuutta valtiosta ja olla pitkällä aikavälillä haitallisia.
-ECO15,"Pääsääntöisesti mitä korkeampi verorasitus on, sitä enemmän se jarruttaa taloudellista toimintaa."
+ECO15,"Mitä suurempi verorasitus, sitä heikompi kannustin tehdä työtä, investoida ja perustaa yrityksiä, mikä heikentää pitkän aikavälin talouskasvua."
 ECO16,Useimmissa tapauksissa vapaakauppa parantaa kaikkien osapuolina olevien maiden hyvinvointia.
 ECO17,"Euroopan sisämarkkinat ovat olleet hyväksi jäsenmaiden talouksille."
 ECO18,"EU:n pitäisi ottaa huomioon geopoliittiset ja strategiset näkökohdat sen sijaan, että se kävisi vapaasti kauppaa kaikkien maiden kanssa niiden arvoista ja politiikasta riippumatta."
 ECO19,"Jos aiemmin vahva kotimainen teollisuudenala kärsii kansainvälisestä kilpailusta, valtion pitäisi tukea tai suojata sitä."
 ECO20,"Yritysten pitäisi saada siirtää tuotantoa ulkomaille, kun se alentaa niiden kustannuksia, vaikka se merkitsisi työpaikkojen menetystä kotimaassa."
 SOC01,Kannabiksen viihdekäyttö pitäisi kieltää.
-SOC02,"Lasten pitäisi kasvaa äidin ja isän kanssa, joten samaa sukupuolta olevien parien ei pitäisi saada adoptoida."
+SOC02,"Samaa sukupuolta olevilla pareilla pitäisi olla samat adoptio-oikeudet kuin eri sukupuolta olevilla pareilla."
 SOC03,Eutanasia pitäisi kieltää.
 SOC04,"Yhteiskuntien pitäisi painottaa eläinten hyvinvointia enemmän, vaikka se uhkaisi kansallisia perinteitä."
 SOC05,"On olennaista, että koulu opettaa lapsille ihmisten kokemusten moninaisuudesta – myös syrjinnästä etnisen taustan, sukupuolen tai seksuaalisen suuntautumisen perusteella – jotta voidaan rakentaa oikeudenmukaisempi ja empaattisempi yhteiskunta."
@@ -36,7 +36,7 @@ SOC14,"Maahanmuuttajat pitäisi velvoittaa opettelemaan vastaanottavan maan kiel
 SOC15,Maahanmuuttajilla ei pitäisi olla samoja oikeudellisia ja kansalaisoikeuksia kuin kantaväestöllä.
 SOC16,"Teknologiseen kehitykseen investoiminen (kuten puhtaaseen energiaan, energiatehokkuuteen ja sähköautoihin) – eikä kulutuksen vähentäminen – on paras tapa torjua ilmastonmuutosta ja suojella ympäristöä."
 SOC17,Sosiaalisen median vaikutus yhteiskuntaan on enemmän kielteinen kuin myönteinen.
-SOC18,Tekoälyn yhteiskunnalliset kustannukset ylittävät selvästi sen hyödyt.
+SOC18,"Tekoälyn kehittämiseen liittyvät riskit ovat niin suuret, että sen yhteiskunnalliset kustannukset ylittävät hyödyt parhaankin mahdollisen sääntelyn oloissa."
 SOC19,Meidän pitäisi panostaa geenimuunneltuihin organismeihin (GMO) ja tutkia muitakin geenitekniikan muotoja.
 SOC20,"Terveyttä ja lääketiedettä koskevissa laeissa tieteellisen näytön pitäisi mennä perinteiden ja uskonnollisten vakaumusten edelle."
 POL01,Vallanjako on tärkeämpää kuin poliittisen päätöksenteon nopeus.

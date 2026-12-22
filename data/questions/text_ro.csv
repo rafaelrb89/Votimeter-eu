@@ -1,26 +1,26 @@
 id,text
-ECO01,"Gestionarea privată tinde să fie mai eficientă decât cea publică, așa că serviciile publice precum spitalele, școlile sau transportul public ar trebui administrate de operatori privați cu finanțare publică."
-ECO02,"Parteneriatele public-privat nu sunt un instrument util pentru țară, chiar dacă sunt bine negociate și supravegheate."
-ECO03,"Ajutoarele de șomaj generoase descurajează căutarea unui loc de muncă și înființarea de firme și, pe termen lung, fac adesea mai mult rău decât bine."
+ECO01,"Statul ar trebui să finanțeze servicii publice precum sănătatea și educația, dar să lase furnizarea lor, ori de câte ori este posibil, în seama unor furnizori privați aflați în concurență."
+ECO02,"Parteneriatele public-private nu sunt un instrument util pentru țară."
+ECO03,"Este preferabil să se garanteze ajutoare de șomaj mai generoase și de mai lungă durată, chiar dacă asta reduce stimulentul de a căuta imediat un loc de muncă."
 ECO04,"Există mai multe infrastructuri și companii care trebuie să rămână publice, pentru că sunt strategice pentru suveranitatea țării."
-ECO05,"Este esențial ca datoria publică să fie ținută sub control, chiar dacă asta înseamnă tăieri ale investițiilor publice, ale salariilor bugetare și ale cheltuielilor sociale."
+ECO05,"Când datoria publică este ridicată, reducerea ei ar trebui să aibă prioritate față de creșterea salariilor din sectorul public și a prestațiilor sociale."
 ECO06,"O protecție mai redusă împotriva concedierii ar stimula firmele să angajeze, dinamizând economia și crearea de locuri de muncă."
 ECO07,"Statul ar trebui să folosească facilități fiscale pentru a orienta consumul sau investițiile spre obiective strategice, chiar dacă sistemul fiscal devine mai complicat."
 ECO08,Statul ar trebui să folosească taxe și reglementări de mediu pentru a combate schimbările climatice.
 ECO09,"Reglementarea economică îi protejează pe consumatori și pe angajați, dar este adesea excesivă și sufocă economia și antreprenoriatul."
-ECO10,"În general, sectorul privat ia decizii de investiții mai bune decât statul, care rareori știe unde să aloce eficient resursele."
+ECO10,"În general, sectorul privat ia decizii de investiții mai bune decât statul."
 ECO11,"Impozitul pe venit ar trebui să fie mai puțin progresiv pentru a atrage și a păstra oameni talentați, cu venituri mai mari și calificări mai bune."
 ECO12,"De regulă, reducerea impozitului pe profit are puține efecte pozitive asupra investițiilor și asupra competitivității internaționale a economiei."
-ECO13,"Moștenirile mari ar trebui impozitate, pentru că moștenitorii nu au niciun merit în primirea acestui venit."
+ECO13,"Moștenirile mari ar trebui supuse unor impozite semnificative, chiar și atunci când averea a fost deja impozitată în timpul vieții proprietarului."
 ECO14,Ajutoarele țintite pentru cei mai nevoiași pot crea adesea dependență de stat și pot fi contraproductive pe termen lung.
-ECO15,"De regulă, cu cât crește povara fiscală, cu atât activitatea economică este mai descurajată."
+ECO15,"Cu cât povara fiscală este mai mare, cu atât stimulentul de a munci, de a investi și de a înființa firme este mai mic, ceea ce compromite creșterea economică pe termen lung."
 ECO16,"În majoritatea cazurilor, comerțul liber îmbunătățește bunăstarea tuturor țărilor implicate."
 ECO17,"Piața unică europeană a fost benefică pentru economiile statelor membre."
 ECO18,"Uniunea Europeană ar trebui să țină cont de considerente geopolitice și strategice în loc să facă liber comerț cu toate țările, indiferent de valorile și politicile lor."
 ECO19,"Dacă o industrie națională cândva puternică suferă din cauza concurenței internaționale, statul ar trebui să o sprijine sau să o protejeze."
 ECO20,"Companiile ar trebui să fie libere să mute producția în străinătate când asta le reduce costurile, chiar dacă înseamnă pierderi de locuri de muncă în țară."
 SOC01,Consumul recreativ de canabis ar trebui interzis.
-SOC02,"Copiii ar trebui crescuți de o mamă și un tată, așa că cuplurile de același sex nu ar trebui să poată adopta."
+SOC02,"Cuplurile de același sex ar trebui să aibă aceleași drepturi de adopție ca și cuplurile de sex opus."
 SOC03,Eutanasia ar trebui interzisă.
 SOC04,"Societățile ar trebui să acorde mai multă importanță bunăstării animalelor, chiar dacă asta amenință tradiții naționale."
 SOC05,"Este esențial ca școala să-i învețe pe copii despre diversitatea experienței umane – inclusiv despre discriminarea pe criterii de rasă, gen sau orientare sexuală – pentru a construi o societate mai dreaptă și mai empatică."
@@ -36,7 +36,7 @@ SOC14,"Imigranții ar trebui obligați să învețe limba țării-gazdă, chiar 
 SOC15,Imigranții nu ar trebui să aibă aceleași drepturi legale și civice ca populația autohtonă.
 SOC16,"Investițiile în progres tehnologic (energie curată, eficiență energetică, vehicule electrice) – nu reducerea consumului – sunt cea mai bună cale de a combate schimbările climatice și de a proteja mediul."
 SOC17,Impactul social al rețelelor de socializare este mai degrabă negativ decât pozitiv.
-SOC18,Costurile sociale ale inteligenței artificiale vor depăși cu mult beneficiile ei.
+SOC18,"Riscurile dezvoltării inteligenței artificiale sunt atât de mari încât, chiar și cu cea mai bună reglementare posibilă, costurile ei sociale vor depăși beneficiile."
 SOC19,Ar trebui să mizăm pe organismele modificate genetic (OMG) și să explorăm alte forme de inginerie genetică.
 SOC20,"La elaborarea legilor privind sănătatea și medicina, dovezile științifice ar trebui să primeze în fața tradiției și a convingerilor religioase."
 POL01,Separația puterilor este mai importantă decât rapiditatea deciziilor politice.

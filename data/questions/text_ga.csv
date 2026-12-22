@@ -1,26 +1,26 @@
 id,text
-ECO01,"Is gnách go mbíonn bainistíocht phríobháideach níos éifeachtaí ná bainistíocht phoiblí, mar sin ba cheart d'oibreoirí príobháideacha seirbhísí poiblí amhail ospidéil, scoileanna nó iompar poiblí a reáchtáil le maoiniú poiblí."
-ECO02,"Ní uirlis úsáideach don Stát iad comhpháirtíochtaí poiblí-príobháideacha, fiú nuair a dhéantar conradh agus maoirseacht mhaith orthu."
-ECO03,"Díspreagann sochair dhífhostaíochta fhlaithiúla daoine ó phost a lorg nó gnó a thosú, agus go minic déanann siad níos mó dochair ná maitheasa san fhadtéarma."
+ECO01,"Ba cheart don Stát seirbhísí poiblí amhail sláinte agus oideachas a mhaoiniú, ach a soláthar a fhágáil, nuair is féidir, faoi sholáthraithe príobháideacha atá in iomaíocht lena chéile."
+ECO02,"Ní uirlis úsáideach don tír iad comhpháirtíochtaí poiblí-príobháideacha."
+ECO03,"Is fearr sochair dífhostaíochta níos flaithiúla agus níos fadtéarmaí a ráthú, fiú má laghdaíonn sé sin an spreagadh chun obair a lorg láithreach."
 ECO04,Ba cheart go leor bonneagar agus cuideachtaí a choinneáil poiblí mar go bhfuil siad straitéiseach do cheannasacht na tíre.
-ECO05,"Tá sé ríthábhachtach an fiachas poiblí a choinneáil faoi smacht, fiú má chiallaíonn sé sin ciorruithe ar infheistíocht phoiblí, ar phá san earnáil phoiblí agus ar chaiteachas sóisialta."
+ECO05,"Nuair atá an fiachas poiblí ard, ba cheart tosaíocht a thabhairt dá laghdú thar ardú ar phá na hearnála poiblí agus ar shochair shóisialacha."
 ECO06,"Dá mbeadh níos lú cosanta ag oibrithe ar dhífhostú, spreagfadh sé cuideachtaí chun daoine a fhostú agus thabharfadh sé borradh don gheilleagar agus do chruthú post."
 ECO07,"Ba cheart don Stát dreasachtaí cánach a úsáid chun tomhaltas nó infheistíocht a stiúradh i dtreo spriocanna straitéiseacha, fiú má éiríonn an córas cánach níos casta."
 ECO08,Ba cheart don Stát dul i ngleic leis an athrú aeráide trí cháin agus rialacháin chomhshaoil.
 ECO09,"Cosnaíonn rialáil eacnamaíoch tomhaltóirí agus oibrithe, ach is minic a bhíonn sí iomarcach agus go dtachtann sí an geilleagar agus an fiontraíocht."
-ECO10,"Go ginearálta, déanann an earnáil phríobháideach cinntí infheistíochta níos fearr ná an Stát, ar annamh a bhíonn a fhios aige cá háit le hacmhainní a leithdháileadh go héifeachtach."
+ECO10,"Go ginearálta, déanann an earnáil phríobháideach cinntí infheistíochta níos fearr ná an Stát."
 ECO11,Ba cheart cáin ioncaim a bheith níos lú forchéimnithe chun daoine cumasacha a bhfuil ioncam níos airde agus cáilíochtaí níos fearr acu a mhealladh agus a choinneáil.
 ECO12,"Is beag tionchar dearfach a bhíonn ag ciorruithe ar cháin chorparáide, de ghnáth, ar infheistíocht agus ar iomaíochas idirnáisiúnta an gheilleagair."
-ECO13,"Ba cheart cáin a ghearradh ar oidhreachtaí móra, mar níl aon tuillteanas ag na hoidhrí as an ioncam sin a fháil."
+ECO13,"Ba cheart cánacha suntasacha a ghearradh ar oidhreachtaí móra, fiú nuair a gearradh cáin ar an rachmas cheana le linn shaol an úinéara."
 ECO14,Is minic a chruthaíonn tacaíocht atá dírithe orthu siúd is mó atá i ngátar spleáchas ar an Stát agus bíonn sí friththáirgiúil san fhadtéarma.
-ECO15,"Mar riail, dá airde an t-ualach cánach, is ea is mó a thachtar an ghníomhaíocht eacnamaíoch."
+ECO15,"Dá airde an t-ualach cánach, is ea is laige an spreagadh chun oibre, chun infheistíochta agus chun gnóthais a bhunú, rud a bhaineann den fhás eacnamaíoch fadtéarmach."
 ECO16,"Sa chuid is mó de na cásanna, feabhsaíonn saorthrádáil leas na dtíortha go léir a bhfuil baint acu leis."
 ECO17,"Bhí margadh aonair na hEorpa go maith do gheilleagair a bhallstát."
 ECO18,Ba cheart don Aontas Eorpach cúinsí geopolaitiúla agus straitéiseacha a chur san áireamh seachas saorthrádáil a dhéanamh le gach tír beag beann ar a luachanna agus a mbeartais.
 ECO19,"Má bhíonn tionscal náisiúnta a bhí láidir tráth thíos le hiomaíocht idirnáisiúnta, ba cheart don Stát tacú leis nó é a chosaint."
 ECO20,"Ba cheart do chomhlachtaí a bheith saor chun táirgeadh a aistriú thar lear nuair a laghdaíonn sé a gcostais, fiú má chiallaíonn sé go gcaillfear poist sa bhaile."
 SOC01,Ba cheart úsáid áineasa cannabais a thoirmeasc.
-SOC02,"Ba cheart do mháthair agus d'athair leanaí a thógáil, mar sin níor cheart cead a bheith ag lánúineacha den ghnéas céanna uchtáil a dhéanamh."
+SOC02,"Ba cheart go mbeadh na cearta uchtála céanna ag lánúineacha den ghnéas céanna agus atá ag lánúineacha den ghnéas eile."
 SOC03,Ba cheart eotanáis a thoirmeasc.
 SOC04,"Ba cheart do shochaithe níos mó airde a thabhairt ar leas ainmhithe, fiú nuair a bhagraíonn sé sin traidisiúin náisiúnta."
 SOC05,"Tá sé ríthábhachtach go múinfeadh an scoil do pháistí faoi éagsúlacht na n-eispéireas daonna – idirdhealú bunaithe ar bhunús, inscne nó claonadh gnéasach san áireamh – chun sochaí níos córa agus níos ionbháiche a thógáil."
@@ -36,7 +36,7 @@ SOC14,"Ba cheart iallach a chur ar inimircigh teanga na tíre óstaí a fhoghlai
 SOC15,Níor cheart go mbeadh na cearta dlíthiúla agus sibhialta céanna ag inimircigh agus atá ag an bpobal áitiúil.
 SOC16,"Is é infheistíocht san dul chun cinn teicneolaíochta (amhail fuinneamh glan, éifeachtúlacht fuinnimh agus gluaisteáin leictreacha) – seachas tomhaltas a laghdú – an bealach is fearr le dul i ngleic leis an athrú aeráide agus leis an gcomhshaol a chosaint."
 SOC17,Is mó an tionchar diúltach ná dearfach atá ag na meáin shóisialta ar an tsochaí.
-SOC18,Is mó go mór costais shóisialta na hintleachta saorga ná a buntáistí.
+SOC18,"Tá na rioscaí a bhaineann le forbairt na hintleachta saorga chomh mór sin go sárófar a tairbhí ag a costais shóisialta, fiú faoin rialáil is fearr is féidir."
 SOC19,Ba cheart dúinn brath ar orgánaigh ghéinmhodhnaithe (OGManna) agus cineálacha eile innealtóireachta géiniteacha a iniúchadh.
 SOC20,"Agus dlíthe á ndéanamh faoi shláinte agus leigheas, ba cheart tús áite a thabhairt d'fhianaise eolaíoch seachas don traidisiún agus do chreidimh reiligiúnacha."
 POL01,Is tábhachtaí scaradh na gcumhachtaí ná luas na cinnteoireachta polaitiúla.

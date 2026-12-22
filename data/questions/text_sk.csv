@@ -1,26 +1,26 @@
 id,text
-ECO01,"Súkromné riadenie býva efektívnejšie ako verejné, a preto by verejné služby ako nemocnice, školy alebo verejnú dopravu mali prevádzkovať súkromní prevádzkovatelia z verejných peňazí."
-ECO02,"Partnerstvá verejného a súkromného sektora nie sú pre krajinu užitočným nástrojom, ani keď sú dobre vyjednané a kontrolované."
-ECO03,"Štedré dávky v nezamestnanosti odrádzajú ľudí od hľadania práce a zakladania firiem a z dlhodobého hľadiska často viac škodia, než pomáhajú."
+ECO01,"Štát by mal verejné služby, ako je zdravotníctvo a vzdelávanie, financovať, ale ich poskytovanie, kde je to možné, prenechať súkromným poskytovateľom, ktorí si navzájom konkurujú."
+ECO02,"Partnerstvá verejného a súkromného sektora nie sú pre krajinu užitočným nástrojom."
+ECO03,"Je lepšie zaručiť štedrejšiu a dlhšie trvajúcu podporu v nezamestnanosti, aj keď to znižuje motiváciu hneď hľadať prácu."
 ECO04,"Viaceré infraštruktúry a podniky by mali zostať verejné, pretože sú strategické pre suverenitu krajiny."
-ECO05,"Je kľúčové udržať verejný dlh pod kontrolou, aj keby to znamenalo škrty vo verejných investíciách, platoch vo verejnom sektore a sociálnych výdavkoch."
+ECO05,"Keď je verejný dlh vysoký, jeho znižovanie by malo mať prednosť pred zvyšovaním platov vo verejnom sektore a sociálnych dávok."
 ECO06,Menšia ochrana zamestnancov pred prepustením by firmy viac motivovala zamestnávať a oživila by ekonomiku a tvorbu pracovných miest.
 ECO07,"Štát by mal používať daňové stimuly, aby smeroval spotrebu alebo investície k strategickým cieľom, aj keď sa tým daňový systém skomplikuje."
 ECO08,Štát by mal bojovať proti zmene klímy daňami a environmentálnymi predpismi.
 ECO09,"Hospodárska regulácia chráni spotrebiteľov a zamestnancov, ale často je prehnaná a dusí ekonomiku a podnikanie."
-ECO10,"Vo všeobecnosti robí súkromný sektor lepšie investičné rozhodnutia ako štát, ktorý len zriedka vie, kam prostriedky efektívne smerovať."
+ECO10,"Vo všeobecnosti súkromný sektor robí lepšie investičné rozhodnutia ako štát."
 ECO11,"Daň z príjmov by mala byť menej progresívna, aby prilákala a udržala talentovaných ľudí s vyššími príjmami a lepšou kvalifikáciou."
 ECO12,Zníženie dane z príjmov právnických osôb má spravidla len malý pozitívny vplyv na investície a medzinárodnú konkurencieschopnosť ekonomiky.
-ECO13,"Veľké dedičstvá by sa mali zdaniť, pretože dedičia nemajú na získaní tohto príjmu žiadnu zásluhu."
+ECO13,"Veľké dedičstvá by mali podliehať výrazným daniam, aj keď bol majetok zdanený už za života poručiteľa."
 ECO14,Dávky zamerané na najnúdznejších môžu často vytvárať závislosť od štátu a byť dlhodobo kontraproduktívne.
-ECO15,"Spravidla platí, že čím vyššie je daňové zaťaženie, tým viac brzdí hospodársku činnosť."
+ECO15,"Čím vyššie je daňové zaťaženie, tým menšia je motivácia pracovať, investovať a zakladať firmy, čo ohrozuje dlhodobý hospodársky rast."
 ECO16,Vo väčšine prípadov voľný obchod zlepšuje blahobyt všetkých zúčastnených krajín.
 ECO17,"Jednotný európsky trh bol pre ekonomiky členských krajín prínosom."
 ECO18,Európska únia by mala zohľadňovať geopolitické a strategické úvahy namiesto voľného obchodu so všetkými krajinami bez ohľadu na ich hodnoty a politiku.
 ECO19,"Ak kedysi silné domáce odvetvie trpí medzinárodnou konkurenciou, štát by ho mal podporiť alebo chrániť."
 ECO20,"Firmy by mali mať možnosť presunúť výrobu do zahraničia, keď to znižuje ich náklady, aj keby to znamenalo stratu pracovných miest doma."
 SOC01,Rekreačné užívanie kanabisu by malo byť zakázané.
-SOC02,"Deti by mali vychovávať matka a otec, a preto by páry rovnakého pohlavia nemali mať možnosť adoptovať."
+SOC02,"Páry rovnakého pohlavia by mali mať rovnaké práva na adopciu ako páry rôzneho pohlavia."
 SOC03,Eutanázia by mala byť zakázaná.
 SOC04,"Spoločnosti by mali klásť väčší dôraz na dobré životné podmienky zvierat, aj keď to ohrozuje národné tradície."
 SOC05,"Je zásadné, aby škola učila deti o rozmanitosti ľudskej skúsenosti – vrátane diskriminácie pre pôvod, pohlavie či sexuálnu orientáciu –, aby sme vybudovali spravodlivejšiu a empatickejšiu spoločnosť."
@@ -36,7 +36,7 @@ SOC14,"Prisťahovalci by mali mať povinnosť naučiť sa jazyk hostiteľskej kr
 SOC15,Prisťahovalci by nemali mať rovnaké zákonné a občianske práva ako pôvodné obyvateľstvo.
 SOC16,"Investície do technologického pokroku (napríklad čistej energie, energetickej efektívnosti a elektromobilov) – nie obmedzovanie spotreby – sú najlepším spôsobom, ako bojovať so zmenou klímy a chrániť životné prostredie."
 SOC17,Vplyv sociálnych sietí na spoločnosť je skôr negatívny než pozitívny.
-SOC18,Spoločenské náklady umelej inteligencie výrazne prevýšia jej prínosy.
+SOC18,"Riziká spojené s vývojom umelej inteligencie sú také veľké, že aj pri najlepšej možnej regulácii prevážia jej spoločenské náklady nad prínosmi."
 SOC19,Mali by sme staviť na geneticky modifikované organizmy (GMO) a skúmať ďalšie formy genetického inžinierstva.
 SOC20,"Pri tvorbe zákonov o zdraví a medicíne by vedecké poznatky mali mať prednosť pred tradíciou a náboženským presvedčením."
 POL01,Deľba moci je dôležitejšia ako rýchlosť politického rozhodovania.

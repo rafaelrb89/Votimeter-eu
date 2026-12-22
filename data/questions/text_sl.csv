@@ -1,26 +1,26 @@
 id,text
-ECO01,"Zasebno upravljanje je praviloma učinkovitejše od javnega, zato bi morali javne storitve, kot so bolnišnice, šole ali javni prevoz, izvajati zasebni izvajalci z javnim financiranjem."
-ECO02,"Javno-zasebna partnerstva niso koristen instrument za državo, tudi če so dobro dogovorjena in nadzorovana."
-ECO03,Radodarna nadomestila za brezposelnost odvračajo ljudi od iskanja dela in ustanavljanja podjetij ter dolgoročno pogosto naredijo več škode kot koristi.
+ECO01,"Država naj financira javne storitve, kot sta zdravstvo in izobraževanje, njihovo izvajanje pa naj, kjer je mogoče, prepusti zasebnim izvajalcem, ki med seboj tekmujejo."
+ECO02,"Javno-zasebna partnerstva niso koristen instrument za državo."
+ECO03,"Bolje je zagotoviti radodarnejša in dlje trajajoča nadomestila za brezposelnost, tudi če to zmanjša spodbudo za takojšnje iskanje dela."
 ECO04,"Številne infrastrukture in podjetja morajo ostati javni, ker so strateškega pomena za suverenost države."
-ECO05,"Ključno je obvladovati javni dolg, tudi če to pomeni reze v javne naložbe, plače v javnem sektorju in socialne izdatke."
+ECO05,"Ko je javni dolg visok, mora imeti njegovo zmanjševanje prednost pred zviševanjem plač v javnem sektorju in socialnih transferjev."
 ECO06,Manjša zaščita delavcev pred odpuščanjem bi podjetja bolj spodbudila k zaposlovanju ter oživila gospodarstvo in odpiranje delovnih mest.
 ECO07,"Država bi morala z davčnimi olajšavami usmerjati potrošnjo ali naložbe k strateškim ciljem, tudi če davčni sistem postane bolj zapleten."
 ECO08,Država bi se morala proti podnebnim spremembam boriti z davki in okoljskimi predpisi.
 ECO09,"Gospodarska regulacija ščiti potrošnike in delavce, vendar je pogosto pretirana ter duši gospodarstvo in podjetništvo."
-ECO10,"Na splošno zasebni sektor sprejema boljše naložbene odločitve kot država, ki le redko ve, kam učinkovito usmeriti sredstva."
+ECO10,"Na splošno zasebni sektor sprejema boljše naložbene odločitve kot država."
 ECO11,"Dohodnina bi morala biti manj progresivna, da bi privabili in zadržali nadarjene ljudi z višjimi dohodki in boljšimi kvalifikacijami."
 ECO12,Znižanje davka na dobiček podjetij ima praviloma malo pozitivnega učinka na naložbe in mednarodno konkurenčnost gospodarstva.
-ECO13,"Velike dediščine bi morale biti obdavčene, ker dediči nimajo nobene zasluge za prejem tega dohodka."
+ECO13,"Velike dediščine bi morale biti obdavčene s pomembnimi davki, tudi če je bilo premoženje obdavčeno že za časa življenja lastnika."
 ECO14,"Pomoč, namenjena najbolj potrebnim, lahko pogosto ustvari odvisnost od države in je dolgoročno kontraproduktivna."
-ECO15,"Praviloma velja, da višja kot je davčna obremenitev, bolj zavira gospodarsko dejavnost."
+ECO15,"Višja kot je davčna obremenitev, manjša je spodbuda za delo, naložbe in ustanavljanje podjetij, kar ogroža dolgoročno gospodarsko rast."
 ECO16,V večini primerov prosta trgovina izboljša blaginjo vseh vpletenih držav.
 ECO17,"Enotni evropski trg je bil koristen za gospodarstva držav članic."
 ECO18,"Evropska unija bi morala upoštevati geopolitične in strateške vidike, namesto da prosto trguje z vsemi državami ne glede na njihove vrednote in politiko."
 ECO19,"Če nekoč močna domača industrija trpi zaradi mednarodne konkurence, bi jo morala država podpreti ali zaščititi."
 ECO20,"Podjetja bi morala imeti možnost preseliti proizvodnjo v tujino, kadar to zniža njihove stroške, tudi če to pomeni izgubo delovnih mest doma."
 SOC01,Rekreativna uporaba konoplje bi morala biti prepovedana.
-SOC02,"Otroke naj vzgajata mati in oče, zato istospolni pari ne bi smeli posvojiti otrok."
+SOC02,"Istospolni pari bi morali imeti enake pravice do posvojitve kot raznospolni pari."
 SOC03,Evtanazija bi morala biti prepovedana.
 SOC04,"Družbe bi morale dajati večji pomen dobrobiti živali, tudi če to ogroža nacionalne tradicije."
 SOC05,"Bistveno je, da šola otroke uči o raznolikosti človeških izkušenj – tudi o diskriminaciji zaradi porekla, spola ali spolne usmerjenosti –, da bi zgradili pravičnejšo in bolj empatično družbo."
@@ -36,7 +36,7 @@ SOC14,"Priseljenci bi morali biti dolžni naučiti se jezika države gostiteljic
 SOC15,Priseljenci ne bi smeli imeti enakih pravnih in državljanskih pravic kot domače prebivalstvo.
 SOC16,"Vlaganje v tehnološki napredek (na primer čisto energijo, energetsko učinkovitost in električne avtomobile) – ne zmanjševanje porabe – je najboljši način za boj proti podnebnim spremembam in varovanje okolja."
 SOC17,Vpliv družbenih omrežij na družbo je bolj negativen kot pozitiven.
-SOC18,Družbeni stroški umetne inteligence bodo močno presegli njene koristi.
+SOC18,"Tveganja, povezana z razvojem umetne inteligence, so tolikšna, da bodo njeni družbeni stroški tudi ob najboljši možni regulaciji presegli koristi."
 SOC19,Morali bi staviti na gensko spremenjene organizme (GSO) in raziskovati druge oblike genskega inženiringa.
 SOC20,"Pri sprejemanju zakonov o zdravju in medicini bi morali imeti znanstveni dokazi prednost pred tradicijo in verskim prepričanjem."
 POL01,Delitev oblasti je pomembnejša od hitrosti političnega odločanja.

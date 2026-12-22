@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimeter,Bulgaria",
-  "hemicycle_note": "Lugares na Assembleia Nacional (Narodno sabranie) após as eleições de abril de 2026, dispostos da esquerda para a direita. 240 deputados. O BSP, o ITN e o MECh não têm lugares.",
+  "hemicycle_note": "Lugares na Assembleia Nacional (Narodno sabranie) após as eleições de Abril de 2026, dispostos da esquerda para a direita. 240 deputados. O BSP, o ITN e o MECh não têm lugares.",
   "unaffiliated_label": "Outros",
   "parties": {
     "BSP": {
@@ -19,7 +19,7 @@
       "spectrum": "Centro-esquerda",
       "ideologies": "Social-democracia, Conservadorismo social",
       "priorities": "Pensões e idosos, Custo de vida, Serviços públicos",
-      "description": "Sucessor do Partido Comunista; socialmente conservador para um partido socialista europeu e historicamente próximo da Rússia. Não tem lugares após as eleições de abril de 2026.",
+      "description": "Sucessor do Partido Comunista; socialmente conservador para um partido socialista europeu e historicamente próximo da Rússia. Não tem lugares após as eleições de Abril de 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Bulgarian%20Socialist%20Party"
     },
     "PB": {
@@ -29,7 +29,7 @@
       "spectrum": "Centro-esquerda",
       "ideologies": "Populismo de esquerda, Combate à corrupção, Soberanismo",
       "priorities": "Combate à corrupção, Reforma da justiça, Custo de vida, Diplomacia com a Rússia, sem envio de armas",
-      "description": "Partido do ex-presidente Rumen Radev, fundado em 2026. Conquistou a maioria absoluta em abril de 2026, a primeira de um só partido desde 1997, prometendo desmantelar o modelo oligárquico e substituir o conselho judicial; opõe-se ao envio de armas para a Ucrânia e quer relações pragmáticas com a Rússia.",
+      "description": "Partido do ex-presidente Rumen Radev, fundado em 2026. Conquistou a maioria absoluta em Abril de 2026, a primeira de um só partido desde 1997, prometendo desmantelar o modelo oligárquico e substituir o conselho judicial; opõe-se ao envio de armas para a Ucrânia e quer relações pragmáticas com a Rússia.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Progressive%20Bulgaria"
     },
     "PP–DB": {
@@ -48,7 +48,7 @@
       "founded": "2017 (Volt Europa)",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Federalismo europeu, Progressismo",
-      "priorities": "Maior integração europeia, Ação climática, Inovação digital, Reforma democrática",
+      "priorities": "Maior integração europeia, Acção climática, Inovação digital, Reforma democrática",
       "description": "Secção nacional do Volt Europa, o primeiro partido pan-europeu. Todas as secções partilham um programa: uma UE federal e mais democrática, políticas baseadas em evidência, economia de mercado com um Estado social forte e as transições digital e climática. O Volt tem as mesmas posições em todos os países deste teste.",
       "wiki_url": "https://en.wikipedia.org/wiki/Volt_Europa"
     },
@@ -79,7 +79,7 @@
       "spectrum": "Direita",
       "ideologies": "Populismo, Conservadorismo",
       "priorities": "Combate à corrupção, Reforma democrática",
-      "description": "Partido populista fundado pelo apresentador e cantor Slavi Trifonov, contra o sistema político. Não tem lugares após as eleições de abril de 2026.",
+      "description": "Partido populista fundado pelo apresentador e cantor Slavi Trifonov, contra o sistema político. Não tem lugares após as eleições de Abril de 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=There%20Is%20Such%20a%20People"
     },
     "MECh": {
@@ -89,7 +89,7 @@
       "spectrum": "Direita",
       "ideologies": "Conservadorismo, Populismo",
       "priorities": "Combate à corrupção, Reforma da justiça, Segurança e ordem pública",
-      "description": "Partido anticorrupção que entrou no parlamento pela primeira vez em 2024. Não tem lugares após as eleições de abril de 2026.",
+      "description": "Partido anticorrupção que entrou no parlamento pela primeira vez em 2024. Não tem lugares após as eleições de Abril de 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Morality%2C%20Unity%2C%20Honour"
     },
     "Vazrazhdane": {

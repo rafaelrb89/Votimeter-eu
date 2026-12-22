@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimeter,Malta",
-  "hemicycle_note": "Lugares na Câmara dos Representantes (Kamra tad-Deputati) após as eleições de maio de 2026, dispostos da esquerda para a direita. 79 deputados, incluindo lugares acrescentados para garantir a proporcionalidade e o equilíbrio de género. A ADPD não tem lugares.",
+  "hemicycle_note": "Lugares na Câmara dos Representantes (Kamra tad-Deputati) após as eleições de Maio de 2026, dispostos da esquerda para a direita. 79 deputados, incluindo lugares acrescentados para garantir a proporcionalidade e o equilíbrio de género. A ADPD não tem lugares.",
   "unaffiliated_label": "Outros",
   "parties": {
     "ADPD": {
@@ -18,7 +18,7 @@
       "founded": "1989",
       "spectrum": "Centro-esquerda",
       "ideologies": "Ecologismo, Progressismo",
-      "priorities": "Ação climática, Estado de direito, Serviços públicos",
+      "priorities": "Acção climática, Estado de direito, Serviços públicos",
       "description": "O partido verde maltês, sem lugares no parlamento, que faz campanha sobre ambiente, construção excessiva e boa governação.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=ADPD%20%E2%80%93%20The%20Green%20Party"
     },
@@ -29,7 +29,7 @@
       "spectrum": "Centro-esquerda",
       "ideologies": "Social-democracia, Centrismo",
       "priorities": "Estado social, Competitividade e crescimento, Custo de vida",
-      "description": "Partido Trabalhista do primeiro-ministro Robert Abela, no poder desde 2013; legalizou o canábis para uso pessoal em 2021. Conquistou um quarto mandato inédito em maio de 2026.",
+      "description": "Partido Trabalhista do primeiro-ministro Robert Abela, no poder desde 2013; legalizou o canábis para uso pessoal em 2021. Conquistou um quarto mandato inédito em Maio de 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Labour%20Party%20%28Malta%29"
     },
     "Volt": {
@@ -38,7 +38,7 @@
       "founded": "2017 (Volt Europa)",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Federalismo europeu, Progressismo",
-      "priorities": "Maior integração europeia, Ação climática, Inovação digital, Reforma democrática",
+      "priorities": "Maior integração europeia, Acção climática, Inovação digital, Reforma democrática",
       "description": "Secção nacional do Volt Europa, o primeiro partido pan-europeu. Todas as secções partilham um programa: uma UE federal e mais democrática, políticas baseadas em evidência, economia de mercado com um Estado social forte e as transições digital e climática. O Volt tem as mesmas posições em todos os países deste teste.",
       "wiki_url": "https://en.wikipedia.org/wiki/Volt_Europa"
     },

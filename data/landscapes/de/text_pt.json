@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimetro,PoliticaAlema",
-  "hemicycle_note": "Lugares no Bundestag após as eleições federais de fevereiro de 2025, dispostos da esquerda para a direita. Aproximado. 630 deputados.",
+  "hemicycle_note": "Lugares no Bundestag após as eleições federais de Fevereiro de 2025, dispostos da esquerda para a direita. Aproximado. 630 deputados.",
   "unaffiliated_label": "Outros",
   "parties": {
     "Linke": {
@@ -48,7 +48,7 @@
       "founded": "1980",
       "spectrum": "Centro-esquerda",
       "ideologies": "Ecologismo, Liberalismo social, Europeísmo, Atlantismo",
-      "priorities": "Ação climática, Defesa e apoio à Ucrânia, Maior integração europeia, Liberdades cívicas, Inovação digital",
+      "priorities": "Acção climática, Defesa e apoio à Ucrânia, Maior integração europeia, Liberdades cívicas, Inovação digital",
       "description": "O partido ecologista alemão, no governo federal entre 2021 e 2025. Muito europeísta e firme no apoio à Ucrânia, opõe-se ao nuclear e defende uma transição energética rápida.",
       "wiki_url": "https://en.wikipedia.org/wiki/Alliance_90/The_Greens"
     },
@@ -58,7 +58,7 @@
       "founded": "2017 (Volt Europa)",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Federalismo europeu, Progressismo",
-      "priorities": "Maior integração europeia, Ação climática, Inovação digital, Reforma democrática",
+      "priorities": "Maior integração europeia, Acção climática, Inovação digital, Reforma democrática",
       "description": "Secção nacional do Volt Europa, o primeiro partido pan-europeu. Todas as secções partilham um programa: uma UE federal e mais democrática, políticas baseadas em evidência, economia de mercado com um Estado social forte e as transições digital e climática. O Volt tem as mesmas posições em todos os países deste teste.",
       "wiki_url": "https://en.wikipedia.org/wiki/Volt_Europa"
     },

@@ -1,26 +1,26 @@
 id,text
-ECO01,"Privat drift tenderar att vara effektivare än offentlig, så offentliga tjänster som sjukhus, skolor eller kollektivtrafik bör drivas av privata aktörer med offentlig finansiering."
-ECO02,"Offentlig-privata partnerskap är inget användbart verktyg för landet, inte ens när de är väl förhandlade och kontrollerade."
-ECO03,Generösa arbetslöshetsersättningar avhåller människor från att söka jobb och starta företag och gör på lång sikt ofta mer skada än nytta.
+ECO01,"Staten bör finansiera offentliga tjänster som vård och utbildning, men så långt som möjligt överlåta själva utförandet till privata aktörer som konkurrerar med varandra."
+ECO02,"Offentlig-privata partnerskap är inte ett användbart instrument för landet."
+ECO03,"Det är bättre att garantera mer generösa och långvariga arbetslöshetsersättningar, även om det minskar drivkraften att genast söka arbete."
 ECO04,Det finns flera infrastrukturer och företag som bör förbli offentliga eftersom de är strategiskt viktiga för landets suveränitet.
-ECO05,"Det är avgörande att hålla statsskulden under kontroll, även om det innebär nedskärningar i offentliga investeringar, offentliga löner och sociala utgifter."
+ECO05,"När statsskulden är hög bör det gå före att minska den framför att höja lönerna i offentlig sektor och de sociala förmånerna."
 ECO06,Svagare anställningsskydd skulle ge företagen större incitament att anställa och därmed få fart på ekonomin och jobbskapandet.
 ECO07,"Staten bör använda skatteincitament för att styra konsumtion eller investeringar mot strategiska mål, även om skattesystemet blir krångligare."
 ECO08,Staten bör använda skatter och miljöregler för att bekämpa klimatförändringarna.
 ECO09,Ekonomisk reglering skyddar konsumenter och arbetstagare men är ofta överdriven och kväver ekonomin och företagandet.
-ECO10,"I allmänhet fattar den privata sektorn bättre investeringsbeslut än staten, som sällan vet var resurserna gör mest nytta."
+ECO10,"I allmänhet fattar den privata sektorn bättre investeringsbeslut än staten."
 ECO11,Inkomstskatten bör vara mindre progressiv för att locka och behålla begåvade personer med högre inkomster och bättre kvalifikationer.
 ECO12,Som regel har en sänkt bolagsskatt liten positiv effekt på investeringarna och ekonomins internationella konkurrenskraft.
-ECO13,Stora arv bör beskattas eftersom arvingarna inte har förtjänat den inkomsten.
+ECO13,"Stora arv bör beskattas betydligt, även när förmögenheten redan har beskattats under livstiden."
 ECO14,Stöd som riktas till de mest behövande kan ofta skapa beroende av staten och vara kontraproduktivt på lång sikt.
-ECO15,Som regel hämmas den ekonomiska aktiviteten mer ju högre skattetrycket blir.
+ECO15,"Ju högre skattetrycket är, desto svagare blir drivkraften att arbeta, investera och starta företag, vilket skadar den långsiktiga ekonomiska tillväxten."
 ECO16,I de flesta fall förbättrar frihandel välfärden i alla inblandade länder.
 ECO17,"Den europeiska inre marknaden har varit bra för medlemsländernas ekonomier."
 ECO18,EU bör ta geopolitiska och strategiska hänsyn i stället för att handla fritt med alla länder oavsett deras värderingar och politik.
 ECO19,Om en tidigare stark inhemsk industri lider av internationell konkurrens bör staten stödja eller skydda den.
 ECO20,"Företag bör fritt kunna flytta produktion utomlands när det sänker deras kostnader, även om det innebär att jobb försvinner hemma."
 SOC01,Rekreationell användning av cannabis bör vara förbjuden.
-SOC02,"Barn bör växa upp med en mamma och en pappa, och därför bör samkönade par inte få adoptera."
+SOC02,"Samkönade par bör ha samma rätt att adoptera som olikkönade par."
 SOC03,Dödshjälp bör vara förbjuden.
 SOC04,"Samhällen bör ge djurens välfärd större vikt, även när det hotar nationella traditioner."
 SOC05,"Det är avgörande att skolan lär barn om mångfalden i människors erfarenheter – inklusive diskriminering på grund av etnicitet, kön eller sexuell läggning – för att bygga ett rättvisare och mer empatiskt samhälle."
@@ -36,7 +36,7 @@ SOC14,"Invandrare bör vara skyldiga att lära sig värdlandets språk, även om
 SOC15,Invandrare bör inte ha samma juridiska och medborgerliga rättigheter som den infödda befolkningen.
 SOC16,"Att investera i tekniska framsteg (som ren energi, energieffektivitet och elbilar) – inte att konsumera mindre – är det bästa sättet att bekämpa klimatförändringarna och skydda miljön."
 SOC17,Sociala mediers inverkan på samhället är mer negativ än positiv.
-SOC18,De samhälleliga kostnaderna för artificiell intelligens kommer vida att överstiga nyttan.
+SOC18,"Riskerna med utvecklingen av artificiell intelligens är så stora att dess samhälleliga kostnader, även med bästa möjliga reglering, kommer att överstiga fördelarna."
 SOC19,Vi bör satsa på genetiskt modifierade organismer (GMO) och utforska andra former av genteknik.
 SOC20,"När lagar om hälsa och medicin stiftas bör vetenskapliga belägg gå före tradition och religiösa övertygelser."
 POL01,Maktdelningen är viktigare än snabba politiska beslut.

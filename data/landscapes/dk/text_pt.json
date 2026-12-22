@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimeter,Denmark",
-  "hemicycle_note": "Lugares no parlamento (Folketing) após as eleições de março de 2026, dispostos da esquerda para a direita. 179 deputados. Outros: 4 lugares da Gronelândia e das Ilhas Faroé.",
+  "hemicycle_note": "Lugares no parlamento (Folketing) após as eleições de Março de 2026, dispostos da esquerda para a direita. 179 deputados. Outros: 4 lugares da Gronelândia e das Ilhas Faroé.",
   "unaffiliated_label": "Outros",
   "parties": {
     "EL": {
@@ -18,8 +18,8 @@
       "founded": "1989",
       "spectrum": "Extrema-esquerda",
       "ideologies": "Socialismo democrático, Ecossocialismo",
-      "priorities": "Estado social, Ação climática, Tributar a riqueza",
-      "description": "Aliança Vermelha-Verde, partido socialista e ecologista com liderança coletiva, que apoia a Ucrânia mas critica a NATO.",
+      "priorities": "Estado social, Acção climática, Tributar a riqueza",
+      "description": "Aliança Vermelha-Verde, partido socialista e ecologista com liderança colectiva, que apoia a Ucrânia mas critica a NATO.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Red%E2%80%93Green%20Alliance%20%28Denmark%29"
     },
     "SF": {
@@ -28,8 +28,8 @@
       "founded": "1959",
       "spectrum": "Esquerda",
       "ideologies": "Ecologismo, Socialismo democrático, Europeísmo",
-      "priorities": "Ação climática, Estado social, Educação",
-      "description": "Partido Popular Socialista, verde e de esquerda, o mais votado na Dinamarca nas europeias de 2024, que junta Estado social, clima e apoio firme à Ucrânia; no governo com os sociais-democratas desde junho de 2026.",
+      "priorities": "Acção climática, Estado social, Educação",
+      "description": "Partido Popular Socialista, verde e de esquerda, o mais votado na Dinamarca nas europeias de 2024, que junta Estado social, clima e apoio firme à Ucrânia; no governo com os sociais-democratas desde Junho de 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Green%20Left%20%28Denmark%29"
     },
     "ALT": {
@@ -38,8 +38,8 @@
       "founded": "2013",
       "spectrum": "Esquerda",
       "ideologies": "Ecologismo, Progressismo",
-      "priorities": "Ação climática, Bem-estar animal, Reforma democrática",
-      "description": "Partido ecologista que quer deixar de ter o crescimento como objetivo da política.",
+      "priorities": "Acção climática, Bem-estar animal, Reforma democrática",
+      "description": "Partido ecologista que quer deixar de ter o crescimento como objectivo da política.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=The%20Alternative%20%28Denmark%29"
     },
     "S": {
@@ -58,8 +58,8 @@
       "founded": "1905",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Europeísmo",
-      "priorities": "Educação, Ação climática, Maior integração europeia",
-      "description": "Partido social-liberal, europeísta e liberal na imigração; no governo com os sociais-democratas desde junho de 2026.",
+      "priorities": "Educação, Acção climática, Maior integração europeia",
+      "description": "Partido social-liberal, europeísta e liberal na imigração; no governo com os sociais-democratas desde Junho de 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Danish%20Social%20Liberal%20Party"
     },
     "Volt": {
@@ -68,7 +68,7 @@
       "founded": "2017 (Volt Europa)",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Federalismo europeu, Progressismo",
-      "priorities": "Maior integração europeia, Ação climática, Inovação digital, Reforma democrática",
+      "priorities": "Maior integração europeia, Acção climática, Inovação digital, Reforma democrática",
       "description": "Secção nacional do Volt Europa, o primeiro partido pan-europeu. Todas as secções partilham um programa: uma UE federal e mais democrática, políticas baseadas em evidência, economia de mercado com um Estado social forte e as transições digital e climática. O Volt tem as mesmas posições em todos os países deste teste.",
       "wiki_url": "https://en.wikipedia.org/wiki/Volt_Europa"
     },
@@ -139,7 +139,7 @@
       "spectrum": "Direita",
       "ideologies": "Populismo de direita, Nacional-conservadorismo, Libertarismo",
       "priorities": "Controlo da imigração, Menos impostos, Menos burocracia, Automobilistas",
-      "description": "Partido dos Cidadãos, fundado em 2024 por Lars Boje Mathiesen depois de sair da Nova Direita. Entrou no parlamento em março de 2026 com quatro lugares, combinando uma linha dura sobre imigração e islão com menos impostos e taxas, menos burocracia e a defesa dos automobilistas.",
+      "description": "Partido dos Cidadãos, fundado em 2024 por Lars Boje Mathiesen depois de sair da Nova Direita. Entrou no parlamento em Março de 2026 com quatro lugares, combinando uma linha dura sobre imigração e islão com menos impostos e taxas, menos burocracia e a defesa dos automobilistas.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Citizens%27%20Party%20(Denmark)"
     }
   }

@@ -1,26 +1,26 @@
 id,text
-ECO01,"Privatus valdymas paprastai būna efektyvesnis už viešąjį, todėl viešąsias paslaugas, tokias kaip ligoninės, mokyklos ar viešasis transportas, turėtų teikti privatūs operatoriai, finansuojami viešomis lėšomis."
-ECO02,"Viešojo ir privataus sektorių partnerystė nėra naudinga priemonė šaliai, net jei ji gerai suderėta ir prižiūrima."
-ECO03,"Dosnios nedarbo išmokos atgraso žmones nuo darbo paieškų ir verslo kūrimo, o ilgainiui dažnai padaro daugiau žalos nei naudos."
+ECO01,"Valstybė turėtų finansuoti viešąsias paslaugas, tokias kaip sveikatos priežiūra ir švietimas, tačiau jų teikimą, kai tik įmanoma, patikėti tarpusavyje konkuruojantiems privatiems teikėjams."
+ECO02,"Viešojo ir privataus sektorių partnerystė nėra naudinga priemonė šaliai."
+ECO03,"Geriau užtikrinti dosnesnes ir ilgiau mokamas nedarbo išmokas, net jei tai sumažina paskatą nedelsiant ieškoti darbo."
 ECO04,"Kai kurios infrastruktūros ir įmonės turi likti valstybinės, nes jos yra strategiškai svarbios šalies suverenitetui."
-ECO05,"Labai svarbu suvaldyti valstybės skolą, net jei tam reikia mažinti viešąsias investicijas, viešojo sektoriaus atlyginimus ir socialines išlaidas."
+ECO05,"Kai valstybės skola didelė, jos mažinimas turėtų būti svarbesnis už viešojo sektoriaus atlyginimų ir socialinių išmokų didinimą."
 ECO06,Mažesnė darbuotojų apsauga nuo atleidimo paskatintų įmones daugiau samdyti ir pagyvintų ekonomiką bei darbo vietų kūrimą.
 ECO07,"Valstybė turėtų naudoti mokesčių lengvatas, kad nukreiptų vartojimą ar investicijas į strateginius tikslus, net jei mokesčių sistema taptų sudėtingesnė."
 ECO08,Valstybė turėtų kovoti su klimato kaita mokesčiais ir aplinkosaugos taisyklėmis.
 ECO09,"Ekonomikos reguliavimas saugo vartotojus ir darbuotojus, tačiau dažnai būna perteklinis ir smaugia ekonomiką bei verslumą."
-ECO10,"Apskritai privatus sektorius priima geresnius investicinius sprendimus nei valstybė, kuri retai žino, kur išteklius naudoti veiksmingai."
+ECO10,"Apskritai privatus sektorius priima geresnius investavimo sprendimus nei valstybė."
 ECO11,"Gyventojų pajamų mokestis turėtų būti mažiau progresinis, kad pritrauktų ir išlaikytų talentingus žmones, turinčius didesnes pajamas ir aukštesnę kvalifikaciją."
 ECO12,Paprastai pelno mokesčio mažinimas turi mažai teigiamo poveikio investicijoms ir tarptautiniam ekonomikos konkurencingumui.
-ECO13,"Dideli palikimai turėtų būti apmokestinti, nes paveldėtojai neturi jokių nuopelnų gaudami šias pajamas."
+ECO13,"Dideli palikimai turėtų būti apmokestinami reikšmingais mokesčiais, net jei turtas jau buvo apmokestintas savininkui esant gyvam."
 ECO14,Labiausiai stokojantiems skirta parama dažnai gali sukurti priklausomybę nuo valstybės ir ilgainiui būti žalinga.
-ECO15,"Paprastai kuo didesnė mokesčių našta, tuo labiau stabdoma ekonominė veikla."
+ECO15,"Kuo didesnė mokesčių našta, tuo mažesnė paskata dirbti, investuoti ir kurti įmones, o tai kenkia ilgalaikiam ekonomikos augimui."
 ECO16,Daugeliu atvejų laisvoji prekyba pagerina visų dalyvaujančių šalių gerovę.
 ECO17,"Europos bendroji rinka buvo naudinga valstybių narių ekonomikoms."
 ECO18,"Europos Sąjunga turėtų atsižvelgti į geopolitinius ir strateginius sumetimus, o ne laisvai prekiauti su visomis šalimis nepaisant jų vertybių ir politikos."
 ECO19,"Jei kadaise stipri šalies pramonės šaka kenčia nuo tarptautinės konkurencijos, valstybė turėtų ją remti arba saugoti."
 ECO20,"Įmonės turėtų galėti laisvai perkelti gamybą į užsienį, kai tai mažina jų sąnaudas, net jei dėl to šalyje prarandamos darbo vietos."
 SOC01,Pramoginis kanapių vartojimas turėtų būti draudžiamas.
-SOC02,"Vaikus turėtų auginti motina ir tėvas, todėl tos pačios lyties poroms neturėtų būti leidžiama įvaikinti."
+SOC02,"Tos pačios lyties poros turėtų turėti tokias pačias įvaikinimo teises kaip skirtingų lyčių poros."
 SOC03,Eutanazija turėtų būti draudžiama.
 SOC04,"Visuomenės turėtų labiau atsižvelgti į gyvūnų gerovę, net jei tai kelia grėsmę nacionalinėms tradicijoms."
 SOC05,"Labai svarbu, kad mokykla mokytų vaikus apie žmonių patirties įvairovę – įskaitant diskriminaciją dėl rasės, lyties ar seksualinės orientacijos, – kad kurtume teisingesnę ir empatiškesnę visuomenę."
@@ -36,7 +36,7 @@ SOC14,"Imigrantai turėtų privalėti išmokti priimančiosios šalies kalbą, n
 SOC15,Imigrantai neturėtų turėti tokių pačių teisinių ir pilietinių teisių kaip vietos gyventojai.
 SOC16,"Investicijos į technologijų pažangą (pvz., švarią energiją, energijos vartojimo efektyvumą ir elektromobilius), o ne vartojimo mažinimas, yra geriausias būdas kovoti su klimato kaita ir saugoti aplinką."
 SOC17,Socialinių tinklų poveikis visuomenei labiau neigiamas nei teigiamas.
-SOC18,Dirbtinio intelekto socialinės sąnaudos gerokai viršys jo naudą.
+SOC18,"Dirbtinio intelekto kūrimo rizika tokia didelė, kad net ir esant geriausiam įmanomam reguliavimui jo socialinės sąnaudos viršys naudą."
 SOC19,Turėtume remtis genetiškai modifikuotais organizmais (GMO) ir tyrinėti kitas genų inžinerijos formas.
 SOC20,"Leidžiant sveikatos ir medicinos įstatymus, moksliniai įrodymai turėtų būti svarbesni už tradicijas ir religinius įsitikinimus."
 POL01,Valdžių padalijimas yra svarbesnis už politinių sprendimų greitį.
