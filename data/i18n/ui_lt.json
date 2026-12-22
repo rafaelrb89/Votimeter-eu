@@ -147,5 +147,6 @@
   "web_answer_more": "Atsakinėti toliau",
   "web_axes_missing": "Per mažai atsakymų: {axes}. Jūsų rezultatas daugiausia remiasi kitomis dimensijomis.",
   "web_compass_no_you": "Jūsų padėtis kompase nerodoma, nes atsakėte į per mažai ekonominių ar socialinių klausimų.",
-  "web_no_seats": "Neturi vietų dabartiniame parlamente: {party}."
+  "web_no_seats": "Neturi vietų dabartiniame parlamente: {party}.",
+  "web_parties_same_questions": "Partijų pozicijos čia apskaičiuojamos pagal tuos pačius {n} klausimus, į kuriuos atsakėte, kad palyginimas būtų sąžiningas."
 }

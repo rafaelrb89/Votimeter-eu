@@ -147,5 +147,6 @@
   "web_answer_more": "Weiter antworten",
   "web_axes_missing": "Zu wenige Antworten bei: {axes}. Ihr Ergebnis stützt sich vor allem auf die anderen Dimensionen.",
   "web_compass_no_you": "Ihre Position wird im Kompass nicht angezeigt, weil Sie zu wenige wirtschaftliche oder gesellschaftliche Fragen beantwortet haben.",
-  "web_no_seats": "Keine Sitze im aktuellen Parlament: {party}."
+  "web_no_seats": "Keine Sitze im aktuellen Parlament: {party}.",
+  "web_parties_same_questions": "Die Positionen der Parteien werden hier aus denselben {n} Fragen berechnet, die Sie beantwortet haben, damit der Vergleich fair ist."
 }

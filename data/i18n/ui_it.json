@@ -147,5 +147,6 @@
   "web_answer_more": "Continua a rispondere",
   "web_axes_missing": "Troppe poche risposte su: {axes}. Il risultato si basa soprattutto sulle altre dimensioni.",
   "web_compass_no_you": "La tua posizione non compare sulla bussola perché hai risposto a troppe poche domande economiche o sociali.",
-  "web_no_seats": "Senza seggi nel parlamento attuale: {party}."
+  "web_no_seats": "Senza seggi nel parlamento attuale: {party}.",
+  "web_parties_same_questions": "Le posizioni dei partiti sono calcolate qui sulle stesse {n} domande a cui hai risposto, così il confronto avviene ad armi pari."
 }

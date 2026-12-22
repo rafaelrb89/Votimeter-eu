@@ -147,5 +147,6 @@
   "web_answer_more": "Pokračovať v odpovedaní",
   "web_axes_missing": "Príliš málo odpovedí v oblasti: {axes}. Výsledok sa opiera najmä o ostatné dimenzie.",
   "web_compass_no_you": "Vaša pozícia sa v kompase nezobrazuje, pretože ste odpovedali na príliš málo ekonomických alebo spoločenských otázok.",
-  "web_no_seats": "Bez mandátov v súčasnom parlamente: {party}."
+  "web_no_seats": "Bez mandátov v súčasnom parlamente: {party}.",
+  "web_parties_same_questions": "Pozície strán sa tu počítajú z rovnakých {n} otázok, na ktoré ste odpovedali, aby bolo porovnanie férové."
 }

@@ -147,5 +147,6 @@
   "web_answer_more": "Lean ort ag freagairt",
   "web_axes_missing": "Ró-bheagán freagraí ar: {axes}. Braitheann do thoradh go príomha ar na toisí eile.",
   "web_compass_no_you": "Ní thaispeántar do shuíomh ar an gcompás mar gur fhreagair tú ró-bheagán ceisteanna eacnamaíocha nó sóisialta.",
-  "web_no_seats": "Gan suíocháin sa pharlaimint reatha: {party}."
+  "web_no_seats": "Gan suíocháin sa pharlaimint reatha: {party}.",
+  "web_parties_same_questions": "Ríomhtar suíomhanna na bpáirtithe anseo ó na {n} cheist chéanna a d'fhreagair tú, ionas go ndéantar comparáid chothrom."
 }

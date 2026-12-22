@@ -147,5 +147,6 @@
   "web_answer_more": "Fortsätt svara",
   "web_axes_missing": "För få svar inom: {axes}. Ditt resultat bygger främst på de andra dimensionerna.",
   "web_compass_no_you": "Din position visas inte i kompassen eftersom du har besvarat för få ekonomiska eller sociala frågor.",
-  "web_no_seats": "Inga mandat i det nuvarande parlamentet: {party}."
+  "web_no_seats": "Inga mandat i det nuvarande parlamentet: {party}.",
+  "web_parties_same_questions": "Partiernas positioner beräknas här utifrån samma {n} frågor som du har besvarat, så att jämförelsen sker på lika villkor."
 }

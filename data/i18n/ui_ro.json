@@ -147,5 +147,6 @@
   "web_answer_more": "Continuați să răspundeți",
   "web_axes_missing": "Prea puține răspunsuri la: {axes}. Rezultatul se bazează mai ales pe celelalte dimensiuni.",
   "web_compass_no_you": "Poziția dumneavoastră nu apare pe busolă, deoarece ați răspuns la prea puține întrebări economice sau sociale.",
-  "web_no_seats": "Fără mandate în parlamentul actual: {party}."
+  "web_no_seats": "Fără mandate în parlamentul actual: {party}.",
+  "web_parties_same_questions": "Pozițiile partidelor sunt calculate aici pe baza acelorași {n} întrebări la care ați răspuns, pentru ca comparația să fie echitabilă."
 }

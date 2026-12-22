@@ -147,5 +147,6 @@
   "web_answer_more": "Svar videre",
   "web_axes_missing": "For få svar om: {axes}. Dit resultat bygger mest på de andre dimensioner.",
   "web_compass_no_you": "Din placering vises ikke på kompasset, fordi du har besvaret for få økonomiske eller sociale spørgsmål.",
-  "web_no_seats": "Ingen mandater i det nuværende parlament: {party}."
+  "web_no_seats": "Ingen mandater i det nuværende parlament: {party}.",
+  "web_parties_same_questions": "Partiernes placeringer beregnes her ud fra de samme {n} spørgsmål, som du har besvaret, så du sammenlignes på lige fod."
 }

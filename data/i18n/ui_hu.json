@@ -147,5 +147,6 @@
   "web_answer_more": "Válaszolok tovább",
   "web_axes_missing": "Túl kevés válasz ebben: {axes}. Az eredmény főként a többi dimenzión alapul.",
   "web_compass_no_you": "Az Ön helye nem jelenik meg az iránytűn, mert túl kevés gazdasági vagy társadalmi kérdésre válaszolt.",
-  "web_no_seats": "Nincs mandátuma a jelenlegi parlamentben: {party}."
+  "web_no_seats": "Nincs mandátuma a jelenlegi parlamentben: {party}.",
+  "web_parties_same_questions": "A pártok helyzetét itt ugyanabból a(z) {n} kérdésből számoljuk, amelyekre Ön válaszolt, hogy az összehasonlítás egyenlő feltételek mellett történjen."
 }

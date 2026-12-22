@@ -147,5 +147,6 @@
   "web_answer_more": "Nastavite odgovarati",
   "web_axes_missing": "Premalo odgovora u području: {axes}. Rezultat se uglavnom temelji na ostalim dimenzijama.",
   "web_compass_no_you": "Vaš položaj nije prikazan na kompasu jer ste odgovorili na premalo gospodarskih ili društvenih pitanja.",
-  "web_no_seats": "Bez zastupnika u sadašnjem parlamentu: {party}."
+  "web_no_seats": "Bez zastupnika u sadašnjem parlamentu: {party}.",
+  "web_parties_same_questions": "Položaji stranaka ovdje se izračunavaju iz istih {n} pitanja na koja ste odgovorili, kako bi usporedba bila ravnopravna."
 }

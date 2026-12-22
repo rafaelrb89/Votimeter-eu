@@ -147,5 +147,6 @@
   "web_answer_more": "Kompli wieġeb",
   "web_axes_missing": "Ftit wisq tweġibiet fuq: {axes}. Ir-riżultat tiegħek jistrieħ l-aktar fuq id-dimensjonijiet l-oħra.",
   "web_compass_no_you": "Il-pożizzjoni tiegħek ma tidhirx fuq il-boxxla għax wieġibt ftit wisq mistoqsijiet ekonomiċi jew soċjali.",
-  "web_no_seats": "L-ebda siġġu fil-parlament attwali: {party}."
+  "web_no_seats": "L-ebda siġġu fil-parlament attwali: {party}.",
+  "web_parties_same_questions": "Il-pożizzjonijiet tal-partiti hawn huma kkalkulati mill-istess {n} mistoqsijiet li wieġibt, biex titqabbel fuq l-istess bażi."
 }
