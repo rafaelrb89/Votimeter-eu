@@ -141,5 +141,11 @@
   "sub_pol_sovereignty_desc": "Verdere Europese en internationale integratie of besluiten op nationaal niveau houden.",
   "web_privacy": "**Privacy:** Votimeter gebruikt geen cookies, geen analysetools en geen tracking. Je antwoorden worden alleen in je eigen browser bewaard en nergens naartoe gestuurd.",
   "web_tie_note": "Gelijkspel: deze partijen liggen even dicht bij je antwoorden en staan daarom in alfabetische volgorde.",
-  "share_text_tie": "Ik heb de Votimeter-test gedaan! Ik sta even dicht bij {party} ({affinity}). Ontdek waar jij staat:"
+  "share_text_tie": "Ik heb de Votimeter-test gedaan! Ik sta even dicht bij {party} ({affinity}). Ontdek waar jij staat:",
+  "web_too_few_title": "Nog niet genoeg antwoorden",
+  "web_too_few_text": "Je hebt {n} vragen beantwoord. Voor een partijmatch zijn minstens {min} antwoorden nodig, zodat die jouw standpunten weerspiegelt en niet het toeval.",
+  "web_answer_more": "Verder antwoorden",
+  "web_axes_missing": "Te weinig antwoorden bij: {axes}. Je uitslag steunt vooral op de andere dimensies.",
+  "web_compass_no_you": "Je positie staat niet in het kompas, omdat je te weinig economische of sociale vragen hebt beantwoord.",
+  "web_no_seats": "Geen zetels in het huidige parlement: {party}."
 }

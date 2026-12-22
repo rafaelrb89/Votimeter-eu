@@ -141,5 +141,11 @@
   "sub_pol_sovereignty_desc": "Gilinti Europos ir tarptautinę integraciją ar palikti sprendimus nacionaliniu lygmeniu.",
   "web_privacy": "**Privatumas:** Votimeter nenaudoja slapukų, analitikos ar sekimo. Jūsų atsakymai saugomi tik jūsų naršyklėje ir niekur nesiunčiami.",
   "web_tie_note": "Lygiosios: šios partijos vienodai artimos jūsų atsakymams, todėl jos pateikiamos abėcėlės tvarka.",
-  "share_text_tie": "Atlikau Votimeter testą! Man vienodai artimos – {party} ({affinity}). Sužinokite, kur esate jūs:"
+  "share_text_tie": "Atlikau Votimeter testą! Man vienodai artimos – {party} ({affinity}). Sužinokite, kur esate jūs:",
+  "web_too_few_title": "Atsakymų dar nepakanka",
+  "web_too_few_text": "Atsakėte į {n} klausimų. Partijos atitikčiai reikia bent {min} atsakymų, kad ji atspindėtų jūsų pažiūras, o ne atsitiktinumą.",
+  "web_answer_more": "Atsakinėti toliau",
+  "web_axes_missing": "Per mažai atsakymų: {axes}. Jūsų rezultatas daugiausia remiasi kitomis dimensijomis.",
+  "web_compass_no_you": "Jūsų padėtis kompase nerodoma, nes atsakėte į per mažai ekonominių ar socialinių klausimų.",
+  "web_no_seats": "Neturi vietų dabartiniame parlamente: {party}."
 }

@@ -141,5 +141,11 @@
   "sub_pol_sovereignty_desc": "Poglobiti evropsko in mednarodno povezovanje ali ohraniti odločanje na nacionalni ravni.",
   "web_privacy": "**Zasebnost:** Votimeter ne uporablja piškotkov, analitike ali sledenja. Vaši odgovori so shranjeni samo v vašem brskalniku in se nikamor ne pošiljajo.",
   "web_tie_note": "Izenačeno: te stranke so enako blizu vašim odgovorom, zato so navedene po abecednem vrstnem redu.",
-  "share_text_tie": "Opravil sem test Votimeter! Enako blizu so mi: {party} ({affinity}). Poglej, kje si ti:"
+  "share_text_tie": "Opravil sem test Votimeter! Enako blizu so mi: {party} ({affinity}). Poglej, kje si ti:",
+  "web_too_few_title": "Odgovorov še ni dovolj",
+  "web_too_few_text": "Odgovorili ste na {n} vprašanj. Za ujemanje s stranko je potrebnih vsaj {min} odgovorov, da odraža vaša stališča in ne naključja.",
+  "web_answer_more": "Nadaljujte z odgovarjanjem",
+  "web_axes_missing": "Premalo odgovorov na področju: {axes}. Rezultat temelji predvsem na drugih razsežnostih.",
+  "web_compass_no_you": "Vaš položaj na kompasu ni prikazan, ker ste odgovorili na premalo gospodarskih ali družbenih vprašanj.",
+  "web_no_seats": "Brez sedežev v sedanjem parlamentu: {party}."
 }

@@ -141,5 +141,11 @@
   "sub_pol_sovereignty_desc": "Approfondire l'integrazione europea e internazionale o mantenere le decisioni a livello nazionale.",
   "web_privacy": "**Privacy:** Votimeter non usa cookie, strumenti di analisi né tracciamento. Le tue risposte restano solo nel tuo browser e non vengono mai inviate altrove.",
   "web_tie_note": "Parità: questi partiti sono ugualmente vicini alle tue risposte, perciò sono elencati in ordine alfabetico.",
-  "share_text_tie": "Ho fatto il test Votimetro! Sono ugualmente vicino a {party} ({affinity}). Scopri dove ti collochi:"
+  "share_text_tie": "Ho fatto il test Votimetro! Sono ugualmente vicino a {party} ({affinity}). Scopri dove ti collochi:",
+  "web_too_few_title": "Non ci sono ancora abbastanza risposte",
+  "web_too_few_text": "Hai risposto a {n} domande. Per indicare un partito servono almeno {min} risposte, così che il risultato rifletta le tue opinioni e non il caso.",
+  "web_answer_more": "Continua a rispondere",
+  "web_axes_missing": "Troppe poche risposte su: {axes}. Il risultato si basa soprattutto sulle altre dimensioni.",
+  "web_compass_no_you": "La tua posizione non compare sulla bussola perché hai risposto a troppe poche domande economiche o sociali.",
+  "web_no_seats": "Senza seggi nel parlamento attuale: {party}."
 }

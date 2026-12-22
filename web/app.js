@@ -143,7 +143,9 @@
     return html;
   }
 
-  function compass(valueOf) {
+  const MIN_ANSWERS_OVERALL = 12; // below this no party match is shown
+  const MIN_ANSWERS_PER_AXIS = 4; // below this an axis score is not shown (not drawn as a centrist 0)
+  function compass(valueOf, minPerAxis = 0) {
     const scores = {};
     for (const axis of AXES) {
       let sum = 0;
@@ -155,7 +157,7 @@
         sum += v * q.multiplier;
         n += 1;
       }
-      scores[axis] = n ? Math.max(-1, Math.min(1, sum / (2 * n))) : 0;
+      scores[axis] = n && n >= minPerAxis ? Math.max(-1, Math.min(1, sum / (2 * n))) : null;
     }
     return scores;
   }
@@ -177,7 +179,7 @@
     return scores;
   }
   const isFullTest = () => state.kind === "full" && state.sequence.length === allIds().length;
-  const userCompass = () => compass((id) => state.answers[id]);
+  const userCompass = () => compass((id) => state.answers[id], MIN_ANSWERS_PER_AXIS);
   const partyCompass = (code) => compass((id) => landscape().positions[code][qIndex[id]]);
 
   // -------------------------------------------------------------- hemicycle
@@ -443,6 +445,13 @@
       view.innerHTML = `<section class="midpoint"><h1 class="section-title">${esc(t("no_answers"))}</h1><div class="btn-row"><button class="btn btn-primary" data-action="restart">${esc(t("restart"))}</button></div></section>`;
       return;
     }
+    if (n < MIN_ANSWERS_OVERALL) {
+      view.innerHTML = `<section class="midpoint"><h1 class="section-title">${esc(t("web_too_few_title"))}</h1>
+        <p class="prose">${esc(t("web_too_few_text", { n, min: MIN_ANSWERS_OVERALL }))}</p>
+        <div class="btn-row"><button class="btn btn-primary" data-action="answer-more">${esc(t("web_answer_more"))}</button>
+          <button class="btn" data-action="restart">${esc(t("restart"))}</button></div></section>`;
+      return;
+    }
     const ranking = affinity(answers);
     const top = ranking[0];
     const leaders = ranking.filter((r) => r.rank === 1).map((r) => r.code);
@@ -450,6 +459,11 @@
     // Whole percentages unless two parties with different scores would then look tied.
     const decimals = ranking.some((r, i) => i && r.dist !== ranking[i - 1].dist && Math.round(r.score * 100) === Math.round(ranking[i - 1].score * 100)) ? 1 : 0;
     const pctR = (x) => `${(x * 100).toFixed(decimals)}%`;
+    const seated = new Set(landscape().hemicycle.filter(([, seats]) => seats > 0).map(([code]) => code));
+    const seatedLeaders = leaders.filter((c) => seated.has(c));
+    const unseatedLeaders = leaders.filter((c) => !seated.has(c));
+    const you = userCompass();
+    const thinAxes = AXES.filter((a) => you[a] === null);
     const chip = (code) => `<span class="party"><span class="swatch" style="background:${partyColor(code)}"></span>${esc(code)}</span>`;
     const nShort = shortIds().length;
     const basis = state.kind === "short" && state.sequence.length === nShort && n === nShort
@@ -466,13 +480,15 @@
         <p class="verdict-name">${leaders.map((c) => esc(partyInfo(c).name || "")).filter(Boolean).join(" · ")}</p>
         <p class="verdict-score"><strong>${pctR(top.score)}</strong><span>${esc(t("web_match"))}</span></p>
         ${tie ? `<p class="basis">${esc(t("web_tie_note"))}</p>` : ""}
+        ${thinAxes.length ? `<p class="basis">${esc(t("web_axes_missing", { axes: listText(thinAxes.map((a) => t("web_axis_" + a))) }))}</p>` : ""}
         <p class="basis">${esc(basis)}</p>
       </div>
       <figure class="chamber" style="margin:0"></figure>`;
     view.appendChild(verdict);
     const fig = verdict.querySelector(".chamber");
-    if (drawHemicycle(fig, { focus: leaders, static: true })) {
-      fig.insertAdjacentHTML("beforeend", `${legendHtml(leaders)}<figcaption class="small">${esc(lt("hemicycle_note"))}</figcaption>`);
+    if (drawHemicycle(fig, { focus: seatedLeaders, static: true })) {
+      if (unseatedLeaders.length) fig.insertAdjacentHTML("beforeend", `<p class="seat-note">${esc(t("web_no_seats", { party: listText(unseatedLeaders) }))}</p>`);
+      fig.insertAdjacentHTML("beforeend", `${legendHtml(seatedLeaders)}<figcaption class="small">${esc(lt("hemicycle_note"))}</figcaption>`);
     }
 
     // 2. Ranking
@@ -493,7 +509,6 @@
     view.appendChild(rank);
 
     // 3. Compass, then the three dimensions; after the full test each one opens into its four sub-axes
-    const you = userCompass();
     const parties = landscape().parties.map((p) => ({ code: p.code, color: p.color, ...partyCompass(p.code) }));
     const full = isFullTest();
     const subYou = full ? subaxisScores((id) => state.answers[id]) : {};
@@ -509,6 +524,7 @@
       <figure class="compass" style="margin:0"></figure>`;
     view.appendChild(comp);
     drawCompass(comp.querySelector(".compass"), you, parties);
+    if (you.economic === null || you.social === null) comp.insertAdjacentHTML("beforeend", `<p class="small">${esc(t("web_compass_no_you"))}</p>`);
 
     const dims = document.createElement("section");
     dims.className = "section";
@@ -518,7 +534,7 @@
       <div class="strips">
         ${AXES.map((a) => `
           <div class="strip">
-            <div class="strip-head"><h3>${esc(t("web_axis_" + a))}</h3><span class="strip-score">${esc(t("you"))} ${signed(shown(a, you[a]))}</span></div>
+            <div class="strip-head"><h3>${esc(t("web_axis_" + a))}</h3><span class="strip-score">${you[a] === null ? esc(t("subaxis_insufficient")) : `${esc(t("you"))} ${signed(shown(a, you[a]))}`}</span></div>
             <p class="strip-desc">${esc(firstSentence(stripLabel(t("axis_" + a + "_desc"))))}</p>
             <div class="strip-plot" data-axis="${a}"></div>
             <div class="spectrum-ends"><span>${esc(t(endKeys(a)[0]))}</span><span>${esc(t(endKeys(a)[1]))}</span></div>
@@ -653,16 +669,19 @@
       el.setAttribute("y", box.y + 11);
     };
     for (const p of parties) placed.push({ x: X(p.economic) - 6, y: Y(p.social) - 6, w: 12, h: 12 });
-    placed.push({ x: X(you.economic) - 9, y: Y(you.social) - 9, w: 18, h: 18 });
+    const hasYou = you.economic !== null && you.social !== null;
+    if (hasYou) placed.push({ x: X(you.economic) - 9, y: Y(you.social) - 9, w: 18, h: 18 });
 
     for (const p of parties) {
       const c = svg("circle", { cx: X(p.economic), cy: Y(p.social), r: 6, class: "party-dot" }, root);
       c.style.fill = p.color;
       svg("title", {}, c).textContent = `${p.code}: ${signed(p.economic)}, ${signed(shown("social", p.social))}`;
     }
-    const yx = X(you.economic), yy = Y(you.social);
-    svg("path", { d: `M${yx} ${yy - 10} L${yx + 9} ${yy + 6} L${yx - 9} ${yy + 6} Z`, class: "you-mark" }, root);
-    addLabel(t("you"), yx + 3, yy, "you-label");
+    if (hasYou) {
+      const yx = X(you.economic), yy = Y(you.social);
+      svg("path", { d: `M${yx} ${yy - 10} L${yx + 9} ${yy + 6} L${yx - 9} ${yy + 6} Z`, class: "you-mark" }, root);
+      addLabel(t("you"), yx + 3, yy, "you-label");
+    }
     for (const p of parties) addLabel(p.code, X(p.economic), Y(p.social), "dot-label");
   }
 
@@ -746,6 +765,13 @@
       back,
       "see-results": () => { state.mode = "results"; render(); focusView(); },
       continue: continueFull,
+      "answer-more": () => {
+        const i = state.sequence.findIndex((id) => state.answers[id] === undefined);
+        state.idx = i < 0 ? 0 : i;
+        state.mode = "quiz";
+        render();
+        focusView();
+      },
       "toggle-sub": () => {
         const open = el.getAttribute("aria-expanded") !== "true";
         el.setAttribute("aria-expanded", String(open));

@@ -141,5 +141,11 @@
   "sub_pol_sovereignty_desc": "Lánpháirtíocht Eorpach agus idirnáisiúnta níos doimhne nó cinntí a choinneáil ar an leibhéal náisiúnta.",
   "web_privacy": "**Príobháideachas:** Ní úsáideann Votimeter fianáin, anailísíocht ná rianú. Ní stóráiltear do fhreagraí ach i do bhrabhsálaí féin agus ní sheoltar áit ar bith iad.",
   "web_tie_note": "Comhscór: tá na páirtithe seo chomh gar céanna do do fhreagraí, mar sin tá siad in ord aibítre.",
-  "share_text_tie": "Rinne mé tástáil Votimeter! Tá mé chomh gar céanna do {party} ({affinity}). Faigh amach cá seasann tusa:"
+  "share_text_tie": "Rinne mé tástáil Votimeter! Tá mé chomh gar céanna do {party} ({affinity}). Faigh amach cá seasann tusa:",
+  "web_too_few_title": "Níl go leor freagraí fós",
+  "web_too_few_text": "D'fhreagair tú {n} cheist. Teastaíonn {min} fhreagra ar a laghad chun páirtí a mheaitseáil, ionas go léireoidh sé do thuairimí agus nach seans é.",
+  "web_answer_more": "Lean ort ag freagairt",
+  "web_axes_missing": "Ró-bheagán freagraí ar: {axes}. Braitheann do thoradh go príomha ar na toisí eile.",
+  "web_compass_no_you": "Ní thaispeántar do shuíomh ar an gcompás mar gur fhreagair tú ró-bheagán ceisteanna eacnamaíocha nó sóisialta.",
+  "web_no_seats": "Gan suíocháin sa pharlaimint reatha: {party}."
 }
