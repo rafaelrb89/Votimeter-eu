@@ -23,19 +23,19 @@ SOC01,Rekreativna uporaba konoplje bi morala biti prepovedana.
 SOC02,"Istospolni pari bi morali imeti enake pravice do posvojitve kot raznospolni pari."
 SOC03,Evtanazija bi morala biti prepovedana.
 SOC04,"Družbe bi morale dajati večji pomen dobrobiti živali, tudi če to ogroža nacionalne tradicije."
-SOC05,"Bistveno je, da šola otroke uči o raznolikosti človeških izkušenj – tudi o diskriminaciji zaradi porekla, spola ali spolne usmerjenosti –, da bi zgradili pravičnejšo in bolj empatično družbo."
+SOC05,"Šole naj imajo dejavno vlogo v boju proti predsodkom, povezanim z etničnim poreklom, spolom in spolno usmerjenostjo, tudi kadar odražajo vrednote, ki jih otroci prinesejo iz družine."
 SOC06,"Enake možnosti med spoloma in etničnimi skupinami niso dovolj; zagotoviti je treba enake rezultate, zlasti s trajnimi kvotami v javnem in zasebnem sektorju."
 SOC07,Vera bi morala ostati popolnoma zunaj javnih šol.
-SOC08,Država bi morala biti strpna do verskih manjšin v državi.
+SOC08,"Verska svoboda naj vključuje pravico do nošenja verskih simbolov in oblačil v javnem prostoru, tudi kadar so tuji prevladujoči kulturi države."
 SOC09,"Cerkev ima v družbi pozitivno in pomembno vlogo, zato ne bi smela plačevati davkov."
 SOC10,Prevladujoča in kulturno pomembna vera je ključna za družbeno kohezijo države.
 SOC11,"Skupnosti z različnimi kulturami obogatijo družbo, ne da bi ogrožale nacionalno kulturo."
 SOC12,"Priseljevanje bi moralo biti preprosto, saj velika večina priseljencev želi zgraditi boljše življenje v sožitju z domačim prebivalstvom in pozitivno prispeva k državi."
-SOC13,"Ni prav stigmatizirati družbene skupine, tudi če je manjšina te skupine povezana z neprimernim ali nezakonitim vedenjem."
+SOC13,"Pripadnost osebe določeni družbeni skupini ne bi smela vplivati na to, kako jo obravnavajo oblasti, tudi kadar je ta skupina statistično povezana z višjo stopnjo kriminala."
 SOC14,"Priseljenci bi morali biti dolžni naučiti se jezika države gostiteljice, tudi če spoštujejo zakone."
 SOC15,Priseljenci ne bi smeli imeti enakih pravnih in državljanskih pravic kot domače prebivalstvo.
 SOC16,"Vlaganje v tehnološki napredek (na primer čisto energijo, energetsko učinkovitost in električne avtomobile) – ne zmanjševanje porabe – je najboljši način za boj proti podnebnim spremembam in varovanje okolja."
-SOC17,Vpliv družbenih omrežij na družbo je bolj negativen kot pozitiven.
+SOC17,"Na splošno bi bilo treba razvoj novih tehnologij omejiti, dokler ni razumnih zagotovil, da bodo njihovi učinki na družbo pozitivni."
 SOC18,"Tveganja, povezana z razvojem umetne inteligence, so tolikšna, da bodo njeni družbeni stroški tudi ob najboljši možni regulaciji presegli koristi."
 SOC19,Morali bi staviti na gensko spremenjene organizme (GSO) in raziskovati druge oblike genskega inženiringa.
 SOC20,"Pri sprejemanju zakonov o zdravju in medicini bi morali imeti znanstveni dokazi prednost pred tradicijo in verskim prepričanjem."
@@ -43,19 +43,19 @@ POL01,Delitev oblasti je pomembnejša od hitrosti političnega odločanja.
 POL02,"Trajen družbeni in politični napredek prihaja od močnih, razsvetljenih voditeljev, ne od dialoga in kompromisa med različnimi deli družbe."
 POL03,"V demokraciji so nujni močni mehanizmi medsebojnega nadzora oblasti, tudi če zaradi njih politični sistem postane bolj zapleten in nepregleden, odgovornost pa težje določljiva."
 POL04,"Pomembno je, da so javni uslužbenci zaščiteni pred političnimi pritiski, tudi če to otežuje reforme javne uprave."
-POL05,"Politični sistem moje države potrebuje temeljito prenovo, saj njegovih institucij ni mogoče reformirati in izboljšati."
+POL05,"Kadar politične institucije sistematično preprečujejo spremembe, ki si jih želi prebivalstvo, je lahko upravičen prelom z veljavnimi ustavnimi pravili."
 POL06,"Ustava bi morala varovati pravice posameznika brez diskriminacije manjšin, ne glede na voljo večine."
-POL07,"Država bi si morala prizadevati urejati medije, da se lažne novice ne bi širile."
+POL07,"Vlada bi morala imeti možnost zavrniti posredovanje informacij medijem, ki jih ima za namerno pristranske ali nepoštene."
 POL08,"Glavni cilj zaporskega sistema bi moralo biti strogo kaznovanje za odvračanje od kriminala, ne resocializacija storilcev."
 POL09,"Svobodo izražanja je treba varovati, tudi ko žali zatirane manjšine ali avtoritete ali je usmerjena proti državnim simbolom, dokler ne spodbuja k nasilju."
-POL10,"Nekaterih svoboščin se nikoli ne bi smelo omejiti, niti začasno niti ob izrednih dogodkih (kot sta vojna ali pandemija)."
+POL10,"Široka uporaba kamer s prepoznavanjem obrazov v javnem prostoru je sprejemljiva, če bistveno pomaga zmanjšati kriminal."
 POL11,"Pomembneje je zagotoviti, da so kriminalci in podkupljivci ujeti in kaznovani, kot zagotoviti, da nedolžni niso neupravičeno preganjani ali obsojeni."
 POL12,"Evropska unija ne bi smela pomagati liberalnim demokracijam proti agresiji avtokratskih držav, ne gospodarsko ne z vojaško podporo."
 POL13,"Najboljši način za reševanje zapletenih diplomatskih vprašanj, kot je izraelsko-palestinski konflikt, je, da mednarodna skupnost okrepi mednarodne organizacije, kot so Združeni narodi."
 POL14,"Gospodarske sankcije so dober način za obsodbo zunanjepolitičnih dejanj, s katerimi se ne strinjamo, in za promocijo vrednot države v svetu."
 POL15,"Vojaška zavezništva z državami s podobnimi vrednotami, kot je Nato, so najboljše jamstvo za trajen mir, tudi če v najslabšem primeru pomenijo vpletenost v vojno."
 POL16,"Vstop v Evropsko unijo je bil koristen in nadaljnje evropsko povezovanje je zaželeno, tudi če pomeni večji prenos nacionalne suverenosti."
-POL17,"Biti del močnejše Evropske unije bi moji državi dolgoročno koristilo, tudi če bi to kratkoročno na nekaterih področjih, kot sta kmetijska in ribiška politika, prineslo stroške."
+POL17,"Zunanjepolitične odločitve Evropske unije bi morale biti lahko sprejete s kvalificirano večino, tudi kadar vlada moje države nasprotuje."
 POL18,"Težave, kot so podnebne spremembe in mednarodna davčna utaja, je mogoče rešiti z nacionalnimi politikami, brez mednarodnega sodelovanja in političnega povezovanja."
 POL19,Izdaja skupnega evropskega dolga je pomemben in zaželen korak v prihodnjem evropskem povezovanju.
 POL20,"Razvite države nimajo moralne dolžnosti sprejemati beguncev, ki bežijo iz svoje države zaradi vojne ali podnebnih sprememb."
