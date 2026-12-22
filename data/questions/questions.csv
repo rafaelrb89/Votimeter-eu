@@ -50,7 +50,7 @@ POL08,political,pol_liberties,-1,0
 POL09,political,pol_liberties,1,1
 POL10,political,pol_liberties,-1,0
 POL11,political,pol_liberties,-1,1
-POL12,political,pol_world,-1,0
+POL12,political,pol_world,1,0
 POL13,political,pol_world,1,1
 POL14,political,pol_world,1,0
 POL15,political,pol_world,1,1
