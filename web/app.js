@@ -41,7 +41,6 @@
   const md = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>");
   const fill = (s, vars) => String(s).replace(/\{(\w+)\}/g, (m, k) => (vars && k in vars ? vars[k] : m));
   const t = (key, vars) => fill(DATA.languages[state.lang].ui[key] ?? key, vars);
-  const pct = (x) => `${Math.round(x * 100)}%`;
   const signed = (x) => (x > 0 ? "+" : x < 0 ? "−" : "") + Math.abs(x).toFixed(2);
   const landscape = () => DATA.landscapes.find((l) => l.id === state.landscape);
   // Landscape texts: the chosen language where written, English otherwise.
@@ -109,9 +108,39 @@
       .map((p) => {
         const pos = L.positions[p.code];
         const dist = ids.reduce((sum, id) => sum + Math.abs(pos[qIndex[id]] - answers[id]), 0);
-        return { code: p.code, score: Math.min(1, Math.max(0, 1 - dist / (4 * ids.length))) };
+        return { code: p.code, dist, score: Math.min(1, Math.max(0, 1 - dist / (4 * ids.length))) };
       })
-      .sort((a, b) => b.score - a.score);
+      // Equal distances are true ties: never let data order pick a winner. Tied parties share a rank
+      // and are listed alphabetically, which is neutral and easy to explain.
+      .sort((a, b) => a.dist - b.dist || a.code.localeCompare(b.code, "en", { sensitivity: "base" }))
+      .map((r, i, all) => {
+        r.rank = i && r.dist === all[i - 1].dist ? all[i - 1].rank : i + 1;
+        return r;
+      });
+  }
+
+  // "A, B and C" in the interface language, as plain text.
+  function listText(items) {
+    try { return new Intl.ListFormat(state.lang, { type: "conjunction" }).format(items); } catch (e) { return items.join(", "); }
+  }
+
+  // The same as HTML; `wrap` turns each item into markup.
+  function listJoin(items, wrap = (x) => esc(x)) {
+    let parts;
+    try {
+      parts = new Intl.ListFormat(state.lang, { type: "conjunction" }).formatToParts(items);
+    } catch (e) {
+      parts = items.flatMap((x, i) => (i ? [{ type: "literal", value: ", " }, { type: "element", value: x }] : [{ type: "element", value: x }]));
+    }
+    // Keep a trailing comma on the same line as its item.
+    let html = "";
+    parts.forEach((p, i) => {
+      if (p.type !== "element") return;
+      const next = parts[i + 1] && parts[i + 1].type === "literal" ? parts[i + 1].value : "";
+      const m = next.match(/^([,،、]*)([\s\S]*)$/);
+      html += `<span class="nobr">${wrap(p.value)}${esc(m[1])}</span>${esc(m[2])}`;
+    });
+    return html;
   }
 
   function compass(valueOf) {
@@ -180,19 +209,21 @@
     const root = svg("svg", { viewBox: `${-1 - size} ${-1 - size} ${2 + 2 * size} ${1 + 2 * size + 0.02}`, role: "img", "aria-label": lt("hemicycle_note") });
     let k = 0;
     const byParty = {};
+    const focusSet = new Set([].concat((options && options.focus) || []));
     for (const [code, n] of L.hemicycle) {
       byParty[code] = [];
       for (let i = 0; i < n; i++, k++) {
         const s = seats[k];
-        const dimmed = options && options.focus && options.focus !== code;
+        const dimmed = focusSet.size > 0 && !focusSet.has(code);
         const c = svg("circle", { cx: s.x.toFixed(4), cy: s.y.toFixed(4), r: size.toFixed(4), class: "seat" }, root);
         c.style.fill = dimmed ? "var(--dim-seat)" : partyColor(code);
         if (!(options && options.static)) c.style.animation = `rise .5s ease-out ${(k / total) * 0.5}s both`;
         byParty[code].push(s);
       }
     }
-    if (options && options.focus && byParty[options.focus] && byParty[options.focus].length) {
-      const own = byParty[options.focus];
+    for (const code of focusSet) {
+      const own = byParty[code];
+      if (!own || !own.length) continue;
       const outer = own.filter((s) => s.r === Math.max(...own.map((q) => q.r)));
       const seat = outer[Math.floor(outer.length / 2)];
       svg("circle", { cx: seat.x, cy: seat.y, r: size * 2.4, fill: "none", stroke: "var(--gold)", "stroke-width": size * 0.9 }, root);
@@ -202,14 +233,16 @@
     return root;
   }
 
-  function legendHtml(focus) {
+  function legendHtml(focusCodes) {
+    const focusSet = new Set([].concat(focusCodes || []));
+    const dim = (code) => focusSet.size > 0 && !focusSet.has(code);
     const isParty = (code) => landscape().parties.some((p) => p.code === code);
     const rows = landscape().hemicycle.filter(([code]) => isParty(code));
     const other = landscape().hemicycle.filter(([code]) => !isParty(code)).reduce((sum, [, n]) => sum + n, 0);
     const item = (label, n, color) => `<li><span class="swatch" style="background:${color}"></span>${esc(label)} <span class="num">${n}</span></li>`;
     return `<ul class="legend">${rows
-      .map(([code, n]) => item(code, n, focus && focus !== code ? "var(--dim-seat)" : partyColor(code)))
-      .join("")}${other ? item(lt("unaffiliated_label"), other, focus ? "var(--dim-seat)" : UNAFFILIATED_COLOR) : ""}</ul>`;
+      .map(([code, n]) => item(code, n, dim(code) ? "var(--dim-seat)" : partyColor(code)))
+      .join("")}${other ? item(lt("unaffiliated_label"), other, focusSet.size ? "var(--dim-seat)" : UNAFFILIATED_COLOR) : ""}</ul>`;
   }
 
   // ------------------------------------------------------------------ chrome
@@ -412,6 +445,12 @@
     }
     const ranking = affinity(answers);
     const top = ranking[0];
+    const leaders = ranking.filter((r) => r.rank === 1).map((r) => r.code);
+    const tie = leaders.length > 1;
+    // Whole percentages unless two parties with different scores would then look tied.
+    const decimals = ranking.some((r, i) => i && r.dist !== ranking[i - 1].dist && Math.round(r.score * 100) === Math.round(ranking[i - 1].score * 100)) ? 1 : 0;
+    const pctR = (x) => `${(x * 100).toFixed(decimals)}%`;
+    const chip = (code) => `<span class="party"><span class="swatch" style="background:${partyColor(code)}"></span>${esc(code)}</span>`;
     const nShort = shortIds().length;
     const basis = state.kind === "short" && state.sequence.length === nShort && n === nShort
       ? t("results_short", { n })
@@ -423,16 +462,17 @@
     verdict.innerHTML = `
       <div class="verdict-copy">
         <p class="eyebrow">${esc(t("web_your_seat"))} · ${esc(lt("short_name"))}</p>
-        <h1 class="verdict-title">${fill(esc(t("web_you_sit_with", { party: "{party}" })), { party: `<span class="party"><span class="swatch" style="background:${partyColor(top.code)}"></span>${esc(top.code)}</span>` })}</h1>
-        <p class="verdict-name">${esc(partyInfo(top.code).name || "")}</p>
-        <p class="verdict-score"><strong>${pct(top.score)}</strong><span>${esc(t("web_match"))}</span></p>
+        <h1 class="verdict-title${tie ? " is-tie" : ""}">${fill(esc(t("web_you_sit_with", { party: "{party}" })), { party: listJoin(leaders, chip) })}</h1>
+        <p class="verdict-name">${leaders.map((c) => esc(partyInfo(c).name || "")).filter(Boolean).join(" · ")}</p>
+        <p class="verdict-score"><strong>${pctR(top.score)}</strong><span>${esc(t("web_match"))}</span></p>
+        ${tie ? `<p class="basis">${esc(t("web_tie_note"))}</p>` : ""}
         <p class="basis">${esc(basis)}</p>
       </div>
       <figure class="chamber" style="margin:0"></figure>`;
     view.appendChild(verdict);
     const fig = verdict.querySelector(".chamber");
-    if (drawHemicycle(fig, { focus: top.code, static: true })) {
-      fig.insertAdjacentHTML("beforeend", `${legendHtml(top.code)}<figcaption class="small">${esc(lt("hemicycle_note"))}</figcaption>`);
+    if (drawHemicycle(fig, { focus: leaders, static: true })) {
+      fig.insertAdjacentHTML("beforeend", `${legendHtml(leaders)}<figcaption class="small">${esc(lt("hemicycle_note"))}</figcaption>`);
     }
 
     // 2. Ranking
@@ -444,10 +484,10 @@
       <ol class="ranking">
         ${ranking.map((r, i) => `
           <li class="rank">
-            <span class="rank-pos">${String(i + 1).padStart(2, "0")}</span>
+            <span class="rank-pos">${String(r.rank).padStart(2, "0")}</span>
             <span class="rank-name"><span class="swatch" style="background:${partyColor(r.code)}"></span><span>${esc(r.code)}</span></span>
             <span class="rank-track"><span class="rank-fill" style="display:block;width:${(r.score * 100).toFixed(1)}%;background:${partyColor(r.code)};animation-delay:${i * 40}ms"></span></span>
-            <span class="rank-pct">${pct(r.score)}</span>
+            <span class="rank-pct">${pctR(r.score)}</span>
           </li>`).join("")}
       </ol>`;
     view.appendChild(rank);
@@ -525,7 +565,7 @@
             <summary>
               <span class="swatch" style="background:${partyColor(r.code)}"></span>
               <span><span class="group-code">${esc(r.code)}</span><span class="group-full">${esc(d.name || "")}</span></span>
-              <span class="group-pct">${pct(scoreOf[r.code])}</span>
+              <span class="group-pct">${pctR(scoreOf[r.code])}</span>
             </summary>
             <div class="group-body">
               <p>${esc(d.description || "")}</p>
@@ -542,7 +582,9 @@
     view.appendChild(groups);
 
     // 5. Share + restart
-    const shareText = t("share_text", { party: top.code, affinity: pct(top.score) });
+    const shareText = tie
+      ? t("share_text_tie", { party: listText(leaders), affinity: pctR(top.score) })
+      : t("share_text", { party: top.code, affinity: pctR(top.score) });
     const pageUrl = location.href.split("#")[0];
     const enc = encodeURIComponent;
     const share = document.createElement("section");
