@@ -16,7 +16,8 @@ def affinity(answers: Mapping[str, int], positions: pd.DataFrame) -> pd.Series:
     """Share of agreement (0..1) with each party, sorted descending.
 
     One minus the sum of absolute differences over the answered questions,
-    normalised by the maximum possible distance.
+    normalised by the maximum possible distance. Tied parties are ordered
+    alphabetically, so the order of the data never picks a winner.
     """
     if not answers:
         return pd.Series(dtype=float)
@@ -24,7 +25,9 @@ def affinity(answers: Mapping[str, int], positions: pd.DataFrame) -> pd.Series:
     party_answers = positions.loc[user.index]
     distances = party_answers.sub(user, axis=0).abs().sum()
     max_distance = MAX_DISTANCE_PER_QUESTION * len(user)
-    return (1 - distances / max_distance).clip(0.0, 1.0).sort_values(ascending=False)
+    scores = (1 - distances / max_distance).clip(0.0, 1.0)
+    order = sorted(scores.index, key=lambda code: (distances[code], str(code).casefold()))
+    return scores.loc[order]
 
 
 def compass_scores(answers: Mapping[str, int] | pd.Series, questions: pd.DataFrame) -> dict[str, float]:

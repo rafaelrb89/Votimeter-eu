@@ -139,5 +139,13 @@
   "sub_pol_liberties_desc": "Prava pojedinca i sloboda govora ili red i kazna.",
   "sub_pol_world_desc": "Djelovati sa saveznicima i međunarodnim organizacijama ili se držati po strani od svjetskih zbivanja.",
   "sub_pol_sovereignty_desc": "Produbiti europsku i međunarodnu integraciju ili zadržati odlučivanje na nacionalnoj razini.",
-  "web_privacy": "**Privatnost:** Votimeter ne koristi kolačiće, analitiku ni praćenje. Vaši odgovori spremaju se samo u vašem pregledniku i nikamo se ne šalju."
+  "web_privacy": "**Privatnost:** Votimeter ne koristi kolačiće, analitiku ni praćenje. Vaši odgovori spremaju se samo u vašem pregledniku i nikamo se ne šalju.",
+  "web_tie_note": "Izjednačeno: ove su stranke jednako blizu vašim odgovorima pa su navedene abecednim redom.",
+  "share_text_tie": "Riješio sam Votimeter test! Jednako su mi blizu {party} ({affinity}). Provjeri gdje si ti:",
+  "web_too_few_title": "Još nema dovoljno odgovora",
+  "web_too_few_text": "Odgovorili ste na {n} pitanja. Za podudaranje sa strankom potrebno je najmanje {min} odgovora, kako bi odražavalo vaše stavove, a ne slučajnost.",
+  "web_answer_more": "Nastavite odgovarati",
+  "web_axes_missing": "Premalo odgovora u području: {axes}. Rezultat se uglavnom temelji na ostalim dimenzijama.",
+  "web_compass_no_you": "Vaš položaj nije prikazan na kompasu jer ste odgovorili na premalo gospodarskih ili društvenih pitanja.",
+  "web_no_seats": "Bez zastupnika u sadašnjem parlamentu: {party}."
 }

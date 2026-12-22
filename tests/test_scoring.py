@@ -80,3 +80,13 @@ def test_subaxes_follow_the_groups_and_main_axes():
     sizes = questions["subaxis"].value_counts()
     assert sizes.between(4, 6).all()
     assert (questions[questions["short"] == 1]["subaxis"].value_counts() == 2).all()
+
+
+def test_affinity_orders_ties_alphabetically_not_by_data_order():
+    import pandas as pd
+    from votimeter.scoring import affinity
+
+    positions = pd.DataFrame({"Zeta": [1, 1], "Alpha": [1, 1], "Mid": [0, 0]}, index=["Q1", "Q2"])
+    ranking = affinity({"Q1": 1, "Q2": 1}, positions)
+    assert list(ranking.index) == ["Alpha", "Zeta", "Mid"]
+    assert ranking["Alpha"] == ranking["Zeta"]

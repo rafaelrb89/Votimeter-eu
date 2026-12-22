@@ -139,5 +139,13 @@
   "sub_pol_liberties_desc": "Individens rättigheter och yttrandefrihet eller ordning och straff.",
   "sub_pol_world_desc": "Att samarbeta med allierade och internationella organisationer eller hålla sig utanför världspolitiken.",
   "sub_pol_sovereignty_desc": "Att fördjupa den europeiska och internationella integrationen eller behålla besluten på nationell nivå.",
-  "web_privacy": "**Integritet:** Votimeter använder inga kakor, ingen analys och ingen spårning. Dina svar sparas bara i din egen webbläsare och skickas aldrig någonstans."
+  "web_privacy": "**Integritet:** Votimeter använder inga kakor, ingen analys och ingen spårning. Dina svar sparas bara i din egen webbläsare och skickas aldrig någonstans.",
+  "web_tie_note": "Oavgjort: dessa partier ligger lika nära dina svar och visas därför i alfabetisk ordning.",
+  "share_text_tie": "Jag har gjort Votimeter-testet! Jag står lika nära {party} ({affinity}). Ta reda på var du står:",
+  "web_too_few_title": "Ännu inte tillräckligt många svar",
+  "web_too_few_text": "Du har besvarat {n} frågor. En partimatchning kräver minst {min} svar, så att den speglar dina åsikter och inte slumpen.",
+  "web_answer_more": "Fortsätt svara",
+  "web_axes_missing": "För få svar inom: {axes}. Ditt resultat bygger främst på de andra dimensionerna.",
+  "web_compass_no_you": "Din position visas inte i kompassen eftersom du har besvarat för få ekonomiska eller sociala frågor.",
+  "web_no_seats": "Inga mandat i det nuvarande parlamentet: {party}."
 }

@@ -139,5 +139,13 @@
   "sub_pol_liberties_desc": "Derechos individuales y libertad de expresión u orden y castigo.",
   "sub_pol_world_desc": "Actuar con aliados y organizaciones internacionales o mantenerse al margen del mundo.",
   "sub_pol_sovereignty_desc": "Profundizar la integración europea e internacional o mantener las decisiones a nivel nacional.",
-  "web_privacy": "**Privacidad:** Votimeter no usa cookies, analítica ni rastreo. Tus respuestas se guardan solo en tu propio navegador y nunca se envían a ninguna parte."
+  "web_privacy": "**Privacidad:** Votimeter no usa cookies, analítica ni rastreo. Tus respuestas se guardan solo en tu propio navegador y nunca se envían a ninguna parte.",
+  "web_tie_note": "Empate: estos partidos están igual de cerca de tus respuestas, por eso aparecen por orden alfabético.",
+  "share_text_tie": "¡He hecho el test Votímetro! Estoy igual de cerca de {party} ({affinity}). Descubre dónde te sitúas tú:",
+  "web_too_few_title": "Todavía no hay suficientes respuestas",
+  "web_too_few_text": "Has respondido {n} preguntas. Para indicarte un partido hacen falta al menos {min} respuestas, de modo que refleje tus opiniones y no el azar.",
+  "web_answer_more": "Seguir respondiendo",
+  "web_axes_missing": "Muy pocas respuestas en: {axes}. Tu resultado se basa sobre todo en las otras dimensiones.",
+  "web_compass_no_you": "Tu posición no aparece en la brújula porque has respondido muy pocas preguntas económicas o sociales.",
+  "web_no_seats": "Sin escaños en el parlamento actual: {party}."
 }

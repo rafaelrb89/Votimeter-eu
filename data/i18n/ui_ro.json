@@ -139,5 +139,13 @@
   "sub_pol_liberties_desc": "Drepturi individuale și libertate de exprimare sau ordine și pedeapsă.",
   "sub_pol_world_desc": "A acționa cu aliații și organizațiile internaționale sau a sta departe de treburile lumii.",
   "sub_pol_sovereignty_desc": "O integrare europeană și internațională mai profundă sau păstrarea deciziilor la nivel național.",
-  "web_privacy": "**Confidențialitate:** Votimeter nu folosește cookie-uri, instrumente de analiză sau urmărire. Răspunsurile tale sunt păstrate doar în propriul browser și nu sunt trimise nicăieri."
+  "web_privacy": "**Confidențialitate:** Votimeter nu folosește cookie-uri, instrumente de analiză sau urmărire. Răspunsurile tale sunt păstrate doar în propriul browser și nu sunt trimise nicăieri.",
+  "web_tie_note": "Egalitate: aceste partide sunt la fel de apropiate de răspunsurile dumneavoastră, de aceea apar în ordine alfabetică.",
+  "share_text_tie": "Am făcut testul Votimetru! Sunt la fel de aproape de {party} ({affinity}). Află unde te situezi tu:",
+  "web_too_few_title": "Încă nu sunt suficiente răspunsuri",
+  "web_too_few_text": "Ați răspuns la {n} întrebări. Potrivirea cu un partid necesită cel puțin {min} răspunsuri, ca să reflecte opiniile dumneavoastră și nu întâmplarea.",
+  "web_answer_more": "Continuați să răspundeți",
+  "web_axes_missing": "Prea puține răspunsuri la: {axes}. Rezultatul se bazează mai ales pe celelalte dimensiuni.",
+  "web_compass_no_you": "Poziția dumneavoastră nu apare pe busolă, deoarece ați răspuns la prea puține întrebări economice sau sociale.",
+  "web_no_seats": "Fără mandate în parlamentul actual: {party}."
 }

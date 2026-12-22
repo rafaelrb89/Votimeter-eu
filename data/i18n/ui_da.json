@@ -139,5 +139,13 @@
   "sub_pol_liberties_desc": "Individets rettigheder og ytringsfrihed eller orden og straf.",
   "sub_pol_world_desc": "At samarbejde med allierede og internationale organisationer eller holde sig ude af verdenspolitikken.",
   "sub_pol_sovereignty_desc": "At uddybe det europæiske og internationale samarbejde eller holde beslutninger på nationalt niveau.",
-  "web_privacy": "**Privatliv:** Votimeter bruger ingen cookies, ingen analyseværktøjer og ingen sporing. Dine svar gemmes kun i din egen browser og sendes aldrig nogen steder hen."
+  "web_privacy": "**Privatliv:** Votimeter bruger ingen cookies, ingen analyseværktøjer og ingen sporing. Dine svar gemmes kun i din egen browser og sendes aldrig nogen steder hen.",
+  "web_tie_note": "Uafgjort: disse partier ligger lige tæt på dine svar og står derfor i alfabetisk rækkefølge.",
+  "share_text_tie": "Jeg har taget Votimeter-testen! Jeg er lige tæt på {party} ({affinity}). Find ud af, hvor du står:",
+  "web_too_few_title": "Endnu ikke nok svar",
+  "web_too_few_text": "Du har besvaret {n} spørgsmål. Et partimatch kræver mindst {min} svar, så det afspejler dine holdninger og ikke tilfældigheder.",
+  "web_answer_more": "Svar videre",
+  "web_axes_missing": "For få svar om: {axes}. Dit resultat bygger mest på de andre dimensioner.",
+  "web_compass_no_you": "Din placering vises ikke på kompasset, fordi du har besvaret for få økonomiske eller sociale spørgsmål.",
+  "web_no_seats": "Ingen mandater i det nuværende parlament: {party}."
 }

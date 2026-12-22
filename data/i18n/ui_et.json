@@ -139,5 +139,13 @@
   "sub_pol_liberties_desc": "Inimõigused ja sõnavabadus või kord ja karistus.",
   "sub_pol_world_desc": "Koostöö liitlaste ja rahvusvaheliste organisatsioonidega või maailmaasjadest eemale hoidmine.",
   "sub_pol_sovereignty_desc": "Sügavam Euroopa ja rahvusvaheline lõimumine või otsuste hoidmine riigi tasandil.",
-  "web_privacy": "**Privaatsus:** Votimeter ei kasuta küpsiseid, analüütikat ega jälgimist. Sinu vastused salvestatakse ainult sinu enda brauserisse ja neid ei saadeta kuhugi."
+  "web_privacy": "**Privaatsus:** Votimeter ei kasuta küpsiseid, analüütikat ega jälgimist. Sinu vastused salvestatakse ainult sinu enda brauserisse ja neid ei saadeta kuhugi.",
+  "web_tie_note": "Viik: need erakonnad on sinu vastustele võrdselt lähedal, seepärast on need esitatud tähestikulises järjekorras.",
+  "share_text_tie": "Tegin Votimeteri testi! Olen võrdselt lähedal erakondadele {party} ({affinity}). Vaata, kus sina oled:",
+  "web_too_few_title": "Vastuseid pole veel piisavalt",
+  "web_too_few_text": "Oled vastanud {n} küsimusele. Erakonnavaste jaoks on vaja vähemalt {min} vastust, et see peegeldaks sinu vaateid, mitte juhust.",
+  "web_answer_more": "Vasta edasi",
+  "web_axes_missing": "Liiga vähe vastuseid: {axes}. Sinu tulemus tugineb peamiselt teistele mõõtmetele.",
+  "web_compass_no_you": "Sinu asukohta kompassil ei näidata, sest vastasid liiga vähestele majandus- või ühiskonnaküsimustele.",
+  "web_no_seats": "Praeguses parlamendis kohti pole: {party}."
 }
