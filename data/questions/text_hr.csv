@@ -1,26 +1,26 @@
 id,text
-ECO01,"Privatno upravljanje obično je učinkovitije od javnog, pa bi javne usluge poput bolnica, škola ili javnog prijevoza trebali voditi privatni pružatelji uz javno financiranje."
-ECO02,"Javno-privatna partnerstva nisu koristan instrument za državu, čak ni kad su dobro ugovorena i nadzirana."
-ECO03,Izdašne naknade za nezaposlene odvraćaju ljude od traženja posla i pokretanja poduzeća te dugoročno često donose više štete nego koristi.
+ECO01,"Država bi trebala financirati javne usluge poput zdravstva i obrazovanja, ali njihovo pružanje, gdje god je moguće, prepustiti privatnim pružateljima koji se međusobno natječu."
+ECO02,"Javno-privatna partnerstva nisu koristan instrument za zemlju."
+ECO03,"Bolje je jamčiti izdašnije i dugotrajnije naknade za nezaposlene, čak i ako to smanjuje poticaj za trenutačno traženje posla."
 ECO04,Brojne infrastrukture i poduzeća trebaju ostati javni jer su strateški važni za suverenitet države.
-ECO05,"Ključno je kontrolirati javni dug, čak i ako to znači rezove u javnim ulaganjima, plaćama u javnom sektoru i socijalnim rashodima."
+ECO05,"Kad je javni dug visok, njegovo smanjenje treba imati prednost pred povećanjem plaća u javnom sektoru i socijalnih naknada."
 ECO06,Manja zaštita radnika od otpuštanja potaknula bi poduzeća na zapošljavanje i oživjela gospodarstvo i otvaranje radnih mjesta.
 ECO07,"Država bi trebala koristiti porezne olakšice za usmjeravanje potrošnje ili ulaganja prema strateškim ciljevima, čak i ako porezni sustav postane složeniji."
 ECO08,Država bi se trebala boriti protiv klimatskih promjena porezima i okolišnim propisima.
 ECO09,"Gospodarska regulacija štiti potrošače i radnike, ali je često pretjerana i guši gospodarstvo i poduzetništvo."
-ECO10,"Općenito, privatni sektor donosi bolje investicijske odluke od države, koja rijetko zna kamo učinkovito usmjeriti sredstva."
+ECO10,"Općenito, privatni sektor donosi bolje investicijske odluke od države."
 ECO11,Porez na dohodak trebao bi biti manje progresivan kako bi privukao i zadržao talentirane ljude s višim prihodima i boljim kvalifikacijama.
 ECO12,Smanjenje poreza na dobit u pravilu ima malo pozitivnog učinka na ulaganja i međunarodnu konkurentnost gospodarstva.
-ECO13,Velika nasljedstva trebalo bi oporezivati jer nasljednici nemaju nikakve zasluge za primanje tog dohotka.
+ECO13,"Velika nasljedstva trebala bi biti podložna znatnim porezima, čak i kad je imovina već oporezivana za života vlasnika."
 ECO14,Potpore usmjerene najpotrebitijima često mogu stvoriti ovisnost o državi i dugoročno biti kontraproduktivne.
-ECO15,"U pravilu, što je porezno opterećenje veće, to se više guši gospodarska aktivnost."
+ECO15,"Što je veće porezno opterećenje, to je manji poticaj za rad, ulaganje i osnivanje poduzeća, što ugrožava dugoročni gospodarski rast."
 ECO16,U većini slučajeva slobodna trgovina poboljšava blagostanje svih uključenih zemalja.
 ECO17,"Europsko jedinstveno tržište bilo je dobro za gospodarstva država članica."
 ECO18,Europska unija trebala bi uzeti u obzir geopolitičke i strateške čimbenike umjesto slobodne trgovine sa svim zemljama bez obzira na njihove vrijednosti i politike.
 ECO19,"Ako nekoć snažna domaća industrija pati zbog međunarodne konkurencije, država bi je trebala poduprijeti ili zaštititi."
 ECO20,"Poduzeća bi trebala moći slobodno preseliti proizvodnju u inozemstvo kad im to smanjuje troškove, čak i ako to znači gubitak radnih mjesta u zemlji."
 SOC01,Rekreativna uporaba kanabisa trebala bi biti zabranjena.
-SOC02,"Djecu bi trebali odgajati majka i otac, pa istospolnim parovima ne bi trebalo dopustiti posvajanje."
+SOC02,"Istospolni parovi trebali bi imati ista prava na posvajanje kao i raznospolni parovi."
 SOC03,Eutanazija bi trebala biti zabranjena.
 SOC04,"Društva bi trebala više voditi računa o dobrobiti životinja, čak i kad to ugrožava nacionalne tradicije."
 SOC05,"Ključno je da škola uči djecu o raznolikosti ljudskih iskustava – uključujući diskriminaciju zbog podrijetla, spola ili spolne orijentacije – kako bismo izgradili pravednije i empatičnije društvo."
@@ -36,7 +36,7 @@ SOC14,"Useljenici bi trebali biti obvezni naučiti jezik zemlje domaćina, čak 
 SOC15,Useljenici ne bi trebali imati ista zakonska i građanska prava kao domaće stanovništvo.
 SOC16,"Ulaganje u tehnološki napredak (poput čiste energije, energetske učinkovitosti i električnih automobila) – a ne smanjenje potrošnje – najbolji je način borbe protiv klimatskih promjena i zaštite okoliša."
 SOC17,Utjecaj društvenih mreža na društvo više je negativan nego pozitivan.
-SOC18,Društveni troškovi umjetne inteligencije znatno će nadmašiti njezine koristi.
+SOC18,"Rizici razvoja umjetne inteligencije toliki su da će njezini društveni troškovi, čak i uz najbolju moguću regulaciju, nadmašiti koristi."
 SOC19,Trebali bismo se osloniti na genetski modificirane organizme (GMO) i istraživati druge oblike genetskog inženjerstva.
 SOC20,"Pri donošenju zakona o zdravlju i medicini znanstveni dokazi trebali bi imati prednost pred tradicijom i vjerskim uvjerenjima."
 POL01,Dioba vlasti važnija je od brzine političkog odlučivanja.

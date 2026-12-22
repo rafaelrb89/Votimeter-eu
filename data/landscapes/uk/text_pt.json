@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimetro,PoliticaBritanica",
-  "hemicycle_note": "Lugares na Câmara dos Comuns após as eleições gerais de julho de 2024, dispostos da esquerda para a direita. Aproximado. 650 deputados. Os Comuns sentam-se em bancadas frente a frente; os lugares são mostrados em hemiciclo para comparação.",
+  "hemicycle_note": "Lugares na Câmara dos Comuns após as eleições gerais de Julho de 2024, dispostos da esquerda para a direita. Aproximado. 650 deputados. Os Comuns sentam-se em bancadas frente a frente; os lugares são mostrados em hemiciclo para comparação.",
   "unaffiliated_label": "Outros",
   "parties": {
     "Green": {
@@ -18,7 +18,7 @@
       "founded": "1990",
       "spectrum": "Esquerda",
       "ideologies": "Ecologismo, Ecossocialismo, Progressismo, Europeísmo",
-      "priorities": "Ação climática, Tributar a riqueza, Serviços públicos, Habitação acessível, Relação mais próxima com a UE",
+      "priorities": "Acção climática, Tributar a riqueza, Serviços públicos, Habitação acessível, Relação mais próxima com a UE",
       "description": "O partido ecologista de Inglaterra e do País de Gales. Defende impostos sobre a riqueza, propriedade pública da água e da ferrovia, descarbonização rápida e o regresso à UE a prazo.",
       "wiki_url": "https://en.wikipedia.org/wiki/Green_Party_of_England_and_Wales"
     },
@@ -28,7 +28,7 @@
       "founded": "1934",
       "spectrum": "Centro-esquerda",
       "ideologies": "Independência escocesa, Social-democracia, Europeísmo",
-      "priorities": "Independência da Escócia, Serviços públicos, Relação mais próxima com a UE, Ação climática",
+      "priorities": "Independência da Escócia, Serviços públicos, Relação mais próxima com a UE, Acção climática",
       "description": "O partido da independência escocesa, no governo da Escócia desde 2007. De centro-esquerda e muito europeísta, quer uma Escócia independente de volta à UE.",
       "wiki_url": "https://en.wikipedia.org/wiki/Scottish_National_Party"
     },
@@ -38,7 +38,7 @@
       "founded": "1925",
       "spectrum": "Centro-esquerda",
       "ideologies": "Nacionalismo galês, Social-democracia, Ecologismo, Europeísmo",
-      "priorities": "Mais poderes para o País de Gales, Serviços públicos, Ação climática, Relação mais próxima com a UE",
+      "priorities": "Mais poderes para o País de Gales, Serviços públicos, Acção climática, Relação mais próxima com a UE",
       "description": "Partido nacionalista galês que procura mais poderes e, a prazo, a independência do País de Gales. De centro-esquerda, europeísta e empenhado na língua galesa.",
       "wiki_url": "https://en.wikipedia.org/wiki/Plaid_Cymru"
     },
@@ -58,7 +58,7 @@
       "founded": "2017 (Volt Europa)",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Federalismo europeu, Progressismo",
-      "priorities": "Maior integração europeia, Ação climática, Inovação digital, Reforma democrática",
+      "priorities": "Maior integração europeia, Acção climática, Inovação digital, Reforma democrática",
       "description": "Secção nacional do Volt Europa, o primeiro partido pan-europeu. Todas as secções partilham um programa: uma UE federal e mais democrática, políticas baseadas em evidência, economia de mercado com um Estado social forte e as transições digital e climática. O Volt tem as mesmas posições em todos os países deste teste.",
       "wiki_url": "https://en.wikipedia.org/wiki/Volt_Europa"
     },
@@ -68,7 +68,7 @@
       "founded": "1988",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Liberalismo, Europeísmo",
-      "priorities": "Saúde pública, Ação climática, Liberdades cívicas, Relação mais próxima com a UE, Reforma democrática",
+      "priorities": "Saúde pública, Acção climática, Liberdades cívicas, Relação mais próxima com a UE, Reforma democrática",
       "description": "Partido centrista e socialmente liberal, terceira força nos Comuns desde 2024. Faz campanha sobre saúde e cuidados, ambiente, reforma eleitoral e regresso ao mercado único europeu.",
       "wiki_url": "https://en.wikipedia.org/wiki/Liberal_Democrats_(UK)"
     },

@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimetro,PoliticaItaliana",
-  "hemicycle_note": "Lugares na Câmara dos Deputados após as eleições legislativas de setembro de 2022, dispostos da esquerda para a direita. Aproximado. 400 deputados.",
+  "hemicycle_note": "Lugares na Câmara dos Deputados após as eleições legislativas de Setembro de 2022, dispostos da esquerda para a direita. Aproximado. 400 deputados.",
   "unaffiliated_label": "Outros",
   "parties": {
     "AVS": {
@@ -18,7 +18,7 @@
       "founded": "2022",
       "spectrum": "Esquerda",
       "ideologies": "Ecologismo, Ecossocialismo, Socialismo democrático",
-      "priorities": "Ação climática, Direitos e salários dos trabalhadores, Serviços públicos, Diplomacia com a Rússia, sem envio de armas",
+      "priorities": "Acção climática, Direitos e salários dos trabalhadores, Serviços públicos, Diplomacia com a Rússia, sem envio de armas",
       "description": "Aliança entre a Europa Verde e a Sinistra Italiana. Junta ecologismo e economia de esquerda, defende um salário mínimo e opõe-se ao envio de armas para a Ucrânia.",
       "wiki_url": "https://en.wikipedia.org/wiki/Greens_and_Left_Alliance"
     },
@@ -28,7 +28,7 @@
       "founded": "2009",
       "spectrum": "Sincrético",
       "ideologies": "Populismo, Progressismo, Ecologismo",
-      "priorities": "Rendimento mínimo e combate à pobreza, Reforma da justiça, Diplomacia com a Rússia, sem envio de armas, Ação climática, Democracia direta",
+      "priorities": "Rendimento mínimo e combate à pobreza, Reforma da justiça, Diplomacia com a Rússia, sem envio de armas, Acção climática, Democracia directa",
       "description": "Fundado como movimento anti-sistema por Beppe Grillo, é hoje liderado pelo ex-primeiro-ministro Giuseppe Conte e está mais próximo da esquerda. Criou o rendimento de cidadania, é duro com a corrupção e opõe-se às armas para a Ucrânia.",
       "wiki_url": "https://en.wikipedia.org/wiki/Five_Star_Movement"
     },
@@ -38,7 +38,7 @@
       "founded": "2007",
       "spectrum": "Centro-esquerda",
       "ideologies": "Social-democracia, Progressismo, Europeísmo",
-      "priorities": "Saúde pública, Direitos e salários dos trabalhadores, Serviços públicos, Maior integração europeia, Ação climática",
+      "priorities": "Saúde pública, Direitos e salários dos trabalhadores, Serviços públicos, Maior integração europeia, Acção climática",
       "description": "O principal partido do centro-esquerda italiano e a maior força da oposição. Com Elly Schlein virou à esquerda, defendendo a saúde pública, um salário mínimo e os direitos civis.",
       "wiki_url": "https://en.wikipedia.org/wiki/Democratic_Party_(Italy)"
     },
@@ -48,7 +48,7 @@
       "founded": "2017 (Volt Europa)",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Federalismo europeu, Progressismo",
-      "priorities": "Maior integração europeia, Ação climática, Inovação digital, Reforma democrática",
+      "priorities": "Maior integração europeia, Acção climática, Inovação digital, Reforma democrática",
       "description": "Secção nacional do Volt Europa, o primeiro partido pan-europeu. Todas as secções partilham um programa: uma UE federal e mais democrática, políticas baseadas em evidência, economia de mercado com um Estado social forte e as transições digital e climática. O Volt tem as mesmas posições em todos os países deste teste.",
       "wiki_url": "https://en.wikipedia.org/wiki/Volt_Europa"
     },
@@ -88,7 +88,7 @@
       "founded": "2012",
       "spectrum": "Direita",
       "ideologies": "Conservadorismo nacional, Conservadorismo, Euroceticismo moderado, Atlantismo",
-      "priorities": "Reduzir a imigração, Valores da família tradicional, Chefe de governo eleito diretamente, Segurança e ordem pública, Defesa e apoio à Ucrânia",
+      "priorities": "Reduzir a imigração, Valores da família tradicional, Chefe de governo eleito directamente, Segurança e ordem pública, Defesa e apoio à Ucrânia",
       "description": "O partido de Giorgia Meloni, primeiro em 2022 e à frente do governo. Nacional-conservador com raízes pós-fascistas, é duro na imigração e tradicional nas questões de família, mas pró-NATO e apoiante da Ucrânia.",
       "wiki_url": "https://en.wikipedia.org/wiki/Brothers_of_Italy"
     },

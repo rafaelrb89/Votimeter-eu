@@ -1,26 +1,26 @@
 id,text
-ECO01,"A magánirányítás általában hatékonyabb az államinál, ezért a közszolgáltatásokat, például a kórházakat, iskolákat vagy a tömegközlekedést magánszolgáltatóknak kellene működtetniük közpénzből."
-ECO02,"Az állami és magánszféra közötti partnerség nem hasznos eszköz az ország számára, még akkor sem, ha jól letárgyalt és ellenőrzött."
-ECO03,"A bőkezű munkanélküli-ellátás visszatartja az embereket a munkakereséstől és a vállalkozásindítástól, és hosszú távon gyakran több kárt okoz, mint hasznot."
+ECO01,"Az államnak finanszíroznia kell a közszolgáltatásokat, például az egészségügyet és az oktatást, de nyújtásukat, ahol csak lehet, egymással versengő magánszolgáltatókra kell bíznia."
+ECO02,"A köz- és magánszféra közötti partnerség nem hasznos eszköz az ország számára."
+ECO03,"Jobb bőkezűbb és hosszabb ideig járó munkanélküli-ellátást biztosítani, még akkor is, ha ez csökkenti az azonnali munkakeresés ösztönzését."
 ECO04,"Számos infrastruktúrának és vállalatnak állami kézben kell maradnia, mert stratégiai jelentőségűek az ország szuverenitása szempontjából."
-ECO05,"Döntő fontosságú az államadósság kordában tartása, még akkor is, ha ez a közberuházások, a közszféra bérei és a szociális kiadások csökkentésével jár."
+ECO05,"Ha az államadósság magas, csökkentésének elsőbbséget kell élveznie a közszféra béreinek és a szociális juttatásoknak az emelésével szemben."
 ECO06,"A munkavállalók elbocsátás elleni védelmének csökkentése jobban ösztönözné a cégeket a felvételre, és fellendítené a gazdaságot és a munkahelyteremtést."
 ECO07,"Az államnak adókedvezményekkel kellene stratégiai célok felé terelnie a fogyasztást vagy a beruházásokat, még ha ettől bonyolultabb is lesz az adórendszer."
 ECO08,Az államnak adókkal és környezetvédelmi szabályokkal kellene küzdenie az éghajlatváltozás ellen.
 ECO09,"A gazdasági szabályozás védi a fogyasztókat és a munkavállalókat, de gyakran túlzott, és megfojtja a gazdaságot és a vállalkozói kedvet."
-ECO10,"Általában a magánszektor jobb beruházási döntéseket hoz, mint az állam, amely ritkán tudja, hová érdemes a forrásokat irányítani."
+ECO10,"Általában a magánszektor jobb beruházási döntéseket hoz, mint az állam."
 ECO11,"A személyi jövedelemadónak kevésbé progresszívnek kellene lennie, hogy vonzza és megtartsa a magasabb jövedelmű, jobban képzett tehetségeket."
 ECO12,A társasági adó csökkentésének általában kevés pozitív hatása van a beruházásokra és a gazdaság nemzetközi versenyképességére.
-ECO13,"A nagy örökségeket meg kellene adóztatni, mert az örökösöknek semmi érdemük nincs ennek a jövedelemnek a megszerzésében."
+ECO13,"A nagy örökségeket jelentős adóval kell sújtani, még akkor is, ha a vagyont a tulajdonos életében már megadóztatták."
 ECO14,"A leginkább rászorulóknak szánt támogatások gyakran függőséget teremthetnek az államtól, és hosszú távon visszafelé sülhetnek el."
-ECO15,"Általános szabályként minél nagyobb az adóteher, annál jobban visszafogja a gazdasági tevékenységet."
+ECO15,"Minél nagyobb az adóteher, annál kisebb az ösztönzés a munkára, a befektetésre és a vállalkozásindításra, ami hosszú távon rontja a gazdasági növekedést."
 ECO16,A legtöbb esetben a szabadkereskedelem minden érintett ország jólétét javítja.
 ECO17,"Az európai egységes piac jót tett a tagországok gazdaságának."
 ECO18,"Az Európai Uniónak geopolitikai és stratégiai szempontokat is figyelembe kellene vennie, ahelyett hogy minden országgal szabadon kereskedne, értékeiktől és politikájuktól függetlenül."
 ECO19,"Ha egy egykor erős hazai iparág szenved a nemzetközi versenytől, az államnak támogatnia vagy védenie kellene."
 ECO20,"A vállalatok szabadon áthelyezhessék a termelést külföldre, ha ez csökkenti a költségeiket, még ha ez itthoni munkahelyek elvesztésével jár is."
 SOC01,A kannabisz rekreációs használatát be kellene tiltani.
-SOC02,"A gyerekeket egy anyának és egy apának kell felnevelnie, ezért az azonos nemű párok ne fogadhassanak örökbe."
+SOC02,"Az azonos nemű pároknak ugyanolyan örökbefogadási jogokkal kell rendelkezniük, mint a különböző nemű pároknak."
 SOC03,Az eutanáziát be kellene tiltani.
 SOC04,"A társadalmaknak nagyobb súlyt kellene adniuk az állatjólétnek, még akkor is, ha ez nemzeti hagyományokat veszélyeztet."
 SOC05,"Alapvető, hogy az iskola tanítsa a gyerekeknek az emberi tapasztalatok sokféleségét – beleértve a származás, a nem vagy a szexuális irányultság alapján történő hátrányos megkülönböztetést –, hogy igazságosabb és empatikusabb társadalmat építsünk."
@@ -36,7 +36,7 @@ SOC14,"A bevándorlókat kötelezni kellene a befogadó ország nyelvének megta
 SOC15,"A bevándorlóknak nem kellene ugyanolyan jogi és állampolgári jogokkal rendelkezniük, mint az őshonos lakosságnak."
 SOC16,"A technológiai fejlődésbe való befektetés (például tiszta energia, energiahatékonyság és elektromos autók) – nem pedig a fogyasztás csökkentése – a legjobb módja az éghajlatváltozás elleni küzdelemnek és a környezet védelmének."
 SOC17,"A közösségi média társadalmi hatása inkább negatív, mint pozitív."
-SOC18,A mesterséges intelligencia társadalmi költségei messze meghaladják majd a hasznát.
+SOC18,"A mesterséges intelligencia fejlesztésének kockázatai olyan nagyok, hogy társadalmi költségei még a lehető legjobb szabályozás mellett is meghaladják majd az előnyeit."
 SOC19,"Fogadjunk a génmódosított szervezetekre (GMO), és kutassuk a génsebészet más formáit is."
 SOC20,"Az egészségügyi és orvosi törvények megalkotásakor a tudományos bizonyítékoknak elsőbbséget kell élvezniük a hagyományokkal és a vallási meggyőződéssel szemben."
 POL01,"A hatalmi ágak szétválasztása fontosabb, mint a politikai döntéshozatal gyorsasága."

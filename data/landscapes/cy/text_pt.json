@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimeter,Cyprus",
-  "hemicycle_note": "Lugares na Câmara dos Representantes (Vouli ton Antiprosopon) após as eleições de maio de 2026, dispostos da esquerda para a direita. 56 deputados. Os Verdes e a EDEK ficaram abaixo do limiar de 3,6% e não têm lugares.",
+  "hemicycle_note": "Lugares na Câmara dos Representantes (Vouli ton Antiprosopon) após as eleições de Maio de 2026, dispostos da esquerda para a direita. 56 deputados. Os Verdes e a EDEK ficaram abaixo do limiar de 3,6% e não têm lugares.",
   "unaffiliated_label": "Outros",
   "parties": {
     "AKEL": {
@@ -28,7 +28,7 @@
       "founded": "1996",
       "spectrum": "Centro-esquerda",
       "ideologies": "Ecologismo, Progressismo",
-      "priorities": "Ação climática, Combate à corrupção",
+      "priorities": "Acção climática, Combate à corrupção",
       "description": "O partido ecologista cipriota, centrado no ambiente, na água e na boa governação.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Movement%20of%20Ecologists%20%E2%80%93%20Citizens%27%20Cooperation"
     },
@@ -48,7 +48,7 @@
       "founded": "2017 (Volt Europa)",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Federalismo europeu, Progressismo",
-      "priorities": "Maior integração europeia, Ação climática, Inovação digital, Reforma democrática",
+      "priorities": "Maior integração europeia, Acção climática, Inovação digital, Reforma democrática",
       "description": "Secção nacional do Volt Europa, o primeiro partido pan-europeu. Todas as secções partilham um programa: uma UE federal e mais democrática, políticas baseadas em evidência, economia de mercado com um Estado social forte e as transições digital e climática. O Volt tem as mesmas posições em todos os países deste teste.",
       "wiki_url": "https://en.wikipedia.org/wiki/Volt_Europa"
     },
@@ -78,7 +78,7 @@
       "founded": "2025",
       "spectrum": "Centro",
       "ideologies": "Populismo, Anti-sistema",
-      "priorities": "Democracia direta, Transparência e direitos digitais",
+      "priorities": "Democracia directa, Transparência e direitos digitais",
       "description": "Movimento do youtuber Fidias Panayiotou, eleito eurodeputado como independente em 2024, que promete deixar os cidadãos votar online cada decisão.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Fidias%20Panayiotou"
     },

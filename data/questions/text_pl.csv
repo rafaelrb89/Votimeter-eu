@@ -1,26 +1,26 @@
 id,text
-ECO01,"Zarządzanie prywatne jest zwykle skuteczniejsze niż publiczne, dlatego usługi publiczne, takie jak szpitale, szkoły czy transport publiczny, powinny być prowadzone przez prywatnych operatorów z finansowaniem publicznym."
-ECO02,"Partnerstwo publiczno-prywatne nie jest przydatnym narzędziem dla kraju, nawet jeśli jest dobrze wynegocjowane i nadzorowane."
-ECO03,"Hojne zasiłki dla bezrobotnych zniechęcają do szukania pracy i zakładania firm, a w dłuższej perspektywie często przynoszą więcej szkody niż pożytku."
+ECO01,"Państwo powinno finansować usługi publiczne, takie jak ochrona zdrowia i edukacja, ale ich świadczenie, tam gdzie to możliwe, pozostawić konkurującym ze sobą podmiotom prywatnym."
+ECO02,"Partnerstwa publiczno-prywatne nie są użytecznym instrumentem dla kraju."
+ECO03,"Lepiej zagwarantować hojniejsze i dłużej wypłacane zasiłki dla bezrobotnych, nawet jeśli osłabia to motywację do natychmiastowego szukania pracy."
 ECO04,"Niektóre elementy infrastruktury i przedsiębiorstwa powinny pozostać publiczne, ponieważ są strategiczne dla suwerenności kraju."
-ECO05,"Kontrola nad długiem publicznym ma kluczowe znaczenie, nawet jeśli wymaga cięć inwestycji publicznych, płac w sektorze publicznym i wydatków socjalnych."
+ECO05,"Gdy dług publiczny jest wysoki, jego redukcja powinna mieć pierwszeństwo przed podwyżkami płac w sektorze publicznym i świadczeń socjalnych."
 ECO06,"Mniejsza ochrona przed zwolnieniem zachęciłaby firmy do zatrudniania, pobudzając gospodarkę i tworzenie miejsc pracy."
 ECO07,"Państwo powinno stosować ulgi podatkowe, aby kierować konsumpcję lub inwestycje na cele strategiczne, nawet jeśli system podatkowy stanie się bardziej skomplikowany."
 ECO08,Państwo powinno walczyć ze zmianą klimatu za pomocą podatków i przepisów środowiskowych.
 ECO09,"Regulacje gospodarcze chronią konsumentów i pracowników, ale często są nadmierne i duszą gospodarkę oraz przedsiębiorczość."
-ECO10,"Ogólnie sektor prywatny podejmuje lepsze decyzje inwestycyjne niż państwo, które rzadko wie, gdzie skutecznie ulokować środki."
+ECO10,"Co do zasady sektor prywatny podejmuje lepsze decyzje inwestycyjne niż państwo."
 ECO11,"Podatek dochodowy powinien być mniej progresywny, aby przyciągać i zatrzymywać utalentowane osoby o wyższych dochodach i lepszych kwalifikacjach."
 ECO12,Z reguły obniżka podatku od osób prawnych ma niewielki pozytywny wpływ na inwestycje i międzynarodową konkurencyjność gospodarki.
-ECO13,"Duże spadki powinny być opodatkowane, bo spadkobiercy nie mają żadnej zasługi w otrzymaniu tego dochodu."
+ECO13,"Duże spadki powinny podlegać znacznym podatkom, nawet jeśli majątek był już opodatkowany za życia właściciela."
 ECO14,Świadczenia kierowane do najbardziej potrzebujących często mogą uzależniać od państwa i w dłuższej perspektywie przynosić skutki odwrotne do zamierzonych.
-ECO15,"Z reguły im wyższe obciążenia podatkowe, tym bardziej zniechęca to do działalności gospodarczej."
+ECO15,"Im wyższe obciążenia podatkowe, tym słabsza motywacja do pracy, inwestowania i zakładania firm, co szkodzi długoterminowemu wzrostowi gospodarczemu."
 ECO16,W większości przypadków wolny handel poprawia dobrobyt wszystkich zaangażowanych krajów.
 ECO17,"Jednolity rynek europejski był korzystny dla gospodarek państw członkowskich."
 ECO18,Unia Europejska powinna uwzględniać względy geopolityczne i strategiczne zamiast swobodnie handlować ze wszystkimi krajami bez względu na ich wartości i politykę.
 ECO19,"Jeśli niegdyś silny przemysł krajowy cierpi z powodu konkurencji międzynarodowej, państwo powinno go wspierać lub chronić."
 ECO20,"Firmy powinny mieć swobodę przenoszenia produkcji za granicę, gdy obniża to ich koszty, nawet jeśli oznacza to utratę miejsc pracy w kraju."
 SOC01,Rekreacyjne używanie marihuany powinno być zakazane.
-SOC02,"Dzieci powinny być wychowywane przez matkę i ojca, dlatego pary jednopłciowe nie powinny mieć prawa do adopcji."
+SOC02,"Pary jednopłciowe powinny mieć takie same prawa do adopcji jak pary różnej płci."
 SOC03,Eutanazja powinna być zakazana.
 SOC04,"Społeczeństwa powinny przykładać większą wagę do dobrostanu zwierząt, nawet jeśli zagraża to tradycjom narodowym."
 SOC05,"Kluczowe jest, aby szkoła uczyła dzieci o różnorodności ludzkich doświadczeń – w tym o dyskryminacji ze względu na pochodzenie, płeć czy orientację seksualną – aby budować sprawiedliwsze i bardziej empatyczne społeczeństwo."
@@ -36,7 +36,7 @@ SOC14,"Imigranci powinni mieć obowiązek nauki języka kraju przyjmującego, na
 SOC15,Imigranci nie powinni mieć takich samych praw prawnych i obywatelskich jak ludność rdzenna.
 SOC16,"Inwestowanie w postęp technologiczny (np. czystą energię, efektywność energetyczną i samochody elektryczne) – a nie ograniczanie konsumpcji – to najlepszy sposób na walkę ze zmianą klimatu i ochronę środowiska."
 SOC17,Wpływ mediów społecznościowych na społeczeństwo jest bardziej negatywny niż pozytywny.
-SOC18,Społeczne koszty sztucznej inteligencji znacznie przewyższą jej korzyści.
+SOC18,"Ryzyko związane z rozwojem sztucznej inteligencji jest tak duże, że nawet przy najlepszej możliwej regulacji jej koszty społeczne przewyższą korzyści."
 SOC19,Powinniśmy postawić na organizmy zmodyfikowane genetycznie (GMO) i badać inne formy inżynierii genetycznej.
 SOC20,"Przy tworzeniu prawa dotyczącego zdrowia i medycyny dowody naukowe powinny mieć pierwszeństwo przed tradycją i przekonaniami religijnymi."
 POL01,Trójpodział władzy jest ważniejszy niż szybkość podejmowania decyzji politycznych.

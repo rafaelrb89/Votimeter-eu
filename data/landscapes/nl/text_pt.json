@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimetro,PaisesBaixos",
-  "hemicycle_note": "Lugares na Câmara dos Representantes após as eleições legislativas de outubro de 2025, dispostos da esquerda para a direita. Aproximado. 150 deputados.",
+  "hemicycle_note": "Lugares na Câmara dos Representantes após as eleições legislativas de Outubro de 2025, dispostos da esquerda para a direita. Aproximado. 150 deputados.",
   "unaffiliated_label": "Outros",
   "parties": {
     "SP": {
@@ -28,7 +28,7 @@
       "founded": "2002",
       "spectrum": "Esquerda",
       "ideologies": "Direitos dos animais, Ecologismo, Progressismo",
-      "priorities": "Bem-estar animal, Ação climática, Agricultores e mundo rural",
+      "priorities": "Bem-estar animal, Acção climática, Agricultores e mundo rural",
       "description": "O primeiro partido dos direitos dos animais do mundo a entrar num parlamento nacional. Quer reduzir a pecuária, acabar com subsídios aos combustíveis fósseis e pôr a natureza à frente do crescimento económico.",
       "wiki_url": "https://en.wikipedia.org/wiki/Party_for_the_Animals"
     },
@@ -37,7 +37,7 @@
       "leader": "Stephan van Baarle (líder)",
       "founded": "2015",
       "spectrum": "Centro-esquerda",
-      "ideologies": "Multiculturalismo, Antirracismo, Social-democracia",
+      "ideologies": "Multiculturalismo, Anti-racismo, Social-democracia",
       "priorities": "Combate à discriminação e ao racismo, Igualdade de oportunidades, Cuidados de saúde acessíveis, Palestina",
       "description": "Fundado por dois deputados turco-neerlandeses que saíram do PvdA, o DENK fala sobretudo pelos neerlandeses de origem migrante. É de esquerda na economia, luta contra a discriminação e a islamofobia e é muito vocal sobre a Palestina.",
       "wiki_url": "https://en.wikipedia.org/wiki/DENK_(political_party)"
@@ -48,8 +48,8 @@
       "founded": "2023 (aliança)",
       "spectrum": "Centro-esquerda",
       "ideologies": "Social-democracia, Ecologismo, Europeísmo",
-      "priorities": "Ação climática, Habitação acessível, Serviços públicos, Maior integração europeia",
-      "description": "Lista conjunta da Esquerda Verde e do Partido Trabalhista, principal força da esquerda neerlandesa. Junta política climática, proteção social e habitação acessível, e apoia firmemente a Ucrânia.",
+      "priorities": "Acção climática, Habitação acessível, Serviços públicos, Maior integração europeia",
+      "description": "Lista conjunta da Esquerda Verde e do Partido Trabalhista, principal força da esquerda neerlandesa. Junta política climática, protecção social e habitação acessível, e apoia firmemente a Ucrânia.",
       "wiki_url": "https://en.wikipedia.org/wiki/GroenLinks–PvdA"
     },
     "Volt": {
@@ -58,7 +58,7 @@
       "founded": "2017 (Volt Europa)",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Federalismo europeu, Progressismo",
-      "priorities": "Maior integração europeia, Ação climática, Inovação digital, Reforma democrática",
+      "priorities": "Maior integração europeia, Acção climática, Inovação digital, Reforma democrática",
       "description": "Secção nacional do Volt Europa, o primeiro partido pan-europeu. Todas as secções partilham um programa: uma UE federal e mais democrática, políticas baseadas em evidência, economia de mercado com um Estado social forte e as transições digital e climática. O Volt tem as mesmas posições em todos os países deste teste.",
       "wiki_url": "https://en.wikipedia.org/wiki/Volt_Europa"
     },
@@ -68,8 +68,8 @@
       "founded": "1966",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Europeísmo, Progressismo",
-      "priorities": "Educação, Habitação acessível, Ação climática, Maior integração europeia, Reforma democrática",
-      "description": "Partido social-liberal que teve mais votos em outubro de 2025, com Rob Jetten. Muito europeísta e progressista em questões éticas, dá prioridade à educação, à construção de habitação e ao clima.",
+      "priorities": "Educação, Habitação acessível, Acção climática, Maior integração europeia, Reforma democrática",
+      "description": "Partido social-liberal que teve mais votos em Outubro de 2025, com Rob Jetten. Muito europeísta e progressista em questões éticas, dá prioridade à educação, à construção de habitação e ao clima.",
       "wiki_url": "https://en.wikipedia.org/wiki/Democrats_66"
     },
     "50PLUS": {
@@ -78,7 +78,7 @@
       "founded": "2009",
       "spectrum": "Centro",
       "ideologies": "Interesses dos reformados, Liberalismo social",
-      "priorities": "Pensões e a sua atualização, Idade da reforma, Cuidados para idosos, Poder de compra",
+      "priorities": "Pensões e a sua actualização, Idade da reforma, Cuidados para idosos, Poder de compra",
       "description": "Partido dos maiores de 50 anos e dos reformados, de volta ao parlamento desde 2025. Defende os direitos de pensão e a pensão do Estado, opõe-se ao aumento da idade da reforma e apoia o direito de decidir o fim da própria vida.",
       "wiki_url": "https://en.wikipedia.org/wiki/50PLUS"
     },
@@ -98,7 +98,7 @@
       "founded": "2000",
       "spectrum": "Centro",
       "ideologies": "Cristianismo social, Democracia cristã, Ecologismo",
-      "priorities": "Proteção da vida e da família, Valores da família tradicional, Ação climática, Rendimento mínimo e combate à pobreza",
+      "priorities": "Protecção da vida e da família, Valores da família tradicional, Acção climática, Rendimento mínimo e combate à pobreza",
       "description": "Partido cristão protestante, conservador na eutanásia, drogas e prostituição, mas de centro-esquerda na pobreza, refugiados e ambiente.",
       "wiki_url": "https://en.wikipedia.org/wiki/Christian_Union_(Netherlands)"
     },
@@ -138,7 +138,7 @@
       "founded": "1918",
       "spectrum": "Direita",
       "ideologies": "Calvinismo ortodoxo, Direita cristã, Conservadorismo social",
-      "priorities": "Proteção da vida, Casamento e família, Descanso dominical, Liberdade de ensino religioso, Finanças públicas sólidas",
+      "priorities": "Protecção da vida, Casamento e família, Descanso dominical, Liberdade de ensino religioso, Finanças públicas sólidas",
       "description": "O partido mais antigo do parlamento neerlandês, de raiz calvinista ortodoxa. Opõe-se firmemente à eutanásia, ao aborto, à prostituição e às drogas, é conservador nas finanças e pró-NATO, e quer menos poder para Bruxelas.",
       "wiki_url": "https://en.wikipedia.org/wiki/Reformed_Political_Party"
     },
@@ -158,7 +158,7 @@
       "founded": "2016",
       "spectrum": "Extrema-direita",
       "ideologies": "Nacionalismo, Conservadorismo nacional, Euroceticismo, Soberanismo",
-      "priorities": "Soberania nacional, Democracia direta, Identidade nacional, Diplomacia com a Rússia, sem envio de armas",
+      "priorities": "Soberania nacional, Democracia directa, Identidade nacional, Diplomacia com a Rússia, sem envio de armas",
       "description": "Partido de direita radical fundado por Thierry Baudet. Quer sair da UE, rejeita a maior parte da política climática, destacou-se contra as medidas da COVID e é próximo da Rússia.",
       "wiki_url": "https://en.wikipedia.org/wiki/Forum_for_Democracy"
     }

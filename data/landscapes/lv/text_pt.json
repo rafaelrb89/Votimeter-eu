@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimeter,Latvia",
-  "hemicycle_note": "Lugares no parlamento (Saeima) após as eleições de outubro de 2026, dispostos da esquerda para a direita. 100 deputados. A ZZS e o Stabilitātei! não têm lugares.",
+  "hemicycle_note": "Lugares no parlamento (Saeima) após as eleições de Outubro de 2026, dispostos da esquerda para a direita. 100 deputados. A ZZS e o Stabilitātei! não têm lugares.",
   "unaffiliated_label": "Outros",
   "parties": {
     "Prog": {
@@ -28,7 +28,7 @@
       "founded": "2017 (Volt Europa)",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Federalismo europeu, Progressismo",
-      "priorities": "Maior integração europeia, Ação climática, Inovação digital, Reforma democrática",
+      "priorities": "Maior integração europeia, Acção climática, Inovação digital, Reforma democrática",
       "description": "Secção nacional do Volt Europa, o primeiro partido pan-europeu. Todas as secções partilham um programa: uma UE federal e mais democrática, políticas baseadas em evidência, economia de mercado com um Estado social forte e as transições digital e climática. O Volt tem as mesmas posições em todos os países deste teste.",
       "wiki_url": "https://en.wikipedia.org/wiki/Volt_Europa"
     },
@@ -39,7 +39,7 @@
       "spectrum": "Centro-direita",
       "ideologies": "Conservadorismo liberal, Europeísmo, Atlantismo",
       "priorities": "Defesa e apoio à Ucrânia, Maior integração europeia, Disciplina orçamental",
-      "description": "Nova Unidade da ex-primeira-ministra Evika Siliņa, pró-europeia e centrada na segurança; o seu governo caiu em maio de 2026.",
+      "description": "Nova Unidade da ex-primeira-ministra Evika Siliņa, pró-europeia e centrada na segurança; o seu governo caiu em Maio de 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=New%20Unity"
     },
     "ZZS": {
@@ -49,7 +49,7 @@
       "spectrum": "Centro",
       "ideologies": "Agrarismo, Conservadorismo",
       "priorities": "Agricultores e mundo rural, Regiões e serviços rurais, Pensões e idosos",
-      "description": "União dos Verdes e Agricultores, aliança agrária de centro; não tem lugares após as eleições de outubro de 2026.",
+      "description": "União dos Verdes e Agricultores, aliança agrária de centro; não tem lugares após as eleições de Outubro de 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Union%20of%20Greens%20and%20Farmers"
     },
     "AS": {
@@ -59,7 +59,7 @@
       "spectrum": "Centro-direita",
       "ideologies": "Conservadorismo, Conservadorismo liberal",
       "priorities": "Disciplina orçamental, Regiões e serviços rurais, Segurança e ordem pública",
-      "description": "Lista Unida, aliança conservadora construída em torno de políticos regionais. O seu líder, Andris Kulbergs, tornou-se primeiro-ministro em maio de 2026, e a lista conquistou 41 dos 100 lugares em outubro de 2026, o melhor resultado de uma só lista desde 1991; governa com a Aliança Nacional.",
+      "description": "Lista Unida, aliança conservadora construída em torno de políticos regionais. O seu líder, Andris Kulbergs, tornou-se primeiro-ministro em Maio de 2026, e a lista conquistou 41 dos 100 lugares em Outubro de 2026, o melhor resultado de uma só lista desde 1991; governa com a Aliança Nacional.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=United%20List%20%28Latvia%29"
     },
     "NA": {
@@ -79,7 +79,7 @@
       "spectrum": "Direita",
       "ideologies": "Populismo, Interesses da minoria russófona",
       "priorities": "Custo de vida, Direitos da minoria nacional, Diplomacia com a Rússia, sem envio de armas",
-      "description": "Pela Estabilidade!, partido populista popular entre eleitores russófonos, crítico da política económica do governo; não tem lugares após as eleições de outubro de 2026.",
+      "description": "Pela Estabilidade!, partido populista popular entre eleitores russófonos, crítico da política económica do governo; não tem lugares após as eleições de Outubro de 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=For%20Stability%21"
     },
     "LPV": {
@@ -99,7 +99,7 @@
       "spectrum": "Direita",
       "ideologies": "Populismo de direita, Interesses da minoria russófona, Conservadorismo social",
       "priorities": "Soberania nacional, Diplomacia com a Rússia, sem envio de armas, Custo de vida, Valores tradicionais",
-      "description": "Lista conjunta do Poder Soberano e da Aliança dos Jovens Letões, popular entre os eleitores russófonos. Ficou em terceiro em outubro de 2026, com 15 lugares, defendendo o fim do apoio à Ucrânia, menos despesa com defesa, nenhum aumento de impostos durante cinco anos e a revisão do lugar da Letónia nas organizações supranacionais.",
+      "description": "Lista conjunta do Poder Soberano e da Aliança dos Jovens Letões, popular entre os eleitores russófonos. Ficou em terceiro em Outubro de 2026, com 15 lugares, defendendo o fim do apoio à Ucrânia, menos despesa com defesa, nenhum aumento de impostos durante cinco anos e a revisão do lugar da Letónia nas organizações supranacionais.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Sovereign%20Power%20(Latvia)"
     }
   }

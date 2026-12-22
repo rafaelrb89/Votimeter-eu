@@ -1,26 +1,26 @@
 id,text
-ECO01,"Privātā pārvaldība mēdz būt efektīvāka par publisko, tāpēc publiskos pakalpojumus, piemēram, slimnīcas, skolas vai sabiedrisko transportu, būtu jāvada privātiem uzņēmumiem ar publisku finansējumu."
-ECO02,"Publiskā un privātā partnerība nav valstij noderīgs instruments, pat ja tā ir labi saskaņota un uzraudzīta."
-ECO03,"Dāsni bezdarbnieku pabalsti mazina vēlmi meklēt darbu un dibināt uzņēmumus, un ilgtermiņā tie bieži nodara vairāk ļauna nekā laba."
+ECO01,"Valstij būtu jāfinansē sabiedriskie pakalpojumi, piemēram, veselības aprūpe un izglītība, bet to sniegšana, kur vien iespējams, jāuztic savstarpēji konkurējošiem privātiem pakalpojumu sniedzējiem."
+ECO02,"Publiskās un privātās partnerības nav valstij noderīgs instruments."
+ECO03,"Labāk ir garantēt dāsnākus un ilgākus bezdarbnieka pabalstus, pat ja tas mazina stimulu nekavējoties meklēt darbu."
 ECO04,"Vairākām infrastruktūrām un uzņēmumiem jāpaliek valsts īpašumā, jo tie ir stratēģiski svarīgi valsts suverenitātei."
-ECO05,"Ir ļoti svarīgi kontrolēt valsts parādu, pat ja tas prasa samazināt publiskās investīcijas, valsts sektora algas un sociālos izdevumus."
+ECO05,"Ja valsts parāds ir liels, tā samazināšanai jābūt prioritārai pār valsts sektora algu un sociālo pabalstu palielināšanu."
 ECO06,Mazāka darbinieku aizsardzība pret atlaišanu mudinātu uzņēmumus vairāk pieņemt darbā un veicinātu ekonomiku un darbvietu radīšanu.
 ECO07,"Valstij būtu jāizmanto nodokļu atvieglojumi, lai virzītu patēriņu vai investīcijas uz stratēģiskiem mērķiem, pat ja nodokļu sistēma kļūst sarežģītāka."
 ECO08,"Valstij būtu jāizmanto nodokļi un vides noteikumi, lai cīnītos pret klimata pārmaiņām."
 ECO09,"Ekonomikas regulējums aizsargā patērētājus un darbiniekus, taču bieži ir pārmērīgs un nomāc ekonomiku un uzņēmējdarbību."
-ECO10,"Kopumā privātais sektors pieņem labākus investīciju lēmumus nekā valsts, kas reti zina, kur resursus izmantot efektīvi."
+ECO10,"Kopumā privātais sektors pieņem labākus investīciju lēmumus nekā valsts."
 ECO11,"Iedzīvotāju ienākuma nodoklim vajadzētu būt mazāk progresīvam, lai piesaistītu un noturētu talantīgus cilvēkus ar lielākiem ienākumiem un labāku kvalifikāciju."
 ECO12,Parasti uzņēmumu ienākuma nodokļa samazināšanai ir maza pozitīva ietekme uz investīcijām un ekonomikas starptautisko konkurētspēju.
-ECO13,"Lielus mantojumus vajadzētu aplikt ar nodokli, jo mantiniekiem nav nekādu nopelnu šo ienākumu saņemšanā."
+ECO13,"Lieliem mantojumiem jāpiemēro ievērojami nodokļi, pat ja īpašums jau ir aplikts ar nodokli īpašnieka dzīves laikā."
 ECO14,Visvairāk trūcīgajiem paredzēti pabalsti bieži var radīt atkarību no valsts un ilgtermiņā būt kaitīgi.
-ECO15,"Parasti, jo lielāks ir nodokļu slogs, jo vairāk tiek kavēta saimnieciskā darbība."
+ECO15,"Jo lielāks nodokļu slogs, jo mazāks stimuls strādāt, investēt un dibināt uzņēmumus, un tas apdraud ilgtermiņa ekonomikas izaugsmi."
 ECO16,Vairumā gadījumu brīvā tirdzniecība uzlabo visu iesaistīto valstu labklājību.
 ECO17,"Eiropas vienotais tirgus ir nācis par labu dalībvalstu ekonomikām."
 ECO18,"Eiropas Savienībai būtu jāņem vērā ģeopolitiski un stratēģiski apsvērumi, nevis brīvi jātirgojas ar visām valstīm neatkarīgi no to vērtībām un politikas."
 ECO19,"Ja kādreiz spēcīga vietējā nozare cieš no starptautiskās konkurences, valstij būtu tā jāatbalsta vai jāaizsargā."
 ECO20,"Uzņēmumiem jābūt brīviem pārcelt ražošanu uz ārvalstīm, ja tas samazina to izmaksas, pat ja tas nozīmē darbvietu zaudēšanu savā valstī."
 SOC01,Kaņepju izmantošana izklaides nolūkos būtu jāaizliedz.
-SOC02,"Bērni jāaudzina mātei un tēvam, tāpēc viendzimuma pāriem nevajadzētu ļaut adoptēt bērnus."
+SOC02,"Viendzimuma pāriem jābūt tādām pašām adopcijas tiesībām kā pretēja dzimuma pāriem."
 SOC03,Eitanāzija būtu jāaizliedz.
 SOC04,"Sabiedrībām vajadzētu vairāk ņemt vērā dzīvnieku labturību, pat ja tas apdraud nacionālās tradīcijas."
 SOC05,"Ir būtiski, lai skola mācītu bērniem par cilvēku pieredzes daudzveidību – arī par diskrimināciju rases, dzimuma vai seksuālās orientācijas dēļ –, lai veidotu taisnīgāku un empātiskāku sabiedrību."
@@ -36,7 +36,7 @@ SOC14,"Imigrantiem jābūt pienākumam apgūt uzņēmējvalsts valodu, pat ja vi
 SOC15,Imigrantiem nevajadzētu būt tādām pašām juridiskajām un pilsoniskajām tiesībām kā vietējiem iedzīvotājiem.
 SOC16,"Ieguldījumi tehnoloģiju attīstībā (piemēram, tīrā enerģijā, energoefektivitātē un elektroauto) – nevis patēriņa samazināšana – ir labākais veids, kā cīnīties pret klimata pārmaiņām un aizsargāt vidi."
 SOC17,Sociālo tīklu ietekme uz sabiedrību ir drīzāk negatīva nekā pozitīva.
-SOC18,Mākslīgā intelekta sociālās izmaksas krietni pārsniegs tā ieguvumus.
+SOC18,"Mākslīgā intelekta attīstības riski ir tik lieli, ka pat ar vislabāko iespējamo regulējumu tā sociālās izmaksas pārsniegs ieguvumus."
 SOC19,Mums vajadzētu likt uz ģenētiski modificētiem organismiem (ĢMO) un pētīt citus gēnu inženierijas veidus.
 SOC20,"Pieņemot likumus par veselību un medicīnu, zinātniskajiem pierādījumiem jābūt svarīgākiem par tradīcijām un reliģisko pārliecību."
 POL01,Varas dalīšana ir svarīgāka par politisko lēmumu ātrumu.

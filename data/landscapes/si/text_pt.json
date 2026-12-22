@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimeter,Slovenia",
-  "hemicycle_note": "Lugares na Assembleia Nacional (Državni zbor) após as eleições de março de 2026, dispostos da esquerda para a direita. 90 deputados, incluindo dois lugares reservados às minorias italiana e húngara (em Outros). A Levica e o Vesna concorreram numa lista conjunta; os seus 5 lugares aparecem na Levica.",
+  "hemicycle_note": "Lugares na Assembleia Nacional (Državni zbor) após as eleições de Março de 2026, dispostos da esquerda para a direita. 90 deputados, incluindo dois lugares reservados às minorias italiana e húngara (em Outros). A Levica e o Vesna concorreram numa lista conjunta; os seus 5 lugares aparecem na Levica.",
   "unaffiliated_label": "Outros",
   "parties": {
     "Levica": {
@@ -28,7 +28,7 @@
       "founded": "2021",
       "spectrum": "Esquerda",
       "ideologies": "Ecologismo, Progressismo",
-      "priorities": "Ação climática, Reforma democrática",
+      "priorities": "Acção climática, Reforma democrática",
       "description": "Vesna, um jovem partido ecologista.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Vesna%20%E2%80%93%20Green%20Party"
     },
@@ -48,8 +48,8 @@
       "founded": "2021",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Ecologismo, Europeísmo",
-      "priorities": "Ação climática, Saúde pública, Estado de direito",
-      "description": "Movimento Liberdade de Robert Golob, partido liberal e verde que venceu folgadamente as eleições de 2022 e ficou em primeiro, por pouco, em março de 2026.",
+      "priorities": "Acção climática, Saúde pública, Estado de direito",
+      "description": "Movimento Liberdade de Robert Golob, partido liberal e verde que venceu folgadamente as eleições de 2022 e ficou em primeiro, por pouco, em Março de 2026.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Freedom%20Movement%20%28Slovenia%29"
     },
     "Volt": {
@@ -58,7 +58,7 @@
       "founded": "2017 (Volt Europa)",
       "spectrum": "Centro",
       "ideologies": "Liberalismo social, Federalismo europeu, Progressismo",
-      "priorities": "Maior integração europeia, Ação climática, Inovação digital, Reforma democrática",
+      "priorities": "Maior integração europeia, Acção climática, Inovação digital, Reforma democrática",
       "description": "Secção nacional do Volt Europa, o primeiro partido pan-europeu. Todas as secções partilham um programa: uma UE federal e mais democrática, políticas baseadas em evidência, economia de mercado com um Estado social forte e as transições digital e climática. O Volt tem as mesmas posições em todos os países deste teste.",
       "wiki_url": "https://en.wikipedia.org/wiki/Volt_Europa"
     },
@@ -89,7 +89,7 @@
       "spectrum": "Direita",
       "ideologies": "Conservadorismo nacional, Populismo de direita, Anti-imigração",
       "priorities": "Reduzir a imigração, Segurança e ordem pública, Identidade nacional",
-      "description": "Partido Democrático Esloveno do ex-primeiro-ministro Janez Janša; populista de direita, embora membro do PPE. Segundo lugar renhido em março de 2026, a um lugar do GS.",
+      "description": "Partido Democrático Esloveno do ex-primeiro-ministro Janez Janša; populista de direita, embora membro do PPE. Segundo lugar renhido em Março de 2026, a um lugar do GS.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Slovenian%20Democratic%20Party"
     },
     "Resni.ca": {
