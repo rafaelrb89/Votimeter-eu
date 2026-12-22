@@ -148,5 +148,6 @@
   "web_axes_missing": "Trop peu de réponses pour : {axes}. Votre résultat repose surtout sur les autres dimensions.",
   "web_compass_no_you": "Votre position n'apparaît pas sur la boussole, car vous avez répondu à trop peu de questions économiques ou sociales.",
   "web_no_seats": "Sans siège au parlement actuel : {party}.",
-  "web_parties_same_questions": "Les positions des partis reposent ici sur les mêmes {n} questions auxquelles vous avez répondu ; elles peuvent donc différer légèrement de celles du test complet. Ainsi, vous et les partis êtes mesurés sur exactement les mêmes questions."
+  "web_parties_same_questions": "Les positions des partis reposent ici sur les mêmes {n} questions auxquelles vous avez répondu ; elles peuvent donc différer légèrement de celles du test complet. Ainsi, vous et les partis êtes mesurés sur exactement les mêmes questions.",
+  "web_show_full_positions": "Afficher les positions des partis du test complet ({m} questions)"
 }

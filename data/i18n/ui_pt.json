@@ -148,5 +148,6 @@
   "web_axes_missing": "Respostas insuficientes em: {axes}. O resultado assenta sobretudo nas outras dimensões.",
   "web_compass_no_you": "A sua posição não aparece na bússola porque respondeu a poucas perguntas económicas ou sociais.",
   "web_no_seats": "Sem lugares no parlamento actual: {party}.",
-  "web_parties_same_questions": "As posições dos partidos baseiam-se aqui nas mesmas {n} perguntas a que respondeu, por isso podem diferir ligeiramente das do teste completo. Assim, a sua posição e a dos partidos são medidas exactamente com as mesmas perguntas."
+  "web_parties_same_questions": "As posições dos partidos baseiam-se aqui nas mesmas {n} perguntas a que respondeu, por isso podem diferir ligeiramente das do teste completo. Assim, a sua posição e a dos partidos são medidas exactamente com as mesmas perguntas.",
+  "web_show_full_positions": "Mostrar as posições dos partidos no teste completo ({m} perguntas)"
 }

@@ -148,5 +148,6 @@
   "web_axes_missing": "Liian vähän vastauksia: {axes}. Tuloksesi perustuu lähinnä muihin ulottuvuuksiin.",
   "web_compass_no_you": "Sijaintiasi ei näytetä kompassissa, koska vastasit liian harvaan talous- tai yhteiskuntakysymykseen.",
   "web_no_seats": "Ei paikkoja nykyisessä parlamentissa: {party}.",
-  "web_parties_same_questions": "Puolueiden sijainnit perustuvat tässä samoihin {n} kysymykseen, joihin vastasit, joten ne voivat poiketa hieman koko testistä. Näin sinua ja puolueita mitataan täsmälleen samoilla kysymyksillä."
+  "web_parties_same_questions": "Puolueiden sijainnit perustuvat tässä samoihin {n} kysymykseen, joihin vastasit, joten ne voivat poiketa hieman koko testistä. Näin sinua ja puolueita mitataan täsmälleen samoilla kysymyksillä.",
+  "web_show_full_positions": "Näytä puolueiden sijainnit koko testin perusteella ({m} kysymystä)"
 }

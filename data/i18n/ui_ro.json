@@ -148,5 +148,6 @@
   "web_axes_missing": "Prea puține răspunsuri la: {axes}. Rezultatul se bazează mai ales pe celelalte dimensiuni.",
   "web_compass_no_you": "Poziția dumneavoastră nu apare pe busolă, deoarece ați răspuns la prea puține întrebări economice sau sociale.",
   "web_no_seats": "Fără mandate în parlamentul actual: {party}.",
-  "web_parties_same_questions": "Pozițiile partidelor se bazează aici pe aceleași {n} întrebări la care ați răspuns, așa că pot diferi ușor de cele din testul complet. Astfel, dumneavoastră și partidele sunteți măsurați cu exact aceleași întrebări."
+  "web_parties_same_questions": "Pozițiile partidelor se bazează aici pe aceleași {n} întrebări la care ați răspuns, așa că pot diferi ușor de cele din testul complet. Astfel, dumneavoastră și partidele sunteți măsurați cu exact aceleași întrebări.",
+  "web_show_full_positions": "Afișați pozițiile partidelor din testul complet ({m} de întrebări)"
 }

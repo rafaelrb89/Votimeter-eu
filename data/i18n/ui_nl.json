@@ -148,5 +148,6 @@
   "web_axes_missing": "Te weinig antwoorden bij: {axes}. Je uitslag steunt vooral op de andere dimensies.",
   "web_compass_no_you": "Je positie staat niet in het kompas, omdat je te weinig economische of sociale vragen hebt beantwoord.",
   "web_no_seats": "Geen zetels in het huidige parlement: {party}.",
-  "web_parties_same_questions": "De posities van de partijen zijn hier gebaseerd op dezelfde {n} vragen die jij hebt beantwoord, en kunnen dus iets afwijken van de volledige test. Zo worden jij en de partijen op precies dezelfde vragen gemeten."
+  "web_parties_same_questions": "De posities van de partijen zijn hier gebaseerd op dezelfde {n} vragen die jij hebt beantwoord, en kunnen dus iets afwijken van de volledige test. Zo worden jij en de partijen op precies dezelfde vragen gemeten.",
+  "web_show_full_positions": "Toon de posities van de partijen uit de volledige test ({m} vragen)"
 }
