@@ -23,19 +23,19 @@ SOC01,Kanepi meelelahutuslik kasutamine peaks olema keelatud.
 SOC02,"Samasoolistel paaridel peaksid olema samad lapsendamisõigused nagu erisoolistel paaridel."
 SOC03,Eutanaasia peaks olema keelatud.
 SOC04,"Ühiskonnad peaksid pöörama loomade heaolule rohkem tähelepanu, isegi kui see ohustab rahvuslikke traditsioone."
-SOC05,"On oluline, et kool õpetaks lastele inimkogemuste mitmekesisust – sealhulgas diskrimineerimist päritolu, soo või seksuaalse sättumuse tõttu –, et ehitada õiglasemat ja empaatilisemat ühiskonda."
+SOC05,"Koolid peaksid võtma aktiivse rolli etnilise päritolu, soo ja seksuaalse sättumusega seotud eelarvamuste vastu võitlemisel, isegi kui need peegeldavad perest saadud väärtusi."
 SOC06,"Sugude ja etniliste rühmade võrdsetest võimalustest ei piisa; tuleb tagada võrdsed tulemused, eelkõige alaliste kvootidega avalikus ja erasektoris."
 SOC07,Religioon tuleks avalikest koolidest täielikult eemal hoida.
-SOC08,Riik peaks olema sallivas suhtes riigi usuvähemustega.
+SOC08,"Usuvabadus peaks hõlmama õigust kanda avalikus ruumis usulisi sümboleid ja rõivaid, isegi kui need on riigi valitsevale kultuurile võõrad."
 SOC09,"Kirikul on ühiskonnas positiivne ja oluline roll, seega ei peaks ta makse maksma."
 SOC10,Domineeriv ja kultuuriliselt oluline religioon on riigi ühiskondliku sidususe jaoks ülioluline.
 SOC11,"Erinevate kultuuridega kogukonnad rikastavad ühiskonda, ohustamata rahvuslikku kultuuri."
 SOC12,"Sisseränne peaks olema lihtne, sest valdav enamik sisserändajaid soovib rajada parema elu kohaliku elanikkonnaga kooskõlas ja panustab riiki positiivselt."
-SOC13,"Ühiskonnarühma ei ole õige häbimärgistada, isegi kui osa selle rühma liikmetest seostatakse sobimatu või ebaseadusliku käitumisega."
+SOC13,"Inimese kuulumine teatud ühiskonnarühma ei tohiks mõjutada seda, kuidas ametiasutused teda kohtlevad, isegi kui seda rühma seostatakse statistiliselt suurema kuritegevusega."
 SOC14,"Sisserändajad peaksid olema kohustatud õppima vastuvõtva riigi keelt, isegi kui nad järgivad seadusi."
 SOC15,Sisserändajatel ei peaks olema samu juriidilisi ja kodanikuõigusi kui põliselanikel.
 SOC16,"Investeerimine tehnoloogilisse arengusse (nagu puhas energia, energiatõhusus ja elektriautod) – mitte tarbimise vähendamine – on parim viis kliimamuutustega võitlemiseks ja keskkonna kaitsmiseks."
-SOC17,Sotsiaalmeedia mõju ühiskonnale on pigem negatiivne kui positiivne.
+SOC17,"Üldiselt tuleks uute tehnoloogiate arendamist piirata seni, kuni puuduvad mõistlikud tagatised, et nende mõju ühiskonnale on positiivne."
 SOC18,"Tehisintellekti arendamisega seotud riskid on nii suured, et isegi parima võimaliku reguleerimise korral ületavad selle ühiskondlikud kulud kasu."
 SOC19,Peaksime panustama geneetiliselt muundatud organismidesse (GMO) ja uurima teisi geenitehnoloogia vorme.
 SOC20,"Tervise- ja meditsiiniseaduste tegemisel peaksid teaduslikud tõendid olema tähtsamad kui traditsioonid ja usulised veendumused."
@@ -43,19 +43,19 @@ POL01,Võimude lahusus on olulisem kui poliitiliste otsuste kiirus.
 POL02,"Püsiv ühiskondlik ja poliitiline areng tuleneb tugevatest, valgustatud juhtidest, mitte ühiskonna eri osapoolte dialoogist ja kompromissidest."
 POL03,"Demokraatias on hädavajalikud tugevad võimude vastastikuse kontrolli mehhanismid, isegi kui see muudab poliitilise süsteemi keerulisemaks ja läbipaistmatumaks ning vastutuse tuvastamise raskemaks."
 POL04,"On oluline, et ametnikud oleksid kaitstud poliitilise surve eest, isegi kui see raskendab avaliku halduse reforme."
-POL05,"Minu riigi poliitiline süsteem vajab põhjalikku ümberkorraldamist, sest selle institutsioone ei ole võimalik reformida ega parandada."
+POL05,"Kui poliitilised institutsioonid takistavad süstemaatiliselt rahva soovitud muutusi, võib kehtivate põhiseaduslike reeglitega murdmine olla õigustatud."
 POL06,"Põhiseadus peaks kaitsma üksikisiku õigusi vähemusi diskrimineerimata, sõltumata enamuse tahtest."
-POL07,"Riik peaks püüdma meediat reguleerida, et võltsuudised ei leviks."
+POL07,"Valitsus peaks saama keelduda andmast teavet meediaväljaannetele, mida ta peab tahtlikult erapoolikuks või ebaausaks."
 POL08,"Vanglasüsteemi peamine eesmärk peaks olema karm karistamine kuritegevuse ärahoidmiseks, mitte õigusrikkujate taasühiskonnastamine."
 POL09,"Sõnavabadust tuleb kaitsta ka siis, kui see solvab rõhutud vähemusi või autoriteete või on suunatud rahvussümbolite vastu, kui see ei õhuta vägivallale."
-POL10,"Mõnda vabadust ei tohiks kunagi piirata, isegi mitte ajutiselt ega erakorraliste sündmuste (nagu sõda või pandeemia) korral."
+POL10,"Näotuvastuskaamerate laialdane kasutamine avalikus ruumis on vastuvõetav, kui see aitab kuritegevust märkimisväärselt vähendada."
 POL11,"Olulisem on tagada, et kurjategijad ja korrumpeerunud isikud tabataks ja karistataks, kui tagada, et süütuid ei süüdistataks ega mõistetaks süüdi alusetult."
 POL12,"Euroopa Liit ei peaks aitama liberaalseid demokraatiaid autokraatlike riikide agressiooni vastu, ei majanduslikult ega sõjalise toetusega."
 POL13,"Parim viis keeruliste diplomaatiliste küsimuste, nagu Iisraeli-Palestiina konflikti lahendamiseks on see, et rahvusvaheline üldsus tugevdaks rahvusvahelisi organisatsioone nagu ÜRO."
 POL14,"Majandussanktsioonid on hea viis mõista hukka välispoliitilised teod, millega me ei nõustu, ja edendada riigi väärtusi rahvusvaheliselt."
 POL15,"Sõjalised liidud sarnaste väärtustega riikidega, nagu NATO, on parim viis tagada püsiv rahu, isegi kui halvimal juhul tähendab see sõtta tõmbamist."
 POL16,"Euroopa Liiduga ühinemine on olnud kasulik ja edasine Euroopa integratsioon on soovitav, isegi kui see tähendab suurema osa riikliku suveräänsuse üleandmist."
-POL17,"Tugevama Euroopa Liidu osaks olemine tuleks minu riigile pikas plaanis kasuks, isegi kui lühiajaliselt võib see mõnes valdkonnas, näiteks põllumajandus- ja kalanduspoliitikas, kaasa tuua kulusid."
+POL17,"Euroopa Liidu välispoliitilisi otsuseid peaks saama teha kvalifitseeritud häälteenamusega, isegi kui minu riigi valitsus on otsuse vastu."
 POL18,"Selliseid probleeme nagu kliimamuutused ja rahvusvaheline maksudest kõrvalehoidumine saab lahendada riikliku poliitikaga, ilma rahvusvahelise koostöö ja poliitilise integratsioonita."
 POL19,Euroopa ühisvõla väljastamine on oluline ja soovitav samm Euroopa edasises integratsioonis.
 POL20,"Arenenud riikidel ei ole moraalset kohustust võtta vastu pagulasi, kes põgenevad oma riigist näiteks sõja või kliimamuutuste tõttu."

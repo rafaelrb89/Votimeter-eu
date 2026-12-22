@@ -23,19 +23,19 @@ SOC01,Rekreativt brug af cannabis bør være forbudt.
 SOC02,"Par af samme køn bør have de samme adoptionsrettigheder som par af forskelligt køn."
 SOC03,Aktiv dødshjælp bør være forbudt.
 SOC04,"Samfundet bør lægge mere vægt på dyrevelfærd, også når det truer nationale traditioner."
-SOC05,"Det er afgørende, at skolen lærer børn om mangfoldigheden i menneskers erfaringer – herunder diskrimination på grund af etnicitet, køn eller seksualitet – for at opbygge et mere retfærdigt og empatisk samfund."
+SOC05,"Skolerne bør spille en aktiv rolle i at bekæmpe fordomme om etnisk oprindelse, køn og seksuel orientering, også når fordommene afspejler værdier, der er givet videre i familien."
 SOC06,"Lige muligheder mellem køn og etniske grupper er ikke nok; der skal sikres lige resultater, især gennem permanente kvoter i den offentlige og private sektor."
 SOC07,Religion bør holdes helt ude af de offentlige skoler.
-SOC08,Staten bør være tolerant over for religiøse mindretal i landet.
+SOC08,"Religionsfrihed bør omfatte retten til at bære religiøse symboler og beklædning i det offentlige rum, også når de er fremmede for landets dominerende kultur."
 SOC09,Kirken spiller en positiv og vigtig rolle i samfundet og bør derfor ikke betale skat.
 SOC10,En dominerende og kulturelt betydningsfuld religion er afgørende for et lands sociale sammenhængskraft.
 SOC11,Fællesskaber med forskellige kulturer i landet beriger samfundet uden at true den nationale kultur.
 SOC12,"Indvandring bør være let, fordi langt de fleste indvandrere ønsker at skabe sig et bedre liv i harmoni med resten af befolkningen og bidrager positivt til landet."
-SOC13,"Det er ikke rimeligt at stigmatisere en samfundsgruppe, selv hvis et mindretal af gruppen forbindes med upassende eller ulovlig adfærd."
+SOC13,"En persons tilhørsforhold til en bestemt social gruppe bør ikke påvirke, hvordan vedkommende behandles af myndighederne, også selv om gruppen statistisk forbindes med mere kriminalitet."
 SOC14,"Indvandrere bør være forpligtet til at lære værtslandets sprog, også selv om de overholder loven."
 SOC15,Indvandrere bør ikke have de samme juridiske og borgerlige rettigheder som den oprindelige befolkning.
 SOC16,"At investere i teknologiske fremskridt (som ren energi, energieffektivitet og elbiler) – ikke at forbruge mindre – er den bedste måde at bekæmpe klimaforandringerne og beskytte miljøet på."
-SOC17,De sociale mediers indvirkning på samfundet er mere negativ end positiv.
+SOC17,"Generelt bør udviklingen af nye teknologier begrænses, så længe der ikke er rimelige garantier for, at deres virkninger på samfundet bliver positive."
 SOC18,"Risiciene ved udviklingen af kunstig intelligens er så store, at dens samfundsmæssige omkostninger selv med den bedst mulige regulering vil overstige fordelene."
 SOC19,Vi bør satse på genmodificerede organismer (GMO) og udforske andre former for genteknologi.
 SOC20,"Når der laves love om sundhed og medicin, bør videnskabelig evidens gå forud for tradition og religiøs overbevisning."
@@ -43,19 +43,19 @@ POL01,Magtens tredeling er vigtigere end hurtige politiske beslutninger.
 POL02,"Varige samfundsmæssige og politiske fremskridt kommer fra stærke, oplyste ledere, ikke fra dialog og kompromis mellem samfundets forskellige dele."
 POL03,"Det er afgørende, at et demokrati har stærk magtkontrol mellem de forskellige magter, selv om det gør det politiske system mere komplekst og uigennemsigtigt og ansvaret sværere at placere."
 POL04,"Det er vigtigt, at offentligt ansatte er beskyttet mod politisk pres, selv om det gør reformer af den offentlige forvaltning sværere."
-POL05,"Mit lands politiske system har brug for en grundlæggende omlægning, fordi institutionerne ikke kan reformeres og forbedres."
+POL05,"Når de politiske institutioner systematisk blokerer de forandringer, befolkningen ønsker, kan et brud med de gældende forfatningsregler være berettiget."
 POL06,"Grundloven bør beskytte individuelle rettigheder uden at diskriminere mindretal, uanset hvad flertallet ønsker."
-POL07,"Staten bør forsøge at regulere medierne for at forhindre, at falske nyheder spredes."
+POL07,"Regeringen bør kunne nægte at give oplysninger til medier, som den anser for bevidst partiske eller uærlige."
 POL08,"Fængselsvæsenets hovedformål bør være at straffe hårdt for at afskrække fra kriminalitet, ikke at resocialisere de dømte."
 POL09,"Ytringsfriheden bør beskyttes, også når den krænker undertrykte mindretal eller autoriteter eller er rettet mod nationale symboler, så længe den ikke opfordrer til vold."
-POL10,"Nogle frihedsrettigheder bør aldrig begrænses, heller ikke midlertidigt og heller ikke under ekstraordinære begivenheder (som en krig eller en pandemi)."
+POL10,"Udbredt brug af kameraer med ansigtsgenkendelse i det offentlige rum er acceptabelt, hvis det i væsentlig grad bidrager til at mindske kriminaliteten."
 POL11,"Det er vigtigere at sikre, at kriminelle og korrupte bliver fanget og straffet, end at sikre, at uskyldige ikke uretmæssigt retsforfølges eller dømmes."
 POL12,"EU bør ikke hjælpe liberale demokratier mod angreb fra autokratiske lande, hverken økonomisk eller med militær støtte."
 POL13,"Den bedste måde at løse komplekse diplomatiske spørgsmål som konflikten mellem Israel og Palæstina på er, at det internationale samfund styrker internationale organisationer som FN."
 POL14,"Økonomiske sanktioner er en god måde at fordømme udenrigspolitiske handlinger, vi er uenige i, og at fremme landets værdier internationalt."
 POL15,"Militære alliancer med lande med lignende værdier, som NATO, er den bedste garanti for varig fred, selv om det i værste fald betyder at blive trukket ind i en krig."
 POL16,"Medlemskabet af EU har været gavnligt, og yderligere europæisk integration er ønskværdig, selv om det indebærer større overdragelse af national suverænitet."
-POL17,"At være en del af et stærkere EU vil gavne mit land på lang sigt, selv om det på kort sigt kan give omkostninger på nogle områder, som landbrugs- og fiskeripolitikken."
+POL17,"Det bør være muligt at træffe EU's udenrigspolitiske beslutninger med kvalificeret flertal, også når mit lands regering er imod."
 POL18,Problemer som klimaforandringer og international skatteunddragelse kan løses med national politik uden internationalt samarbejde og politisk integration.
 POL19,Udstedelse af fælles europæisk gæld er et vigtigt og ønskværdigt skridt i den fremtidige europæiske integration.
 POL20,"Udviklede lande har ingen moralsk forpligtelse til at tage imod flygtninge, der flygter fra deres land på grund af fx krig eller klimaforandringer."

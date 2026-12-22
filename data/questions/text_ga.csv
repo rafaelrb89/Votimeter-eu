@@ -23,19 +23,19 @@ SOC01,Ba cheart úsáid áineasa cannabais a thoirmeasc.
 SOC02,"Ba cheart go mbeadh na cearta uchtála céanna ag lánúineacha den ghnéas céanna agus atá ag lánúineacha den ghnéas eile."
 SOC03,Ba cheart eotanáis a thoirmeasc.
 SOC04,"Ba cheart do shochaithe níos mó airde a thabhairt ar leas ainmhithe, fiú nuair a bhagraíonn sé sin traidisiúin náisiúnta."
-SOC05,"Tá sé ríthábhachtach go múinfeadh an scoil do pháistí faoi éagsúlacht na n-eispéireas daonna – idirdhealú bunaithe ar bhunús, inscne nó claonadh gnéasach san áireamh – chun sochaí níos córa agus níos ionbháiche a thógáil."
+SOC05,"Ba cheart do scoileanna ról gníomhach a ghlacadh i gcomhrac claontachtaí a bhaineann le bunadh eitneach, inscne agus gnéaschlaonadh, fiú nuair a léiríonn siad luachanna a tháinig ón teaghlach."
 SOC06,"Ní leor comhdheiseanna idir na hinscní agus na grúpaí eitneacha; ba cheart torthaí comhionanna a ráthú, go háirithe trí chuótaí buana san earnáil phoiblí agus phríobháideach."
 SOC07,Ba cheart an creideamh a choinneáil go hiomlán lasmuigh de na scoileanna poiblí.
-SOC08,Ba cheart don Stát a bheith caoinfhulangach i leith mionlaigh reiligiúnacha sa tír.
+SOC08,"Ba cheart go n-áireofaí sa tsaoirse reiligiúnach an ceart siombailí agus éadaí reiligiúnacha a chaitheamh in áiteanna poiblí, fiú nuair is coimhthíoch don chultúr ceannasach sa tír iad."
 SOC09,"Tá ról dearfach tábhachtach ag an Eaglais sa tsochaí, mar sin níor cheart di cánacha a íoc."
 SOC10,"Tá an creideamh ceannasach, atá tábhachtach ó thaobh an chultúir de, ríthábhachtach do chomhtháthú sóisialta na tíre."
 SOC11,Saibhríonn pobail de chultúir éagsúla an tsochaí gan bagairt a dhéanamh ar an gcultúr náisiúnta.
 SOC12,"Ba cheart an inimirce a bheith éasca, mar is saol níos fearr, i gcomhréir leis an bpobal áitiúil, atá á lorg ag formhór mór na n-inimirceach agus cuireann siad go dearfach leis an tír."
-SOC13,"Níl sé ceart grúpa sóisialta a stiogmatú, fiú má bhaineann mionlach den ghrúpa sin le hiompar míchuí nó mídhleathach."
+SOC13,"Níor cheart go mbeadh tionchar ag ballraíocht duine i ngrúpa sóisialta áirithe ar an gcaoi a gcaitheann na húdaráis leis, fiú nuair a bhíonn an grúpa sin nasctha go staitistiúil le níos mó coireachta."
 SOC14,"Ba cheart iallach a chur ar inimircigh teanga na tíre óstaí a fhoghlaim, fiú má urramaíonn siad na dlíthe."
 SOC15,Níor cheart go mbeadh na cearta dlíthiúla agus sibhialta céanna ag inimircigh agus atá ag an bpobal áitiúil.
 SOC16,"Is é infheistíocht san dul chun cinn teicneolaíochta (amhail fuinneamh glan, éifeachtúlacht fuinnimh agus gluaisteáin leictreacha) – seachas tomhaltas a laghdú – an bealach is fearr le dul i ngleic leis an athrú aeráide agus leis an gcomhshaol a chosaint."
-SOC17,Is mó an tionchar diúltach ná dearfach atá ag na meáin shóisialta ar an tsochaí.
+SOC17,"Go ginearálta, ba cheart forbairt teicneolaíochtaí nua a shrianadh go dtí go mbeidh ráthaíochtaí réasúnta ann go mbeidh a dtionchar ar an tsochaí dearfach."
 SOC18,"Tá na rioscaí a bhaineann le forbairt na hintleachta saorga chomh mór sin go sárófar a tairbhí ag a costais shóisialta, fiú faoin rialáil is fearr is féidir."
 SOC19,Ba cheart dúinn brath ar orgánaigh ghéinmhodhnaithe (OGManna) agus cineálacha eile innealtóireachta géiniteacha a iniúchadh.
 SOC20,"Agus dlíthe á ndéanamh faoi shláinte agus leigheas, ba cheart tús áite a thabhairt d'fhianaise eolaíoch seachas don traidisiún agus do chreidimh reiligiúnacha."
@@ -43,19 +43,19 @@ POL01,Is tábhachtaí scaradh na gcumhachtaí ná luas na cinnteoireachta polait
 POL02,"Is ó cheannairí láidre léargasacha a thagann dul chun cinn sóisialta agus polaitiúil buan, seachas ó idirphlé agus comhréiteach idir earnálacha éagsúla na sochaí."
 POL03,"I ndaonlathas, tá sásraí láidre seiceálacha agus cothromaíochtaí riachtanach, fiú má dhéanann siad an córas polaitiúil níos casta agus níos lú trédhearcachta, agus má bhíonn sé níos deacra freagracht a shannadh."
 POL04,"Tá sé tábhachtach go gcosnófaí oifigigh phoiblí ó bhrú polaitiúil, fiú má dhéanann sé sin athchóirithe ar an riarachán poiblí níos deacra."
-POL05,"Tá athrú bunúsach de dhíth ar chóras polaitiúil mo thíre, mar ní féidir a chuid institiúidí a athchóiriú ná a fheabhsú."
+POL05,"Nuair a chuireann institiúidí polaitiúla bac go córasach ar na hathruithe atá ag teastáil ón bpobal, d'fhéadfadh údar a bheith le briseadh leis na rialacha bunreachtúla atá i bhfeidhm."
 POL06,"Ba cheart don bhunreacht cearta an duine aonair a chosaint gan idirdhealú i gcoinne mionlach, beag beann ar thoil an tromlaigh."
-POL07,Ba cheart don Stát iarracht a dhéanamh na meáin a rialáil ionas nach scaipfear bréagnuacht.
+POL07,"Ba cheart go bhféadfadh an rialtas diúltú faisnéis a thabhairt do mheáin chumarsáide a mheasann sé a bheith claonta nó mímhacánta d'aon ghnó."
 POL08,"Ba cheart gurb é príomhaidhm an chórais phríosúin pionós dian chun coireacht a dhíspreagadh, seachas athshlánú na gciontóirí."
 POL09,"Ba cheart saoirse cainte a chosaint fiú nuair a mhaslaíonn sí mionlaigh faoi chois nó údaráis, nó nuair a dhírítear í ar shiombailí náisiúnta, fad nach ngríosaíonn sí foréigean."
-POL10,"Níor cheart srian a chur ar shaoirsí áirithe choíche, fiú go sealadach nó i gcúinsí eisceachtúla (amhail cogadh nó paindéim)."
+POL10,"Is inghlactha úsáid fhorleathan ceamaraí aitheantais aghaidhe in áiteanna poiblí má chuidíonn sí go suntasach le coireacht a laghdú."
 POL11,Is tábhachtaí a chinntiú go ngabhtar agus go ngearrtar pionós ar choirpigh agus ar dhaoine truaillithe ná a chinntiú nach n-ionchúisítear ná nach gciontaítear daoine neamhchiontacha go héagórach.
 POL12,"Níor cheart don Aontas Eorpach cabhrú le daonlathais liobrálacha i gcoinne ionsaithe ó thíortha uathlathacha, le tacaíocht eacnamaíoch ná mhíleata."
 POL13,"Is é an bealach is fearr le ceisteanna casta taidhleoireachta, amhail coinbhleacht Iosrael-na Palaistíne, a réiteach ná go neartódh an pobal idirnáisiúnta eagraíochtaí idirnáisiúnta amhail na NA."
 POL14,Is bealach maith iad smachtbhannaí eacnamaíocha chun gníomhartha beartais eachtraigh nach n-aontaímid leo a cháineadh agus chun luachanna na tíre a chur chun cinn ar fud an domhain.
 POL15,"Is iad comhghuaillíochtaí míleata le tíortha a bhfuil luachanna cosúla acu, amhail NATO, an ráthaíocht is fearr ar shíocháin bhuan, fiú má chiallaíonn siad, sa chás is measa, go dtarraingeofaí isteach i gcogadh sinn."
 POL16,"Ba thairbheach an ballraíocht san Aontas Eorpach, agus is inmhianaithe tuilleadh lánpháirtíochta Eorpaí, fiú má chiallaíonn sé níos mó ceannasachta náisiúnta a aistriú."
-POL17,"Bheadh sé chun leasa mo thíre san fhadtéarma a bheith mar chuid d'Aontas Eorpach níos láidre, fiú dá mbeadh costais ghearrthéarma ann i réimsí áirithe, amhail beartas talmhaíochta agus iascaigh."
+POL17,"Ba cheart go bhféadfaí cinntí an Aontais Eorpaigh ar bheartas eachtrach a dhéanamh trí thromlach cáilithe, fiú nuair a bhíonn rialtas mo thíre ina gcoinne."
 POL18,"Is féidir fadhbanna amhail an t-athrú aeráide agus an seachaint cánach idirnáisiúnta a réiteach le beartais náisiúnta, gan comhar idirnáisiúnta agus lánpháirtíocht pholaitiúil."
 POL19,Is céim thábhachtach inmhianaithe i lánpháirtíocht Eorpach amach anseo é fiachas comhpháirteach Eorpach a eisiúint.
 POL20,Níl aon oibleagáid mhorálta ar thíortha forbartha dídeanaithe a ghlacadh isteach atá ag teitheadh óna dtír féin de bharr cogaidh nó an athraithe aeráide.

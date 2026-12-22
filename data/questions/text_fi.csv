@@ -23,19 +23,19 @@ SOC01,Kannabiksen viihdekäyttö pitäisi kieltää.
 SOC02,"Samaa sukupuolta olevilla pareilla pitäisi olla samat adoptio-oikeudet kuin eri sukupuolta olevilla pareilla."
 SOC03,Eutanasia pitäisi kieltää.
 SOC04,"Yhteiskuntien pitäisi painottaa eläinten hyvinvointia enemmän, vaikka se uhkaisi kansallisia perinteitä."
-SOC05,"On olennaista, että koulu opettaa lapsille ihmisten kokemusten moninaisuudesta – myös syrjinnästä etnisen taustan, sukupuolen tai seksuaalisen suuntautumisen perusteella – jotta voidaan rakentaa oikeudenmukaisempi ja empaattisempi yhteiskunta."
+SOC05,"Koulujen pitäisi ottaa aktiivinen rooli etniseen alkuperään, sukupuoleen ja seksuaaliseen suuntautumiseen liittyvien ennakkoluulojen torjumisessa, vaikka ne heijastaisivat perheessä opittuja arvoja."
 SOC06,"Sukupuolten ja etnisten ryhmien yhtäläiset mahdollisuudet eivät riitä, vaan on taattava myös tasa-arvoiset lopputulokset, erityisesti pysyvillä kiintiöillä julkisella ja yksityisellä sektorilla."
 SOC07,Uskonto pitäisi pitää kokonaan poissa julkisista kouluista.
-SOC08,Valtion pitäisi suhtautua suvaitsevasti maan uskonnollisiin vähemmistöihin.
+SOC08,"Uskonnonvapauteen pitäisi kuulua oikeus käyttää uskonnollisia symboleja ja vaatteita julkisilla paikoilla, vaikka ne olisivat vieraita maan valtakulttuurille."
 SOC09,"Kirkolla on myönteinen ja tärkeä rooli yhteiskunnassa, joten sen ei pitäisi maksaa veroja."
 SOC10,Hallitseva ja kulttuurisesti merkittävä uskonto on ratkaisevan tärkeä maan yhteiskunnalliselle yhtenäisyydelle.
 SOC11,Eri kulttuureja edustavat yhteisöt rikastuttavat yhteiskuntaa uhkaamatta kansallista kulttuuria.
 SOC12,"Maahanmuuton pitäisi olla helppoa, koska valtaosa maahanmuuttajista haluaa rakentaa paremman elämän sopusoinnussa kantaväestön kanssa ja hyödyttää maata."
-SOC13,"Yhteiskunnallista ryhmää ei ole oikein leimata, vaikka osa ryhmästä liitettäisiin sopimattomaan tai laittomaan käytökseen."
+SOC13,"Ihmisen kuuluminen tiettyyn yhteiskunnalliseen ryhmään ei saisi vaikuttaa siihen, miten viranomaiset kohtelevat häntä, vaikka ryhmä liittyisi tilastollisesti suurempaan rikollisuuteen."
 SOC14,"Maahanmuuttajat pitäisi velvoittaa opettelemaan vastaanottavan maan kieli, vaikka he noudattaisivat lakeja."
 SOC15,Maahanmuuttajilla ei pitäisi olla samoja oikeudellisia ja kansalaisoikeuksia kuin kantaväestöllä.
 SOC16,"Teknologiseen kehitykseen investoiminen (kuten puhtaaseen energiaan, energiatehokkuuteen ja sähköautoihin) – eikä kulutuksen vähentäminen – on paras tapa torjua ilmastonmuutosta ja suojella ympäristöä."
-SOC17,Sosiaalisen median vaikutus yhteiskuntaan on enemmän kielteinen kuin myönteinen.
+SOC17,"Yleisesti ottaen uusien teknologioiden kehittämistä pitäisi rajoittaa, kunnes on kohtuulliset takeet siitä, että niiden vaikutukset yhteiskuntaan ovat myönteisiä."
 SOC18,"Tekoälyn kehittämiseen liittyvät riskit ovat niin suuret, että sen yhteiskunnalliset kustannukset ylittävät hyödyt parhaankin mahdollisen sääntelyn oloissa."
 SOC19,Meidän pitäisi panostaa geenimuunneltuihin organismeihin (GMO) ja tutkia muitakin geenitekniikan muotoja.
 SOC20,"Terveyttä ja lääketiedettä koskevissa laeissa tieteellisen näytön pitäisi mennä perinteiden ja uskonnollisten vakaumusten edelle."
@@ -43,19 +43,19 @@ POL01,Vallanjako on tärkeämpää kuin poliittisen päätöksenteon nopeus.
 POL02,"Kestävä yhteiskunnallinen ja poliittinen edistys syntyy vahvoista, valistuneista johtajista eikä yhteiskunnan eri osapuolten vuoropuhelusta ja kompromisseista."
 POL03,"Demokratiassa on välttämätöntä olla vahvat vallanjaon valvontamekanismit, vaikka ne tekisivät poliittisesta järjestelmästä monimutkaisemman ja vaikeaselkoisemman ja vastuunkannon vaikeammaksi."
 POL04,"On tärkeää, että virkamiehet on suojattu poliittiselta painostukselta, vaikka se vaikeuttaisi hallinnon uudistamista."
-POL05,"Maani poliittinen järjestelmä kaipaa perusteellista uudistusta, koska sen instituutioita ei voi korjata ja parantaa."
+POL05,"Kun poliittiset instituutiot estävät järjestelmällisesti väestön haluamat muutokset, irtautuminen voimassa olevista perustuslaillisista säännöistä voi olla perusteltua."
 POL06,"Perustuslain pitäisi suojata yksilön oikeuksia syrjimättä vähemmistöjä, riippumatta enemmistön tahdosta."
-POL07,Valtion pitäisi pyrkiä sääntelemään mediaa estääkseen valeuutisten leviämisen.
+POL07,"Hallituksen pitäisi voida kieltäytyä antamasta tietoja tiedotusvälineille, joita se pitää tarkoituksellisesti puolueellisina tai epärehellisinä."
 POL08,Vankeinhoidon päätavoitteen pitäisi olla ankara rangaistus rikosten ehkäisemiseksi eikä rikoksentekijöiden kuntouttaminen.
 POL09,"Sananvapautta pitää suojella, vaikka se loukkaisi sorrettuja vähemmistöjä tai auktoriteetteja tai kohdistuisi kansallisiin symboleihin, kunhan se ei yllytä väkivaltaan."
-POL10,"Joitakin vapauksia ei pitäisi koskaan rajoittaa, ei edes tilapäisesti eikä poikkeuksellisissa tilanteissa (kuten sodassa tai pandemiassa)."
+POL10,"Kasvojentunnistuskameroiden laaja käyttö julkisilla paikoilla on hyväksyttävää, jos se vähentää rikollisuutta merkittävästi."
 POL11,"On tärkeämpää varmistaa, että rikolliset ja korruptoituneet saadaan kiinni ja rangaistua, kuin varmistaa, ettei syyttömiä syytetä tai tuomita väärin perustein."
 POL12,"EU:n ei pitäisi auttaa liberaaleja demokratioita autoritaaristen maiden hyökkäyksiä vastaan, ei taloudellisesti eikä sotilaallisesti."
 POL13,"Paras tapa ratkaista vaikeita diplomaattisia kysymyksiä, kuten Israelin ja Palestiinan konflikti, on vahvistaa kansainvälisiä järjestöjä, kuten YK:ta."
 POL14,"Talouspakotteet ovat hyvä keino tuomita ulkopoliittisia tekoja, joita emme hyväksy, ja edistää maan arvoja kansainvälisesti."
 POL15,"Sotilasliitot samoja arvoja jakavien maiden kanssa, kuten Nato, ovat paras tapa taata kestävä rauha, vaikka pahimmassa tapauksessa se tarkoittaisi sotaan joutumista."
 POL16,"EU-jäsenyys on ollut hyödyllinen, ja Euroopan yhdentymisen syventäminen on toivottavaa, vaikka se tarkoittaisi kansallisen päätösvallan siirtämistä."
-POL17,"Vahvemman EU:n jäsenyys hyödyttäisi maatani pitkällä aikavälillä, vaikka lyhyellä aikavälillä siitä voisi aiheutua kustannuksia joillakin aloilla, kuten maatalous- ja kalastuspolitiikassa."
+POL17,"EU:n ulkopoliittiset päätökset pitäisi voida tehdä määräenemmistöllä, vaikka oman maani hallitus vastustaisi päätöstä."
 POL18,Ilmastonmuutoksen ja kansainvälisen veronkierron kaltaiset ongelmat voidaan ratkaista kansallisella politiikalla ilman kansainvälistä yhteistyötä ja poliittista yhdentymistä.
 POL19,Yhteisen EU-velan ottaminen on tärkeä ja toivottava askel Euroopan tulevassa yhdentymisessä.
 POL20,"Kehittyneillä mailla ei ole moraalista velvollisuutta ottaa vastaan pakolaisia, jotka pakenevat maastaan esimerkiksi sodan tai ilmastonmuutoksen vuoksi."
