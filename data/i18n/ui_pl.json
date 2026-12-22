@@ -148,5 +148,5 @@
   "web_axes_missing": "Za mało odpowiedzi w wymiarze: {axes}. Wynik opiera się głównie na pozostałych wymiarach.",
   "web_compass_no_you": "Twoja pozycja nie jest pokazana na kompasie, ponieważ odpowiedziano na zbyt mało pytań gospodarczych lub społecznych.",
   "web_no_seats": "Bez mandatów w obecnym parlamencie: {party}.",
-  "web_parties_same_questions": "Pozycje partii są tu obliczane na podstawie tych samych {n} pytań, na które odpowiedziano, aby porównanie było równe."
+  "web_parties_same_questions": "Pozycje partii opierają się tu na tych samych {n} pytaniach, na które odpowiedziano, więc mogą nieco różnić się od pełnego testu. Dzięki temu użytkownik i partie są mierzeni dokładnie tymi samymi pytaniami."
 }

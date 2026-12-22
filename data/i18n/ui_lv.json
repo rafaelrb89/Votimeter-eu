@@ -148,5 +148,5 @@
   "web_axes_missing": "Pārāk maz atbilžu: {axes}. Jūsu rezultāts balstās galvenokārt uz pārējām dimensijām.",
   "web_compass_no_you": "Jūsu pozīcija kompasā netiek rādīta, jo atbildējāt uz pārāk maz ekonomikas vai sabiedrības jautājumiem.",
   "web_no_seats": "Nav vietu pašreizējā parlamentā: {party}.",
-  "web_parties_same_questions": "Partiju pozīcijas šeit aprēķinātas pēc tiem pašiem {n} jautājumiem, uz kuriem atbildējāt jūs, lai salīdzinājums būtu godīgs."
+  "web_parties_same_questions": "Partiju pozīcijas šeit balstītas uz tiem pašiem {n} jautājumiem, uz kuriem atbildējāt jūs, tāpēc tās var nedaudz atšķirties no pilnā testa. Tā jūs un partijas tiek mērīti ar tieši tiem pašiem jautājumiem."
 }

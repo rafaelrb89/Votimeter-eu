@@ -529,7 +529,7 @@
     comp.innerHTML = `
       <div class="section-head"><h2 class="section-title">${esc(t("compass_title"))}</h2>
         <p class="prose">${esc(t("web_compass_caption"))}</p>
-        ${n < allIds().length ? `<p class="small">${esc(t("web_parties_same_questions", { n }))}</p>` : ""}</div>
+        ${n < allIds().length ? `<p class="note same-basis">${esc(t("web_parties_same_questions", { n }))}</p>` : ""}</div>
       <figure class="compass" style="margin:0"></figure>`;
     view.appendChild(comp);
     drawCompass(comp.querySelector(".compass"), you, parties);
