@@ -32,6 +32,7 @@
     answers: {},
   };
   let resumable = false;
+  let partyBasis = "same"; // "same": parties scored on the user's answered questions; "full": on all questions
 
   const view = document.getElementById("view");
   const footer = document.getElementById("footer");
@@ -180,7 +181,15 @@
   }
   const isFullTest = () => state.kind === "full" && state.sequence.length === allIds().length;
   const userCompass = () => compass((id) => state.answers[id], MIN_ANSWERS_PER_AXIS);
-  const partyCompass = (code) => compass((id) => landscape().positions[code][qIndex[id]]);
+  // Parties are placed using only the questions the user answered, so both sit on the same basis.
+  // Where the user has too few answers for a score, the party's full-test score is shown instead.
+  const onlyAnswered = (code) => (id) => (state.answers[id] === undefined ? undefined : landscape().positions[code][qIndex[id]]);
+  const allAnswers = (code) => (id) => landscape().positions[code][qIndex[id]];
+  function sameBasis(scoreFn, code, userScores) {
+    const mine = scoreFn(onlyAnswered(code)), all = scoreFn(allAnswers(code));
+    return Object.fromEntries(Object.keys(all).map((k) => [k, userScores[k] === null || userScores[k] === undefined ? all[k] : mine[k]]));
+  }
+  const partyCompass = (code, userScores) => sameBasis(compass, code, userScores);
 
   // -------------------------------------------------------------- hemicycle
   function seatLayout(total) {
@@ -509,21 +518,27 @@
     view.appendChild(rank);
 
     // 3. Compass, then the three dimensions; after the full test each one opens into its four sub-axes
-    const parties = landscape().parties.map((p) => ({ code: p.code, color: p.color, ...partyCompass(p.code) }));
+    const partiesFor = (basis) => landscape().parties.map((p) => ({ code: p.code, color: p.color,
+      ...(basis === "full" ? compass(allAnswers(p.code)) : partyCompass(p.code, you)) }));
     const full = isFullTest();
     const subYou = full ? subaxisScores((id) => state.answers[id]) : {};
-    const subParties = full
-      ? landscape().parties.map((p) => ({ code: p.code, color: p.color, ...subaxisScores((id) => landscape().positions[p.code][qIndex[id]]) }))
-      : [];
+    const subPartiesFor = (basis) => (full
+      ? landscape().parties.map((p) => ({ code: p.code, color: p.color,
+        ...(basis === "full" ? subaxisScores(allAnswers(p.code)) : sameBasis(subaxisScores, p.code, subYou)) }))
+      : []);
+    const partial = n < allIds().length;
+    if (!partial) partyBasis = "same";
     const subLabel = (id) => `${t(endKeys(id)[0])} – ${t(endKeys(id)[1])}`;
     const comp = document.createElement("section");
     comp.className = "section";
     comp.innerHTML = `
       <div class="section-head"><h2 class="section-title">${esc(t("compass_title"))}</h2>
-        <p class="prose">${esc(t("web_compass_caption"))}</p></div>
+        <p class="prose">${esc(t("web_compass_caption"))}</p>
+        ${partial ? `<p class="note same-basis">${esc(t("web_parties_same_questions", { n }))}</p>
+          <label class="basis-toggle"><input type="checkbox" class="basis-input"${partyBasis === "full" ? " checked" : ""}>
+            <span>${esc(t("web_show_full_positions", { m: allIds().length }))}</span></label>` : ""}</div>
       <figure class="compass" style="margin:0"></figure>`;
     view.appendChild(comp);
-    drawCompass(comp.querySelector(".compass"), you, parties);
     if (you.economic === null || you.social === null) comp.insertAdjacentHTML("beforeend", `<p class="small">${esc(t("web_compass_no_you"))}</p>`);
 
     const dims = document.createElement("section");
@@ -559,8 +574,18 @@
         : `<div class="sub-locked"><h3>${esc(t("subaxes_title"))}</h3><p>${esc(t("subaxes_locked", { n: DATA.subaxes.length, m: allIds().length }))}</p>
             ${state.kind === "short" ? `<div class="btn-row"><button class="btn" data-action="continue">${esc(t("continue_test", { n: allIds().length }))}</button></div>` : ""}</div>`}`;
     view.appendChild(dims);
-    dims.querySelectorAll(".strip-plot[data-axis]").forEach((el) => drawStrip(el, el.dataset.axis, you, parties, t("web_axis_" + el.dataset.axis)));
-    dims.querySelectorAll(".strip-plot[data-sub]").forEach((el) => drawStrip(el, el.dataset.sub, subYou, subParties, subLabel(el.dataset.sub)));
+    const drawCharts = () => {
+      const ps = partiesFor(partyBasis), subPs = subPartiesFor(partyBasis);
+      const fig = comp.querySelector(".compass");
+      fig.innerHTML = "";
+      drawCompass(fig, you, ps);
+      dims.querySelectorAll(".strip-plot").forEach((el) => { el.innerHTML = ""; });
+      dims.querySelectorAll(".strip-plot[data-axis]").forEach((el) => drawStrip(el, el.dataset.axis, you, ps, t("web_axis_" + el.dataset.axis)));
+      dims.querySelectorAll(".strip-plot[data-sub]").forEach((el) => drawStrip(el, el.dataset.sub, subYou, subPs, subLabel(el.dataset.sub)));
+    };
+    drawCharts();
+    const toggle = comp.querySelector(".basis-input");
+    if (toggle) toggle.addEventListener("change", () => { partyBasis = toggle.checked ? "full" : "same"; drawCharts(); });
 
     // 4. Group details
     const scoreOf = Object.fromEntries(ranking.map((r) => [r.code, r.score]));

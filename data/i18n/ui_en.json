@@ -147,5 +147,7 @@
   "web_answer_more": "Keep answering",
   "web_axes_missing": "Too few answers on: {axes}. Your match relies mainly on the other dimensions.",
   "web_compass_no_you": "Your position is not shown on the compass because you answered too few economic or social questions.",
-  "web_no_seats": "No seats in the current parliament: {party}."
+  "web_no_seats": "No seats in the current parliament: {party}.",
+  "web_parties_same_questions": "Party positions here are based on the same {n} questions you answered, so they may differ slightly from the full test. That way you and the parties are measured on exactly the same questions.",
+  "web_show_full_positions": "Show party positions from the full test ({m} questions)"
 }

@@ -147,5 +147,7 @@
   "web_answer_more": "Seguir respondiendo",
   "web_axes_missing": "Muy pocas respuestas en: {axes}. Tu resultado se basa sobre todo en las otras dimensiones.",
   "web_compass_no_you": "Tu posición no aparece en la brújula porque has respondido muy pocas preguntas económicas o sociales.",
-  "web_no_seats": "Sin escaños en el parlamento actual: {party}."
+  "web_no_seats": "Sin escaños en el parlamento actual: {party}.",
+  "web_parties_same_questions": "Las posiciones de los partidos se basan aquí en las mismas {n} preguntas que has respondido, por lo que pueden diferir ligeramente de las del test completo. Así, tú y los partidos os medís exactamente con las mismas preguntas.",
+  "web_show_full_positions": "Mostrar las posiciones de los partidos en el test completo ({m} preguntas)"
 }

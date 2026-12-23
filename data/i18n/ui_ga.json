@@ -147,5 +147,7 @@
   "web_answer_more": "Lean ort ag freagairt",
   "web_axes_missing": "Ró-bheagán freagraí ar: {axes}. Braitheann do thoradh go príomha ar na toisí eile.",
   "web_compass_no_you": "Ní thaispeántar do shuíomh ar an gcompás mar gur fhreagair tú ró-bheagán ceisteanna eacnamaíocha nó sóisialta.",
-  "web_no_seats": "Gan suíocháin sa pharlaimint reatha: {party}."
+  "web_no_seats": "Gan suíocháin sa pharlaimint reatha: {party}.",
+  "web_parties_same_questions": "Tá suíomhanna na bpáirtithe anseo bunaithe ar na {n} cheist chéanna a d'fhreagair tú, mar sin d'fhéadfadh siad a bheith beagán difriúil ón tástáil iomlán. Ar an mbealach sin déantar tú féin agus na páirtithe a thomhas leis na ceisteanna céanna go díreach.",
+  "web_show_full_positions": "Taispeáin suíomhanna na bpáirtithe ón tástáil iomlán ({m} ceist)"
 }

@@ -147,5 +147,7 @@
   "web_answer_more": "Nadaljujte z odgovarjanjem",
   "web_axes_missing": "Premalo odgovorov na področju: {axes}. Rezultat temelji predvsem na drugih razsežnostih.",
   "web_compass_no_you": "Vaš položaj na kompasu ni prikazan, ker ste odgovorili na premalo gospodarskih ali družbenih vprašanj.",
-  "web_no_seats": "Brez sedežev v sedanjem parlamentu: {party}."
+  "web_no_seats": "Brez sedežev v sedanjem parlamentu: {party}.",
+  "web_parties_same_questions": "Položaji strank tukaj temeljijo na istih {n} vprašanjih, na katera ste odgovorili, zato se lahko nekoliko razlikujejo od celotnega testa. Tako ste vi in stranke merjeni z natanko istimi vprašanji.",
+  "web_show_full_positions": "Prikaži položaje strank iz celotnega testa ({m} vprašanj)"
 }

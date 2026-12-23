@@ -147,5 +147,7 @@
   "web_answer_more": "Vasta edasi",
   "web_axes_missing": "Liiga vähe vastuseid: {axes}. Sinu tulemus tugineb peamiselt teistele mõõtmetele.",
   "web_compass_no_you": "Sinu asukohta kompassil ei näidata, sest vastasid liiga vähestele majandus- või ühiskonnaküsimustele.",
-  "web_no_seats": "Praeguses parlamendis kohti pole: {party}."
+  "web_no_seats": "Praeguses parlamendis kohti pole: {party}.",
+  "web_parties_same_questions": "Erakondade asukohad põhinevad siin samadel {n} küsimusel, millele sina vastasid, seega võivad need täistestist veidi erineda. Nii mõõdetakse sind ja erakondi täpselt samade küsimustega.",
+  "web_show_full_positions": "Näita erakondade asukohti täistesti põhjal ({m} küsimust)"
 }
