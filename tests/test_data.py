@@ -87,7 +87,10 @@ def test_portugal_positions_preserved_from_original_order():
     positions = pd.read_csv(DATA_DIR / "landscapes" / "pt" / "positions.csv")
     assert positions.columns[0] == "id"
     assert positions.loc[0, "id"] == "ECO01"
-    assert positions.loc[0, "Chega"] == 2
+    # Rows follow the question order; checked structurally so that revising an answer doesn't break it.
+    questions = pd.read_csv(DATA_DIR / "questions" / "questions.csv")
+    assert list(positions["id"]) == list(questions["id"])
+    assert "Chega" in positions.columns
 
 
 def test_volt_has_the_same_positions_everywhere():
