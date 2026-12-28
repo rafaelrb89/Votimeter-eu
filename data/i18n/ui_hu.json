@@ -154,8 +154,8 @@
   "web_end_nationalist": "Nacionalista",
   "web_end_liberal": "Liberális",
   "web_end_internationalist": "Internacionalista",
-  "web_axis_liberal": "Liberális–Tekintélyelvű",
-  "web_axis_international": "Internacionalista–Nacionalista",
-  "axis_liberal_desc": "**Liberális–Tekintélyelvű**: A fékek és ellensúlyok, a független intézmények és az egyéni szabadságjogok támogatását méri az erős vezetéssel, a renddel és a büntetéssel szemben.",
-  "axis_international_desc": "**Internacionalista–Nacionalista**: A nemzetközi együttműködés, a szövetségek és az európai integráció támogatását méri a nemzeti szuverenitással és a világügyektől való távolmaradással szemben."
+  "web_axis_liberal": "Politika",
+  "web_axis_international": "Nemzetközi politika",
+  "axis_liberal_desc": "**Politika**: A fékek és ellensúlyok, a független intézmények és az egyéni szabadságjogok támogatását méri az erős vezetéssel, a renddel és a büntetéssel szemben.",
+  "axis_international_desc": "**Nemzetközi politika**: A nemzetközi együttműködés, a szövetségek és az európai integráció támogatását méri a nemzeti szuverenitással és a világügyektől való távolmaradással szemben."
 }

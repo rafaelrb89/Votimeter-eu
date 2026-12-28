@@ -154,8 +154,8 @@
   "web_end_nationalist": "Naționalist",
   "web_end_liberal": "Liberal",
   "web_end_internationalist": "Internaționalist",
-  "web_axis_liberal": "Liberal–Autoritar",
-  "web_axis_international": "Internaționalist–Naționalist",
-  "axis_liberal_desc": "**Liberal–Autoritar**: Măsoară sprijinul pentru echilibrul puterilor, instituțiile independente și libertățile individuale, față de conducerea puternică, ordine și pedeapsă.",
-  "axis_international_desc": "**Internaționalist–Naționalist**: Măsoară sprijinul pentru cooperarea internațională, alianțe și integrarea europeană, față de suveranitatea națională și retragerea din afacerile lumii."
+  "web_axis_liberal": "Politică",
+  "web_axis_international": "Politică internațională",
+  "axis_liberal_desc": "**Politică**: Măsoară sprijinul pentru echilibrul puterilor, instituțiile independente și libertățile individuale, față de conducerea puternică, ordine și pedeapsă.",
+  "axis_international_desc": "**Politică internațională**: Măsoară sprijinul pentru cooperarea internațională, alianțe și integrarea europeană, față de suveranitatea națională și retragerea din afacerile lumii."
 }

@@ -154,8 +154,8 @@
   "web_end_nationalist": "Nationalistisk",
   "web_end_liberal": "Liberal",
   "web_end_internationalist": "Internationalistisk",
-  "web_axis_liberal": "Liberal–Auktoritär",
-  "web_axis_international": "Internationalistisk–Nationalistisk",
-  "axis_liberal_desc": "**Liberal–Auktoritär**: Mäter stöd för maktdelning, oberoende institutioner och individuella fri- och rättigheter, mot starkt ledarskap, ordning och straff.",
-  "axis_international_desc": "**Internationalistisk–Nationalistisk**: Mäter stöd för internationellt samarbete, allianser och europeisk integration, mot nationell suveränitet och att hålla sig utanför världspolitiken."
+  "web_axis_liberal": "Politik",
+  "web_axis_international": "Internationell politik",
+  "axis_liberal_desc": "**Politik**: Mäter stöd för maktdelning, oberoende institutioner och individuella fri- och rättigheter, mot starkt ledarskap, ordning och straff.",
+  "axis_international_desc": "**Internationell politik**: Mäter stöd för internationellt samarbete, allianser och europeisk integration, mot nationell suveränitet och att hålla sig utanför världspolitiken."
 }

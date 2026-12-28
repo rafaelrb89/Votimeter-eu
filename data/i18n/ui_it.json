@@ -154,8 +154,8 @@
   "web_end_nationalist": "Nazionalista",
   "web_end_liberal": "Liberale",
   "web_end_internationalist": "Internazionalista",
-  "web_axis_liberal": "Liberale–Autoritario",
-  "web_axis_international": "Internazionalista–Nazionalista",
-  "axis_liberal_desc": "**Liberale–Autoritario**: Misura il sostegno a pesi e contrappesi, istituzioni indipendenti e libertà individuali, rispetto a una leadership forte, all'ordine e alla punizione.",
-  "axis_international_desc": "**Internazionalista–Nazionalista**: Misura il sostegno alla cooperazione internazionale, alle alleanze e all'integrazione europea, rispetto alla sovranità nazionale e al disimpegno dagli affari mondiali."
+  "web_axis_liberal": "Politico",
+  "web_axis_international": "Internazionale",
+  "axis_liberal_desc": "**Politico**: Misura il sostegno a pesi e contrappesi, istituzioni indipendenti e libertà individuali, rispetto a una leadership forte, all'ordine e alla punizione.",
+  "axis_international_desc": "**Internazionale**: Misura il sostegno alla cooperazione internazionale, alle alleanze e all'integrazione europea, rispetto alla sovranità nazionale e al disimpegno dagli affari mondiali."
 }

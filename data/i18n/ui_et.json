@@ -154,8 +154,8 @@
   "web_end_nationalist": "Natsionalistlik",
   "web_end_liberal": "Liberaalne",
   "web_end_internationalist": "Internatsionalistlik",
-  "web_axis_liberal": "Liberaalne–Autoritaarne",
-  "web_axis_international": "Internatsionalistlik–Natsionalistlik",
-  "axis_liberal_desc": "**Liberaalne–Autoritaarne**: Mõõdab toetust võimude lahususele, sõltumatutele institutsioonidele ja isikuvabadustele vastandina tugevale juhtimisele, korrale ja karistusele.",
-  "axis_international_desc": "**Internatsionalistlik–Natsionalistlik**: Mõõdab toetust rahvusvahelisele koostööle, liitudele ja Euroopa lõimumisele vastandina rahvuslikule suveräänsusele ja maailma asjadest eemale hoidmisele."
+  "web_axis_liberal": "Poliitika",
+  "web_axis_international": "Rahvusvaheline poliitika",
+  "axis_liberal_desc": "**Poliitika**: Mõõdab toetust võimude lahususele, sõltumatutele institutsioonidele ja isikuvabadustele vastandina tugevale juhtimisele, korrale ja karistusele.",
+  "axis_international_desc": "**Rahvusvaheline poliitika**: Mõõdab toetust rahvusvahelisele koostööle, liitudele ja Euroopa lõimumisele vastandina rahvuslikule suveräänsusele ja maailma asjadest eemale hoidmisele."
 }

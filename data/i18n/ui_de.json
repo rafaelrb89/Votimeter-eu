@@ -154,8 +154,8 @@
   "web_end_nationalist": "Nationalistisch",
   "web_end_liberal": "Liberal",
   "web_end_internationalist": "Internationalistisch",
-  "web_axis_liberal": "Liberal–Autoritär",
-  "web_axis_international": "Internationalistisch–Nationalistisch",
-  "axis_liberal_desc": "**Liberal–Autoritär**: Misst die Unterstützung für Gewaltenteilung, unabhängige Institutionen und individuelle Freiheiten gegenüber starker Führung, Ordnung und Strafe.",
-  "axis_international_desc": "**Internationalistisch–Nationalistisch**: Misst die Unterstützung für internationale Zusammenarbeit, Bündnisse und europäische Integration gegenüber nationaler Souveränität und Zurückhaltung in der Weltpolitik."
+  "web_axis_liberal": "Politik",
+  "web_axis_international": "Internationale Politik",
+  "axis_liberal_desc": "**Politik**: Misst die Unterstützung für Gewaltenteilung, unabhängige Institutionen und individuelle Freiheiten gegenüber starker Führung, Ordnung und Strafe.",
+  "axis_international_desc": "**Internationale Politik**: Misst die Unterstützung für internationale Zusammenarbeit, Bündnisse und europäische Integration gegenüber nationaler Souveränität und Zurückhaltung in der Weltpolitik."
 }
