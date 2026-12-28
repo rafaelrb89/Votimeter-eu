@@ -154,8 +154,8 @@
   "web_end_nationalist": "Nacionalističko",
   "web_end_liberal": "Liberalno",
   "web_end_internationalist": "Internacionalističko",
-  "web_axis_liberal": "Liberalno–Autoritarno",
-  "web_axis_international": "Internacionalističko–Nacionalističko",
-  "axis_liberal_desc": "**Liberalno–Autoritarno**: Mjeri potporu diobi vlasti, neovisnim institucijama i osobnim slobodama nasuprot snažnom vodstvu, redu i kažnjavanju.",
-  "axis_international_desc": "**Internacionalističko–Nacionalističko**: Mjeri potporu međunarodnoj suradnji, savezima i europskoj integraciji nasuprot nacionalnom suverenitetu i držanju po strani od svjetskih zbivanja."
+  "web_axis_liberal": "Politika",
+  "web_axis_international": "Međunarodna politika",
+  "axis_liberal_desc": "**Politika**: Mjeri potporu diobi vlasti, neovisnim institucijama i osobnim slobodama nasuprot snažnom vodstvu, redu i kažnjavanju.",
+  "axis_international_desc": "**Međunarodna politika**: Mjeri potporu međunarodnoj suradnji, savezima i europskoj integraciji nasuprot nacionalnom suverenitetu i držanju po strani od svjetskih zbivanja."
 }

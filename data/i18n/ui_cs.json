@@ -154,8 +154,8 @@
   "web_end_nationalist": "Nacionalistické",
   "web_end_liberal": "Liberální",
   "web_end_internationalist": "Internacionalistické",
-  "web_axis_liberal": "Liberální–Autoritářské",
-  "web_axis_international": "Internacionalistické–Nacionalistické",
-  "axis_liberal_desc": "**Liberální–Autoritářské**: Měří podporu brzd a protivah, nezávislých institucí a osobních svobod oproti silnému vedení, pořádku a trestu.",
-  "axis_international_desc": "**Internacionalistické–Nacionalistické**: Měří podporu mezinárodní spolupráce, spojenectví a evropské integrace oproti národní suverenitě a odstupu od světového dění."
+  "web_axis_liberal": "Politika",
+  "web_axis_international": "Mezinárodní politika",
+  "axis_liberal_desc": "**Politika**: Měří podporu brzd a protivah, nezávislých institucí a osobních svobod oproti silnému vedení, pořádku a trestu.",
+  "axis_international_desc": "**Mezinárodní politika**: Měří podporu mezinárodní spolupráce, spojenectví a evropské integrace oproti národní suverenitě a odstupu od světového dění."
 }

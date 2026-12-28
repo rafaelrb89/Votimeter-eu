@@ -154,8 +154,8 @@
   "web_end_nationalist": "Nacionālisti",
   "web_end_liberal": "Liberāļi",
   "web_end_internationalist": "Internacionālisti",
-  "web_axis_liberal": "Liberāļi–Autoritārie",
-  "web_axis_international": "Internacionālisti–Nacionālisti",
-  "axis_liberal_desc": "**Liberāļi–Autoritārie**: Mēra atbalstu varas līdzsvaram, neatkarīgām institūcijām un individuālajām brīvībām pretstatā stingrai vadībai, kārtībai un sodiem.",
-  "axis_international_desc": "**Internacionālisti–Nacionālisti**: Mēra atbalstu starptautiskai sadarbībai, aliansēm un Eiropas integrācijai pretstatā nacionālajai suverenitātei un distancēšanās no pasaules lietām."
+  "web_axis_liberal": "Politika",
+  "web_axis_international": "Starptautiskā politika",
+  "axis_liberal_desc": "**Politika**: Mēra atbalstu varas līdzsvaram, neatkarīgām institūcijām un individuālajām brīvībām pretstatā stingrai vadībai, kārtībai un sodiem.",
+  "axis_international_desc": "**Starptautiskā politika**: Mēra atbalstu starptautiskai sadarbībai, aliansēm un Eiropas integrācijai pretstatā nacionālajai suverenitātei un distancēšanās no pasaules lietām."
 }

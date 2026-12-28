@@ -154,8 +154,8 @@
   "web_end_nationalist": "Nationalist",
   "web_end_liberal": "Liberal",
   "web_end_internationalist": "Internationalist",
-  "web_axis_liberal": "Liberal–Authoritarian",
-  "web_axis_international": "Internationalist–Nationalist",
-  "axis_liberal_desc": "**Liberal–Authoritarian**: Measures support for checks and balances, independent institutions and individual liberties, versus strong leadership, order and punishment.",
-  "axis_international_desc": "**Internationalist–Nationalist**: Measures support for international cooperation, alliances and European integration, versus national sovereignty and staying out of world affairs."
+  "web_axis_liberal": "Political",
+  "web_axis_international": "International",
+  "axis_liberal_desc": "**Political**: Measures support for checks and balances, independent institutions and individual liberties, versus strong leadership, order and punishment.",
+  "axis_international_desc": "**International**: Measures support for international cooperation, alliances and European integration, versus national sovereignty and staying out of world affairs."
 }

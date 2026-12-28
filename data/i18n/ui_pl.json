@@ -154,8 +154,8 @@
   "web_end_nationalist": "Nacjonalizm",
   "web_end_liberal": "Liberalizm",
   "web_end_internationalist": "Internacjonalizm",
-  "web_axis_liberal": "Liberalizm–Autorytaryzm",
-  "web_axis_international": "Internacjonalizm–Nacjonalizm",
-  "axis_liberal_desc": "**Liberalizm–Autorytaryzm**: Mierzy poparcie dla trójpodziału władzy, niezależnych instytucji i wolności osobistych w opozycji do silnego przywództwa, porządku i kary.",
-  "axis_international_desc": "**Internacjonalizm–Nacjonalizm**: Mierzy poparcie dla współpracy międzynarodowej, sojuszy i integracji europejskiej w opozycji do suwerenności narodowej i trzymania się z dala od spraw świata."
+  "web_axis_liberal": "Polityka",
+  "web_axis_international": "Polityka międzynarodowa",
+  "axis_liberal_desc": "**Polityka**: Mierzy poparcie dla trójpodziału władzy, niezależnych instytucji i wolności osobistych w opozycji do silnego przywództwa, porządku i kary.",
+  "axis_international_desc": "**Polityka międzynarodowa**: Mierzy poparcie dla współpracy międzynarodowej, sojuszy i integracji europejskiej w opozycji do suwerenności narodowej i trzymania się z dala od spraw świata."
 }

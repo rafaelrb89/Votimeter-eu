@@ -154,8 +154,8 @@
   "web_end_nationalist": "Nacionalistinis",
   "web_end_liberal": "Liberalus",
   "web_end_internationalist": "Internacionalistinis",
-  "web_axis_liberal": "Liberalus–Autoritarinis",
-  "web_axis_international": "Internacionalistinis–Nacionalistinis",
-  "axis_liberal_desc": "**Liberalus–Autoritarinis**: Matuoja paramą valdžių atskyrimui, nepriklausomoms institucijoms ir asmens laisvėms, priešpriešinant stipriai lyderystei, tvarkai ir bausmėms.",
-  "axis_international_desc": "**Internacionalistinis–Nacionalistinis**: Matuoja paramą tarptautiniam bendradarbiavimui, aljansams ir Europos integracijai, priešpriešinant nacionaliniam suverenitetui ir nesikišimui į pasaulio reikalus."
+  "web_axis_liberal": "Politika",
+  "web_axis_international": "Tarptautinė politika",
+  "axis_liberal_desc": "**Politika**: Matuoja paramą valdžių atskyrimui, nepriklausomoms institucijoms ir asmens laisvėms, priešpriešinant stipriai lyderystei, tvarkai ir bausmėms.",
+  "axis_international_desc": "**Tarptautinė politika**: Matuoja paramą tarptautiniam bendradarbiavimui, aljansams ir Europos integracijai, priešpriešinant nacionaliniam suverenitetui ir nesikišimui į pasaulio reikalus."
 }

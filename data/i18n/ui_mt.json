@@ -154,8 +154,8 @@
   "web_end_nationalist": "Nazzjonalista",
   "web_end_liberal": "Liberali",
   "web_end_internationalist": "Internazzjonalista",
-  "web_axis_liberal": "Liberali–Awtoritarju",
-  "web_axis_international": "Internazzjonalista–Nazzjonalista",
-  "axis_liberal_desc": "**Liberali–Awtoritarju**: Ikejjel l-appoġġ għall-kontrolli u l-bilanċi, l-istituzzjonijiet indipendenti u l-libertajiet individwali, kontra tmexxija qawwija, ordni u kastig.",
-  "axis_international_desc": "**Internazzjonalista–Nazzjonalista**: Ikejjel l-appoġġ għall-kooperazzjoni internazzjonali, l-alleanzi u l-integrazzjoni Ewropea, kontra s-sovranità nazzjonali u ż-żamma 'l bogħod mill-affarijiet dinjija."
+  "web_axis_liberal": "Politika",
+  "web_axis_international": "Politika internazzjonali",
+  "axis_liberal_desc": "**Politika**: Ikejjel l-appoġġ għall-kontrolli u l-bilanċi, l-istituzzjonijiet indipendenti u l-libertajiet individwali, kontra tmexxija qawwija, ordni u kastig.",
+  "axis_international_desc": "**Politika internazzjonali**: Ikejjel l-appoġġ għall-kooperazzjoni internazzjonali, l-alleanzi u l-integrazzjoni Ewropea, kontra s-sovranità nazzjonali u ż-żamma 'l bogħod mill-affarijiet dinjija."
 }

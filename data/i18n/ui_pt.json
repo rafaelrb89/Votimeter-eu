@@ -154,8 +154,8 @@
   "web_end_nationalist": "Nacionalista",
   "web_end_liberal": "Liberal",
   "web_end_internationalist": "Internacionalista",
-  "web_axis_liberal": "Liberal–Autoritário",
-  "web_axis_international": "Internacionalista–Nacionalista",
-  "axis_liberal_desc": "**Liberal–Autoritário**: Mede o apoio aos pesos e contrapesos, às instituições independentes e às liberdades individuais, face à liderança forte, à ordem e à punição.",
-  "axis_international_desc": "**Internacionalista–Nacionalista**: Mede o apoio à cooperação internacional, às alianças e à integração europeia, face à soberania nacional e ao afastamento dos assuntos mundiais."
+  "web_axis_liberal": "Político",
+  "web_axis_international": "Internacional",
+  "axis_liberal_desc": "**Político**: Mede o apoio aos pesos e contrapesos, às instituições independentes e às liberdades individuais, face à liderança forte, à ordem e à punição.",
+  "axis_international_desc": "**Internacional**: Mede o apoio à cooperação internacional, às alianças e à integração europeia, face à soberania nacional e ao afastamento dos assuntos mundiais."
 }
