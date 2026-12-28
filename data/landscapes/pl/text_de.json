@@ -9,7 +9,7 @@
   "entity_label": "Partei",
   "leader_label": "Vorsitz (Stand 2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Sitze im Parlament (Sejm) nach der Wahl 2023, von links nach rechts angeordnet. Ungefähre Angaben. 460 Abgeordnete. Parteien ohne Sitze sind enthalten, weil sie in Umfragen relevant sind.",
+  "hemicycle_note": "Sitze im Sejm nach Fraktionen und Gruppen, Stand Dezember 2026, von links nach rechts angeordnet. Gruppen, die nicht im Test sind (etwa Rozwój Plus und Centrum), und fraktionslose Abgeordnete erscheinen als Sonstige. 460 Abgeordnete.",
   "unaffiliated_label": "Sonstige",
   "parties": {
     "Razem": {

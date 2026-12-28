@@ -9,7 +9,7 @@
   "entity_label": "Party",
   "leader_label": "Leader(s) (as of 2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Seats in the parliament (Sejm) after the 2023 election, arranged left to right. Approximate. 460 members. Parties shown without seats are included because they poll strongly.",
+  "hemicycle_note": "Seats in the Sejm by parliamentary group, as of December 2026, arranged left to right. Groups that are not in the test (such as Rozwój Plus and Centrum) and unaffiliated MPs are shown as Other. 460 members.",
   "unaffiliated_label": "Other",
   "parties": {
     "Razem": {
