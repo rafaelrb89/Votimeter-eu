@@ -9,7 +9,7 @@
   "entity_label": "Partido",
   "leader_label": "Líder(es) (ref. 2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Escaños en el parlamento (Sejm) tras las elecciones de 2023, ordenados de izquierda a derecha. Aproximado. 460 miembros. Los partidos sin escaños se incluyen porque tienen peso en las encuestas.",
+  "hemicycle_note": "Escaños en el Sejm por grupo parlamentario, a diciembre de 2026, ordenados de izquierda a derecha. Los grupos que no están en el test (como Rozwój Plus y Centrum) y los diputados no adscritos aparecen como Otros. 460 miembros.",
   "unaffiliated_label": "Otros",
   "parties": {
     "Razem": {
