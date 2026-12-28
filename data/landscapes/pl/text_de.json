@@ -9,7 +9,7 @@
   "entity_label": "Partei",
   "leader_label": "Vorsitz (Stand 2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Sitze im Sejm nach Fraktionen und Gruppen, Stand Dezember 2026, von links nach rechts angeordnet. Gruppen, die nicht im Test sind (etwa Rozwój Plus und Centrum), und fraktionslose Abgeordnete erscheinen als Sonstige. 460 Abgeordnete.",
+  "hemicycle_note": "Sitze im Sejm nach Fraktionen und Gruppen, Stand Dezember 2026, von links nach rechts angeordnet. Fraktionslose Abgeordnete erscheinen als Sonstige. 460 Abgeordnete.",
   "unaffiliated_label": "Sonstige",
   "parties": {
     "Razem": {
@@ -52,6 +52,16 @@
       "description": "Polen 2050, eine zentristische Partei des Fernsehmoderators Szymon Hołownia, Teil der Regierungskoalition.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Poland%202050"
     },
+    "Centrum": {
+      "name": "Unia Centrum",
+      "leader": "Paulina Hennig-Kloska (Vorsitzende)",
+      "founded": "2026",
+      "spectrum": "Mitte",
+      "ideologies": "Zentrismus, Wirtschaftsliberalismus, Proeuropäismus",
+      "priorities": "Wettbewerbsfähige Wirtschaft und Unternehmertum, Energiewende, Effizienter Staat, Polens Stellung in der EU",
+      "description": "Zentrumsunion, 2026 von Paulina Hennig-Kloska nach der Spaltung von Polska 2050 gegründet. Zentristisch und wirtschaftsliberal, Teil der Regierungskoalition.",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Centre%20Union%20Poland"
+    },
     "KO": {
       "name": "Koalicja Obywatelska",
       "leader": "Donald Tusk (Regierungschef(in))",
@@ -72,6 +82,16 @@
       "description": "Polnische Volkspartei, agrarisch und christdemokratisch, deren Vorsitzender Verteidigungsminister ist.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Polish%20People%27s%20Party"
     },
+    "Rozwój Plus": {
+      "name": "Rozwój Plus",
+      "leader": "Mateusz Morawiecki (Vorsitzender)",
+      "founded": "2026",
+      "spectrum": "Rechts",
+      "ideologies": "Nationalkonservatismus, Staatlich gelenkte Entwicklung, Atlantizismus",
+      "priorities": "Investitionen und wirtschaftliche Entwicklung, Gesteuerte Migration und Assimilation, Verteidigung, Polens Gewicht in der EU",
+      "description": "Entwicklung Plus, die Bewegung des früheren Ministerpräsidenten Mateusz Morawiecki, im Juli 2026 von Abgeordneten gegründet, die Recht und Gerechtigkeit verlassen haben. Sie will 2027 eigenständig antreten.",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Rozw%C3%B3j%20Plus"
+    },
     "PiS": {
       "name": "Prawo i Sprawiedliwość",
       "leader": "Jarosław Kaczyński (Vorsitz)",
@@ -81,6 +101,16 @@
       "priorities": "Traditionelle Familienwerte, Nationale Souveränität, Verteidigung und Unterstützung der Ukraine, Sozialstaat",
       "description": "Recht und Gerechtigkeit, 2015 bis 2023 an der Regierung; nationalkonservativ mit großzügigen Familienleistungen, im Konflikt mit der EU über Justizreformen.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Law%20and%20Justice"
+    },
+    "DB": {
+      "name": "Demokracja Bezpośrednia",
+      "leader": "Jarosław Sachajko (Vorsitzender), mit Paweł Kukiz",
+      "founded": "2024 (Abgeordnetengruppe)",
+      "spectrum": "Rechts",
+      "ideologies": "Direkte Demokratie, Agrarismus, Konservatismus",
+      "priorities": "Volksabstimmungen und Bürgerinitiativen, Wahlrechtsreform, Interessen der Landwirte, Reform des politischen Systems",
+      "description": "Direkte Demokratie, die Abgeordnetengruppe von Paweł Kukiz, Jarosław Sachajko und Jan Krzysztof Ardanowski, mit Schwerpunkt auf direkter Demokratie und Landwirtschaft.",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Demokracja%20Bezpo%C5%9Brednia"
     },
     "Konfederacja": {
       "name": "Konfederacja Wolność i Niepodległość",

@@ -9,6 +9,7 @@
   "entity_label": "Partij",
   "leader_label": "Leider(s) (stand 2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Zetels in de Sejm per fractie, stand december 2026, van links naar rechts. Groepen die niet in de test staan (zoals Rozwój Plus en Centrum) en fractieloze leden staan onder Overig. 460 leden.",
-  "unaffiliated_label": "Overig"
+  "hemicycle_note": "Zetels in de Sejm per fractie, stand december 2026, van links naar rechts. Fractieloze leden staan onder Overig. 460 leden.",
+  "unaffiliated_label": "Overig",
+  "parties": {}
 }

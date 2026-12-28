@@ -9,6 +9,7 @@
   "entity_label": "Partija",
   "leader_label": "Pirmininkas (-ai) (2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Vietos Seime pagal frakcijas, 2026 m. gruodžio duomenimis, iš kairės į dešinę. Teste nesančios grupės (pvz., Rozwój Plus ir Centrum) ir frakcijoms nepriklausantys nariai rodomi kaip Kiti. 460 narių.",
-  "unaffiliated_label": "Kiti"
+  "hemicycle_note": "Vietos Seime pagal frakcijas, 2026 m. gruodžio duomenimis, iš kairės į dešinę. Frakcijoms nepriklausantys nariai rodomi kaip Kiti. 460 narių.",
+  "unaffiliated_label": "Kiti",
+  "parties": {}
 }

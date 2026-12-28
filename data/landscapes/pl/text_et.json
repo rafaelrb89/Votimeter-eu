@@ -9,6 +9,7 @@
   "entity_label": "Erakond",
   "leader_label": "Esimees/esimehed (2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Kohad Sejmis fraktsioonide kaupa, 2026. aasta detsembri seisuga, vasakult paremale. Rühmad, mida testis ei ole (nt Rozwój Plus ja Centrum), ning fraktsioonitud saadikud on näidatud kui Muud. 460 liiget.",
-  "unaffiliated_label": "Muud"
+  "hemicycle_note": "Kohad Sejmis fraktsioonide kaupa, 2026. aasta detsembri seisuga, vasakult paremale. Fraktsioonitud saadikud on näidatud kui Muud. 460 liiget.",
+  "unaffiliated_label": "Muud",
+  "parties": {}
 }

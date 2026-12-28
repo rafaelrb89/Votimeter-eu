@@ -9,6 +9,7 @@
   "entity_label": "Parti",
   "leader_label": "Leder(e) (pr. 2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Mandater i Sejm efter folketingsgruppe, december 2026, fra venstre mod højre. Grupper, der ikke er med i testen (som Rozwój Plus og Centrum), og løsgængere vises som Andre. 460 medlemmer.",
-  "unaffiliated_label": "Andre"
+  "hemicycle_note": "Mandater i Sejm efter folketingsgruppe, december 2026, fra venstre mod højre. Løsgængere vises som Andre. 460 medlemmer.",
+  "unaffiliated_label": "Andre",
+  "parties": {}
 }

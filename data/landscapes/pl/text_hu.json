@@ -9,6 +9,7 @@
   "entity_label": "Párt",
   "leader_label": "Elnök(ök) (2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Mandátumok a Szejmben képviselőcsoportok szerint, 2026 decemberi állapot, balról jobbra. A tesztben nem szereplő csoportok (például a Rozwój Plus és a Centrum) és a független képviselők az Egyéb alatt szerepelnek. 460 képviselő.",
-  "unaffiliated_label": "Egyéb"
+  "hemicycle_note": "Mandátumok a Szejmben képviselőcsoportok szerint, 2026 decemberi állapot, balról jobbra. A független képviselők az Egyéb alatt szerepelnek. 460 képviselő.",
+  "unaffiliated_label": "Egyéb",
+  "parties": {}
 }
