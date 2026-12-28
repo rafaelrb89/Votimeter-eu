@@ -3,6 +3,11 @@
   "use strict";
 
   const STORAGE_KEY = "votimeter:v1";
+  // Build stamp from this script's own URL (app.js?v=<commit>, set by the deploy workflow), so a new
+  // deploy also fetches fresh data instead of a cached copy.
+  const BUILD = (() => {
+    try { return new URL(document.currentScript.src).searchParams.get("v") || "dev"; } catch (e) { return "dev"; }
+  })();
   const VALUES = [-2, -1, 0, 1, 2];
   // Four displayed axes. The data's single political axis is shown as two: its democracy/liberties sub-axes
   // form the liberal–authoritarian axis, its world/sovereignty sub-axes the internationalist–nationalist one.
@@ -858,7 +863,7 @@
     render();
   }
 
-  fetch("data.json")
+  fetch(`data.json?v=${encodeURIComponent(BUILD)}`)
     .then((r) => {
       if (!r.ok) throw new Error(`data.json: HTTP ${r.status}`);
       return r.json();
