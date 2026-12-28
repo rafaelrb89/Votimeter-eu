@@ -157,5 +157,9 @@
   "web_axis_liberal": "Politika",
   "web_axis_international": "Medzinárodná politika",
   "axis_liberal_desc": "**Politika**: Meria podporu bŕzd a protiváh, nezávislých inštitúcií a osobných slobôd oproti silnému vedeniu, poriadku a trestu.",
-  "axis_international_desc": "**Medzinárodná politika**: Meria podporu medzinárodnej spolupráce, spojenectiev a európskej integrácie oproti národnej suverenite a odstupu od svetového diania."
+  "axis_international_desc": "**Medzinárodná politika**: Meria podporu medzinárodnej spolupráce, spojenectiev a európskej integrácie oproti národnej suverenite a odstupu od svetového diania.",
+  "web_compass_x": "Vodorovná os",
+  "web_compass_y": "Zvislá os",
+  "web_compass_caption_custom": "Vodorovne: {x}. Zvisle: {y}. Vaša pozícia je zlatý trojuholník.",
+  "web_compass_no_you_axes": "Vaša pozícia nie je zobrazená, pretože ste odpovedali na príliš málo otázok v oblasti: {axes}."
 }

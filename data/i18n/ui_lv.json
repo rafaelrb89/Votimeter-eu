@@ -157,5 +157,9 @@
   "web_axis_liberal": "Politika",
   "web_axis_international": "Starptautiskā politika",
   "axis_liberal_desc": "**Politika**: Mēra atbalstu varas līdzsvaram, neatkarīgām institūcijām un individuālajām brīvībām pretstatā stingrai vadībai, kārtībai un sodiem.",
-  "axis_international_desc": "**Starptautiskā politika**: Mēra atbalstu starptautiskai sadarbībai, aliansēm un Eiropas integrācijai pretstatā nacionālajai suverenitātei un distancēšanās no pasaules lietām."
+  "axis_international_desc": "**Starptautiskā politika**: Mēra atbalstu starptautiskai sadarbībai, aliansēm un Eiropas integrācijai pretstatā nacionālajai suverenitātei un distancēšanās no pasaules lietām.",
+  "web_compass_x": "Horizontālā ass",
+  "web_compass_y": "Vertikālā ass",
+  "web_compass_caption_custom": "Horizontāli: {x}. Vertikāli: {y}. Jūsu pozīcija ir zelta trijstūris.",
+  "web_compass_no_you_axes": "Jūsu pozīcija netiek rādīta, jo atbildējāt uz pārāk maz jautājumiem par: {axes}."
 }

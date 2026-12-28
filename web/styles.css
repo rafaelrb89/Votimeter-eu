@@ -386,6 +386,11 @@ main:focus, main:focus-visible { outline: none; }
 .rank-pct { font-family: var(--font-mono); font-variant-numeric: tabular-nums; text-align: right; }
 
 .section > .compass { max-width: 520px; }
+.compass-axes { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.compass-pick { align-items: center; gap: 8px; }
+.compass-pick-label { font-size: var(--step--1); color: var(--muted); font-weight: 600; }
+.compass-pick::after { right: 14px; }
+
 .compass svg, .strip svg { width: 100%; height: auto; display: block; overflow: visible; }
 .compass-frame { fill: var(--surface); stroke: var(--rule); }
 .compass-grid { stroke: var(--rule); stroke-dasharray: 3 4; }

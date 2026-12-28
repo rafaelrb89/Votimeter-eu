@@ -47,7 +47,12 @@
     answers: {},
   };
   let resumable = false;
-  let partyBasis = "same"; // "same": parties scored on the user's answered questions; "full": on all questions
+  let partyBasis = "same";
+  const compassAxes = () => {
+    const c = state.compass || {};
+    const x = AXES.includes(c.x) ? c.x : "economic", y = AXES.includes(c.y) && c.y !== x ? c.y : (x === "social" ? "economic" : "social");
+    return { x, y };
+  }; // "same": parties scored on the user's answered questions; "full": on all questions
 
   const view = document.getElementById("view");
   const footer = document.getElementById("footer");
@@ -551,13 +556,32 @@
     comp.className = "section";
     comp.innerHTML = `
       <div class="section-head"><h2 class="section-title">${esc(t("compass_title"))}</h2>
-        <p class="prose">${esc(t("web_compass_caption"))}</p>
+        <p class="prose compass-caption"></p>
+        <div class="compass-axes">
+          ${["x", "y"].map((k) => `<label class="select-wrap compass-pick"><span class="sr">${esc(t("web_compass_" + k))}</span>
+            <span class="compass-pick-label" aria-hidden="true">${esc(t("web_compass_" + k))}</span>
+            <select data-compass="${k}">${AXES.map((a) => `<option value="${a}">${esc(t("web_axis_" + a))}</option>`).join("")}</select></label>`).join("")}
+        </div>
         ${partial ? `<p class="note same-basis">${esc(t("web_parties_same_questions", { n }))}</p>
           <label class="basis-toggle"><input type="checkbox" class="basis-input"${partyBasis === "full" ? " checked" : ""}>
             <span>${esc(t("web_show_full_positions", { m: allIds().length }))}</span></label>` : ""}</div>
-      <figure class="compass" style="margin:0"></figure>`;
+      <figure class="compass" style="margin:0"></figure>
+      <p class="small compass-no-you" hidden></p>`;
     view.appendChild(comp);
-    if (you.economic === null || you.social === null) comp.insertAdjacentHTML("beforeend", `<p class="small">${esc(t("web_compass_no_you"))}</p>`);
+    const describeCompass = () => {
+      const { x, y } = compassAxes();
+      const isDefault = x === "economic" && y === "social";
+      comp.querySelector(".compass-caption").textContent = isDefault
+        ? t("web_compass_caption")
+        : t("web_compass_caption_custom", { x: t("web_axis_" + x), y: t("web_axis_" + y) });
+      comp.querySelector('[data-compass="x"]').value = x;
+      comp.querySelector('[data-compass="y"]').value = y;
+      const missing = [x, y].filter((a) => you[a] === null);
+      const note = comp.querySelector(".compass-no-you");
+      note.hidden = !missing.length;
+      note.textContent = !missing.length ? "" : isDefault ? t("web_compass_no_you")
+        : t("web_compass_no_you_axes", { axes: listText(missing.map((a) => t("web_axis_" + a))) });
+    };
 
     const dims = document.createElement("section");
     dims.className = "section";
@@ -596,7 +620,8 @@
       const ps = partiesFor(partyBasis), subPs = subPartiesFor(partyBasis);
       const fig = comp.querySelector(".compass");
       fig.innerHTML = "";
-      drawCompass(fig, you, ps);
+      drawCompass(fig, you, ps, compassAxes());
+      describeCompass();
       dims.querySelectorAll(".strip-plot").forEach((el) => { el.innerHTML = ""; });
       dims.querySelectorAll(".strip-plot[data-axis]").forEach((el) => drawStrip(el, el.dataset.axis, you, ps, t("web_axis_" + el.dataset.axis)));
       dims.querySelectorAll(".strip-plot[data-sub]").forEach((el) => drawStrip(el, el.dataset.sub, subYou, subPs, subLabel(el.dataset.sub)));
@@ -604,6 +629,17 @@
     drawCharts();
     const toggle = comp.querySelector(".basis-input");
     if (toggle) toggle.addEventListener("change", () => { partyBasis = toggle.checked ? "full" : "same"; drawCharts(); });
+    comp.querySelectorAll("select[data-compass]").forEach((sel) => sel.addEventListener("change", () => {
+      const cur = compassAxes(), k = sel.dataset.compass, other = k === "x" ? "y" : "x";
+      const next = { ...cur, [k]: sel.value };
+      if (next[other] === next[k]) next[other] = cur[k]; // picking the other axis's value swaps them
+      state.compass = next;
+      save();
+      const fig = comp.querySelector(".compass");
+      fig.innerHTML = "";
+      drawCompass(fig, you, partiesFor(partyBasis), compassAxes());
+      describeCompass();
+    }));
 
     // 4. Group details
     const scoreOf = Object.fromEntries(ranking.map((r) => [r.code, r.score]));
@@ -665,7 +701,11 @@
     view.appendChild(share);
   }
 
-  function drawCompass(container, you, parties) {
+  // Horizontal axis: drawn like its bar (mirrored axes put the progressive/liberal/internationalist end on the left).
+  // Vertical axis: that same end at the top, as the social axis always was.
+  function drawCompass(container, you, parties, axes = { x: "economic", y: "social" }) {
+    const ax = axes.x, ay = axes.y;
+    const hx = (v) => shown(ax, v), vy = (v) => v;
     const W = 460, P = 34, S = W - 2 * P;
     const X = (v) => P + ((v + 1.1) / 2.2) * S;
     const Y = (v) => P + ((1.1 - v) / 2.2) * S;
@@ -678,10 +718,10 @@
       if (rotate) el.setAttribute("transform", `rotate(-90 ${x} ${y})`);
       el.textContent = txt;
     };
-    label(t("web_left"), P + 2, P + S + 22, "start");
-    label(t("web_right"), P + S - 2, P + S + 22, "end");
-    label(t("web_progressive"), P - 14, P + 4, "end", true);
-    label(t("web_conservative"), P - 14, P + S - 4, "start", true);
+    label(t(endKeys(ax)[0]), P + 2, P + S + 22, "start");
+    label(t(endKeys(ax)[1]), P + S - 2, P + S + 22, "end");
+    label(t(AXIS_ENDS[ay][1]), P - 14, P + 4, "end", true);
+    label(t(AXIS_ENDS[ay][0]), P - 14, P + S - 4, "start", true);
 
     // The SVG is attached before labels are placed so each label's real width can be measured.
     container.appendChild(root);
@@ -703,7 +743,7 @@
         [x + 6, y - 8 - h], [x + 6, y + 8], [x - 6 - w, y - 8 - h], [x - 6 - w, y + 8],
         [x - w / 2, y - 12 - 2 * h], [x - w / 2, y + 12 + h],
       ].map(([bx, by]) => ({ x: bx, y: by, w, h }))
-        .filter((b) => b.x >= 0 && b.x + b.w <= W && b.y >= 0 && b.y + b.h <= W);
+        .filter((b) => b.x >= P - 4 && b.x + b.w <= W && b.y >= 0 && b.y + b.h <= W); // clear of the vertical axis labels
       // First candidate that touches nothing; otherwise the one with the least overlap.
       let box = candidates.find((b) => overlap(b) === 0);
       if (!box) box = candidates.reduce((best, b) => (overlap(b) < overlap(best) ? b : best), candidates[0] || { x: x + 9, y: y - h / 2, w, h });
@@ -711,21 +751,22 @@
       el.setAttribute("x", box.x);
       el.setAttribute("y", box.y + 11);
     };
-    for (const p of parties) placed.push({ x: X(p.economic) - 6, y: Y(p.social) - 6, w: 12, h: 12 });
-    const hasYou = you.economic !== null && you.social !== null;
-    if (hasYou) placed.push({ x: X(you.economic) - 9, y: Y(you.social) - 9, w: 18, h: 18 });
+    const px = (o) => X(hx(o[ax])), py = (o) => Y(vy(o[ay]));
+    for (const p of parties) placed.push({ x: px(p) - 6, y: py(p) - 6, w: 12, h: 12 });
+    const hasYou = you[ax] !== null && you[ax] !== undefined && you[ay] !== null && you[ay] !== undefined;
+    if (hasYou) placed.push({ x: px(you) - 9, y: py(you) - 9, w: 18, h: 18 });
 
     for (const p of parties) {
-      const c = svg("circle", { cx: X(p.economic), cy: Y(p.social), r: 6, class: "party-dot" }, root);
+      const c = svg("circle", { cx: px(p), cy: py(p), r: 6, class: "party-dot" }, root);
       c.style.fill = p.color;
-      svg("title", {}, c).textContent = `${p.code}: ${signed(p.economic)}, ${signed(shown("social", p.social))}`;
+      svg("title", {}, c).textContent = `${p.code}: ${signed(shown(ax, p[ax]))}, ${signed(shown(ay, p[ay]))}`;
     }
     if (hasYou) {
-      const yx = X(you.economic), yy = Y(you.social);
+      const yx = px(you), yy = py(you);
       svg("path", { d: `M${yx} ${yy - 10} L${yx + 9} ${yy + 6} L${yx - 9} ${yy + 6} Z`, class: "you-mark" }, root);
       addLabel(t("you"), yx + 3, yy, "you-label");
     }
-    for (const p of parties) addLabel(p.code, X(p.economic), Y(p.social), "dot-label");
+    for (const p of parties) addLabel(p.code, px(p), py(p), "dot-label");
   }
 
   function drawStrip(container, axis, you, parties, label) {
@@ -859,6 +900,7 @@
       state._last = ["quiz", "midpoint", "results"].includes(saved.mode) ? saved.mode : saved._last;
       resumable = Object.keys(state.answers).length > 0 && !!state._last;
     }
+    if (saved && saved.compass && typeof saved.compass === "object") state.compass = { x: saved.compass.x, y: saved.compass.y };
     state.mode = "intro";
     render();
   }

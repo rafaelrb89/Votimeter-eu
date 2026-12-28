@@ -157,5 +157,9 @@
   "web_axis_liberal": "Politică",
   "web_axis_international": "Politică internațională",
   "axis_liberal_desc": "**Politică**: Măsoară sprijinul pentru echilibrul puterilor, instituțiile independente și libertățile individuale, față de conducerea puternică, ordine și pedeapsă.",
-  "axis_international_desc": "**Politică internațională**: Măsoară sprijinul pentru cooperarea internațională, alianțe și integrarea europeană, față de suveranitatea națională și retragerea din afacerile lumii."
+  "axis_international_desc": "**Politică internațională**: Măsoară sprijinul pentru cooperarea internațională, alianțe și integrarea europeană, față de suveranitatea națională și retragerea din afacerile lumii.",
+  "web_compass_x": "Axa orizontală",
+  "web_compass_y": "Axa verticală",
+  "web_compass_caption_custom": "Orizontal: {x}. Vertical: {y}. Poziția dumneavoastră este triunghiul auriu.",
+  "web_compass_no_you_axes": "Poziția dumneavoastră nu este afișată, deoarece ați răspuns la prea puține întrebări despre: {axes}."
 }

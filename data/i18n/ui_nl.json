@@ -157,5 +157,9 @@
   "web_axis_liberal": "Politiek",
   "web_axis_international": "Internationaal",
   "axis_liberal_desc": "**Politiek**: Meet steun voor checks and balances, onafhankelijke instellingen en individuele vrijheden, tegenover sterk leiderschap, orde en straf.",
-  "axis_international_desc": "**Internationaal**: Meet steun voor internationale samenwerking, bondgenootschappen en Europese integratie, tegenover nationale soevereiniteit en afzijdigheid in wereldzaken."
+  "axis_international_desc": "**Internationaal**: Meet steun voor internationale samenwerking, bondgenootschappen en Europese integratie, tegenover nationale soevereiniteit en afzijdigheid in wereldzaken.",
+  "web_compass_x": "Horizontale as",
+  "web_compass_y": "Verticale as",
+  "web_compass_caption_custom": "Horizontaal: {x}. Verticaal: {y}. Jouw positie is de gouden driehoek.",
+  "web_compass_no_you_axes": "Je positie wordt niet getoond omdat je te weinig vragen hebt beantwoord over: {axes}."
 }

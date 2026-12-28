@@ -157,5 +157,9 @@
   "web_axis_liberal": "Politik",
   "web_axis_international": "Internationale Politik",
   "axis_liberal_desc": "**Politik**: Misst die Unterstützung für Gewaltenteilung, unabhängige Institutionen und individuelle Freiheiten gegenüber starker Führung, Ordnung und Strafe.",
-  "axis_international_desc": "**Internationale Politik**: Misst die Unterstützung für internationale Zusammenarbeit, Bündnisse und europäische Integration gegenüber nationaler Souveränität und Zurückhaltung in der Weltpolitik."
+  "axis_international_desc": "**Internationale Politik**: Misst die Unterstützung für internationale Zusammenarbeit, Bündnisse und europäische Integration gegenüber nationaler Souveränität und Zurückhaltung in der Weltpolitik.",
+  "web_compass_x": "Horizontale Achse",
+  "web_compass_y": "Vertikale Achse",
+  "web_compass_caption_custom": "Horizontal: {x}. Vertikal: {y}. Ihre Position ist das goldene Dreieck.",
+  "web_compass_no_you_axes": "Ihre Position wird nicht angezeigt, weil Sie zu wenige Fragen beantwortet haben zu: {axes}."
 }

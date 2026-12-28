@@ -157,5 +157,9 @@
   "web_axis_liberal": "Politika",
   "web_axis_international": "Mednarodna politika",
   "axis_liberal_desc": "**Politika**: Meri podporo delitvi oblasti, neodvisnim institucijam in osebnim svoboščinam v primerjavi z močnim vodstvom, redom in kaznovanjem.",
-  "axis_international_desc": "**Mednarodna politika**: Meri podporo mednarodnemu sodelovanju, zavezništvom in evropskemu povezovanju v primerjavi z nacionalno suverenostjo in držanjem stran od svetovnih zadev."
+  "axis_international_desc": "**Mednarodna politika**: Meri podporo mednarodnemu sodelovanju, zavezništvom in evropskemu povezovanju v primerjavi z nacionalno suverenostjo in držanjem stran od svetovnih zadev.",
+  "web_compass_x": "Vodoravna os",
+  "web_compass_y": "Navpična os",
+  "web_compass_caption_custom": "Vodoravno: {x}. Navpično: {y}. Vaš položaj je zlati trikotnik.",
+  "web_compass_no_you_axes": "Vaš položaj ni prikazan, ker ste odgovorili na premalo vprašanj o: {axes}."
 }

@@ -157,5 +157,9 @@
   "web_axis_liberal": "Politik",
   "web_axis_international": "International politik",
   "axis_liberal_desc": "**Politik**: Måler støtte til magtens tredeling, uafhængige institutioner og individuelle frihedsrettigheder over for stærk ledelse, orden og straf.",
-  "axis_international_desc": "**International politik**: Måler støtte til internationalt samarbejde, alliancer og europæisk integration over for national suverænitet og at holde sig ude af verdens anliggender."
+  "axis_international_desc": "**International politik**: Måler støtte til internationalt samarbejde, alliancer og europæisk integration over for national suverænitet og at holde sig ude af verdens anliggender.",
+  "web_compass_x": "Vandret akse",
+  "web_compass_y": "Lodret akse",
+  "web_compass_caption_custom": "Vandret: {x}. Lodret: {y}. Din placering er den gyldne trekant.",
+  "web_compass_no_you_axes": "Din placering vises ikke, fordi du har besvaret for få spørgsmål om: {axes}."
 }

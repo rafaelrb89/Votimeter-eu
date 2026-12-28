@@ -157,5 +157,9 @@
   "web_axis_liberal": "Politik",
   "web_axis_international": "Internationell politik",
   "axis_liberal_desc": "**Politik**: Mäter stöd för maktdelning, oberoende institutioner och individuella fri- och rättigheter, mot starkt ledarskap, ordning och straff.",
-  "axis_international_desc": "**Internationell politik**: Mäter stöd för internationellt samarbete, allianser och europeisk integration, mot nationell suveränitet och att hålla sig utanför världspolitiken."
+  "axis_international_desc": "**Internationell politik**: Mäter stöd för internationellt samarbete, allianser och europeisk integration, mot nationell suveränitet och att hålla sig utanför världspolitiken.",
+  "web_compass_x": "Vågrät axel",
+  "web_compass_y": "Lodrät axel",
+  "web_compass_caption_custom": "Vågrätt: {x}. Lodrätt: {y}. Din position är den gyllene triangeln.",
+  "web_compass_no_you_axes": "Din position visas inte eftersom du har besvarat för få frågor om: {axes}."
 }
