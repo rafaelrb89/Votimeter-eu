@@ -4,13 +4,23 @@
 
   const STORAGE_KEY = "votimeter:v1";
   const VALUES = [-2, -1, 0, 1, 2];
-  const AXES = ["economic", "social", "political"];
-  const AXIS_PREFIX = { economic: "ECO", social: "SOC", political: "POL" };
-  const AXIS_ENDS = { economic: ["web_left", "web_right"], social: ["web_conservative", "web_progressive"], political: ["web_authoritarian", "web_liberal"] };
-  // Display order: the social and political axes (and their sub-axes) are drawn mirrored, progressive and
-  // liberal/internationalist on the left. Scores keep their sign internally; shown values follow the picture.
-  const MIRRORED = new Set(["social", "political"]);
-  const axisOf = (key) => (AXES.includes(key) ? key : (DATA.subaxes.find((sub) => sub.id === key) || {}).axis);
+  // Four displayed axes. The data's single political axis is shown as two: its democracy/liberties sub-axes
+  // form the liberal–authoritarian axis, its world/sovereignty sub-axes the internationalist–nationalist one.
+  const AXES = ["economic", "social", "liberal", "international"];
+  const SPLIT = { pol_checks: "liberal", pol_liberties: "liberal", pol_world: "international", pol_sovereignty: "international" };
+  const subAxis = (sub) => SPLIT[sub.id] || sub.axis;
+  const questionAxis = (q) => SPLIT[q.subaxis] || q.axis;
+  const AXIS_PREFIX = { economic: "ECO", social: "SOC", liberal: "POL", international: "POL" };
+  const AXIS_ENDS = {
+    economic: ["web_left", "web_right"],
+    social: ["web_conservative", "web_progressive"],
+    liberal: ["web_end_authoritarian", "web_end_liberal"],
+    international: ["web_end_nationalist", "web_end_internationalist"],
+  };
+  // Display order: the social, liberal and international axes (and their sub-axes) are drawn mirrored, with the
+  // progressive/liberal/internationalist end on the left. Scores keep their sign internally; shown values follow the picture.
+  const MIRRORED = new Set(["social", "liberal", "international"]);
+  const axisOf = (key) => (AXES.includes(key) ? key : subAxis(DATA.subaxes.find((sub) => sub.id === key) || {}));
   const mirrored = (key) => MIRRORED.has(axisOf(key));
   const shown = (key, v) => (mirrored(key) ? -v : v);
   const endKeys = (key) => {
@@ -145,20 +155,23 @@
   }
 
   const MIN_ANSWERS_OVERALL = 12; // below this no party match is shown
-  const MIN_ANSWERS_PER_AXIS = 4; // below this an axis score is not shown (not drawn as a centrist 0)
+  // Below this an axis score is not shown (not drawn as a centrist 0). The two halves of the political
+  // dimension have 4 short-test questions each, so they need 3.
+  const MIN_ANSWERS_PER_AXIS = { economic: 4, social: 4, liberal: 3, international: 3 };
   function compass(valueOf, minPerAxis = 0) {
+    const minFor = (axis) => (typeof minPerAxis === "object" ? minPerAxis[axis] : minPerAxis);
     const scores = {};
     for (const axis of AXES) {
       let sum = 0;
       let n = 0;
       for (const q of DATA.questions) {
-        if (q.axis !== axis) continue;
+        if (questionAxis(q) !== axis) continue;
         const v = valueOf(q.id);
         if (v === undefined || v === null) continue;
         sum += v * q.multiplier;
         n += 1;
       }
-      scores[axis] = n && n >= minPerAxis ? Math.max(-1, Math.min(1, sum / (2 * n))) : null;
+      scores[axis] = n && n >= minFor(axis) ? Math.max(-1, Math.min(1, sum / (2 * n))) : null;
     }
     return scores;
   }
@@ -320,7 +333,7 @@
     fig.insertAdjacentHTML("beforeend", `${legendHtml()}<figcaption class="small">${esc(lt("hemicycle_note"))}</figcaption>`);
 
     const counts = {};
-    DATA.questions.forEach((q) => (counts[q.axis] = (counts[q.axis] || 0) + 1));
+    DATA.questions.forEach((q) => (counts[questionAxis(q)] = (counts[questionAxis(q)] || 0) + 1));
     const axes = document.createElement("section");
     axes.className = "section";
     axes.innerHTML = `
@@ -338,7 +351,7 @@
             <div class="spectrum"><div class="spectrum-bar${mirrored(axis) ? " is-mirrored" : ""}"></div>
               <div class="spectrum-ends"><span>${esc(t(endKeys(axis)[0]))}</span><span>${esc(t(endKeys(axis)[1]))}</span></div></div>
             <ul class="subaxis-list">
-              ${DATA.subaxes.filter((sub) => sub.axis === axis).map((sub) => `
+              ${DATA.subaxes.filter((sub) => subAxis(sub) === axis).map((sub) => `
                 <li><span>${esc(t(endKeys(sub.id)[0]))}</span><span aria-hidden="true">↔</span><span>${esc(t(endKeys(sub.id)[1]))}</span></li>`).join("")}
             </ul>
           </article>`).join("")}
@@ -376,7 +389,7 @@
           ${seq.map((x, i) => `<span${x in state.answers ? ` data-v="${state.answers[x]}"` : ""}${i === state.idx ? ' class="is-current"' : ""}></span>`).join("")}
         </div>
         <div class="progress-meta">
-          <p class="eyebrow">${esc(id.replace(/(\D+)(\d+)/, "$1 · $2"))} — ${esc(t("web_axis_" + q.axis))}</p>
+          <p class="eyebrow">${esc(id.replace(/(\D+)(\d+)/, "$1 · $2"))} — ${esc(t("web_axis_" + questionAxis(q)))}</p>
           <p class="eyebrow">${esc(t("question_header", { i: state.idx + 1, n: seq.length }))} · ${esc(t("web_answered", { n: answered }))}</p>
         </div>
       </div>
@@ -555,10 +568,10 @@
             <div class="spectrum-ends"><span>${esc(t(endKeys(a)[0]))}</span><span>${esc(t(endKeys(a)[1]))}</span></div>
             ${full ? `
             <button type="button" class="sub-toggle" data-action="toggle-sub" aria-expanded="false" aria-controls="sub-${a}">
-              <span class="chev" aria-hidden="true">▸</span> ${esc(t("subaxes_title"))} <span class="sub-count">${DATA.subaxes.filter((sub) => sub.axis === a).length}</span>
+              <span class="chev" aria-hidden="true">▸</span> ${esc(t("subaxes_title"))} <span class="sub-count">${DATA.subaxes.filter((sub) => subAxis(sub) === a).length}</span>
             </button>
             <div class="sub-panel" id="sub-${a}" hidden>
-              ${DATA.subaxes.filter((sub) => sub.axis === a).map((sub) => `
+              ${DATA.subaxes.filter((sub) => subAxis(sub) === a).map((sub) => `
                 <div class="strip strip-sub">
                   <div class="strip-head"><h4>${esc(subLabel(sub.id))}</h4>
                     <span class="strip-score">${subYou[sub.id] === null ? esc(t("subaxis_insufficient")) : `${esc(t("you"))} ${signed(shown(sub.id, subYou[sub.id]))}`}</span></div>
