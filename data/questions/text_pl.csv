@@ -1,8 +1,8 @@
 id,text
-ECO01,"Państwo powinno finansować usługi publiczne, takie jak ochrona zdrowia i edukacja, ale ich świadczenie, tam gdzie to możliwe, pozostawić konkurującym ze sobą podmiotom prywatnym."
-ECO02,"Partnerstwa publiczno-prywatne nie są użytecznym instrumentem dla kraju."
-ECO03,"Lepiej zagwarantować hojniejsze i dłużej wypłacane zasiłki dla bezrobotnych, nawet jeśli osłabia to motywację do natychmiastowego szukania pracy."
-ECO04,"Niektóre elementy infrastruktury i przedsiębiorstwa powinny pozostać publiczne, ponieważ są strategiczne dla suwerenności kraju."
+ECO01,"Gdy państwo finansuje usługi takie jak opieka zdrowotna i edukacja, powinno w miarę możliwości wybierać konkurujących ze sobą prywatnych dostawców zamiast bezpośredniego świadczenia publicznego."
+ECO02,"Partnerstwa publiczno-prywatne powinny odgrywać ważną rolę w świadczeniu usług publicznych i budowie infrastruktury."
+ECO03,"Państwo powinno gwarantować hojniejsze i dłużej wypłacane zasiłki dla bezrobotnych, nawet jeśli osłabia to motywację do natychmiastowego szukania pracy."
+ECO04,"Państwo powinno być właścicielem kluczowej infrastruktury i firm w sektorach strategicznych, takich jak energetyka, transport i łączność."
 ECO05,"Gdy dług publiczny jest wysoki, jego redukcja powinna mieć pierwszeństwo przed podwyżkami płac w sektorze publicznym i świadczeń socjalnych."
 ECO06,"Mniejsza ochrona przed zwolnieniem zachęciłaby firmy do zatrudniania, pobudzając gospodarkę i tworzenie miejsc pracy."
 ECO07,"Państwo powinno stosować ulgi podatkowe, aby kierować konsumpcję lub inwestycje na cele strategiczne, nawet jeśli system podatkowy stanie się bardziej skomplikowany."
@@ -36,7 +36,7 @@ SOC14,"Imigranci powinni mieć obowiązek nauki języka kraju przyjmującego, na
 SOC15,Imigranci nie powinni mieć takich samych praw prawnych i obywatelskich jak ludność rdzenna.
 SOC16,"Inwestowanie w postęp technologiczny (np. czystą energię, efektywność energetyczną i samochody elektryczne) – a nie ograniczanie konsumpcji – to najlepszy sposób na walkę ze zmianą klimatu i ochronę środowiska."
 SOC17,"Co do zasady rozwój nowych technologii powinien być ograniczany, dopóki nie ma rozsądnych gwarancji, że ich wpływ na społeczeństwo będzie pozytywny."
-SOC18,"Ryzyko związane z rozwojem sztucznej inteligencji jest tak duże, że nawet przy najlepszej możliwej regulacji jej koszty społeczne przewyższą korzyści."
+SOC18,"Nawet przy najlepszych możliwych regulacjach rozwój sztucznej inteligencji przyniesie społeczeństwu więcej szkody niż pożytku."
 SOC19,Powinniśmy postawić na organizmy zmodyfikowane genetycznie (GMO) i badać inne formy inżynierii genetycznej.
 SOC20,"Przy tworzeniu prawa dotyczącego zdrowia i medycyny dowody naukowe powinny mieć pierwszeństwo przed tradycją i przekonaniami religijnymi."
 POL01,Trójpodział władzy jest ważniejszy niż szybkość podejmowania decyzji politycznych.
@@ -51,11 +51,11 @@ POL09,"Wolność słowa powinna być chroniona, nawet gdy uraża uciskane mniejs
 POL10,"Powszechne stosowanie kamer z rozpoznawaniem twarzy w przestrzeni publicznej jest dopuszczalne, jeśli znacząco pomaga ograniczyć przestępczość."
 POL11,"Ważniejsze jest, by przestępcy i skorumpowani byli złapani i ukarani, niż by niewinni nie byli niesłusznie ścigani lub skazywani."
 POL12,"Unia Europejska powinna wspierać militarnie liberalne demokracje, które padają ofiarą agresji ze strony reżimów autokratycznych, nawet jeśli wiąże się to ze znacznymi kosztami gospodarczymi i ryzykiem eskalacji konfliktu."
-POL13,"Najlepszym sposobem rozwiązywania złożonych kwestii dyplomatycznych, takich jak konflikt izraelsko-palestyński, jest wzmocnienie przez społeczność międzynarodową organizacji międzynarodowych, takich jak ONZ."
-POL14,"Sankcje gospodarcze to dobry sposób, by potępić działania w polityce zagranicznej, z którymi się nie zgadzamy, i promować wartości kraju na świecie."
+POL13,"Organizacje międzynarodowe, takie jak ONZ, powinny mieć większe uprawnienia do rozwiązywania konfliktów między państwami, nawet jeśli ogranicza to swobodę samodzielnego działania rządów narodowych."
+POL14,"Państwa powinny nakładać sankcje gospodarcze na zagraniczne rządy, które poważnie naruszają ich wartości, nawet jeśli szkodzi to ich własnej gospodarce."
 POL15,"Sojusze wojskowe z państwami o podobnych wartościach, takie jak NATO, to najlepszy sposób na zapewnienie trwałego pokoju, nawet jeśli w najgorszym razie oznacza to wciągnięcie w wojnę."
-POL16,"Członkostwo w Unii Europejskiej było korzystne, a dalsza integracja europejska jest pożądana, nawet jeśli oznacza przekazanie większej części suwerenności narodowej."
+POL16,"Unia Europejska powinna otrzymać większe uprawnienia decyzyjne, nawet jeśli wymaga to od państw członkowskich przekazania większej części suwerenności narodowej."
 POL17,"Decyzje Unii Europejskiej w sprawach polityki zagranicznej powinny móc zapadać większością kwalifikowaną, nawet gdy rząd mojego kraju jest im przeciwny."
 POL18,"Problemy takie jak zmiana klimatu i międzynarodowe unikanie opodatkowania można rozwiązać polityką krajową, bez współpracy międzynarodowej i integracji politycznej."
 POL19,Emisja wspólnego długu europejskiego to ważny i pożądany krok w dalszej integracji europejskiej.
-POL20,Kraje rozwinięte nie mają moralnego obowiązku przyjmowania uchodźców uciekających ze swojego kraju z powodu np. wojny lub zmiany klimatu.
+POL20,"Bogate państwa mają moralny obowiązek przyjmować uchodźców uciekających przed wojną, nawet jeśli wywiera to pewną presję na ich usługi publiczne."

@@ -1,8 +1,8 @@
 id,text
-ECO01,"Stát by měl veřejné služby, jako je zdravotnictví a vzdělávání, financovat, ale jejich poskytování, kde je to možné, přenechat soukromým poskytovatelům, kteří si navzájem konkurují."
-ECO02,"Partnerství veřejného a soukromého sektoru nejsou pro zemi užitečným nástrojem."
-ECO03,"Je lepší zaručit štědřejší a déle trvající podporu v nezaměstnanosti, i když to snižuje motivaci hned hledat práci."
-ECO04,"Řada infrastruktur a podniků by měla zůstat veřejná, protože jsou strategické pro suverenitu země."
+ECO01,"Když stát financuje služby jako zdravotnictví a vzdělávání, měl by kdykoli je to možné upřednostnit konkurující si soukromé poskytovatele před přímým veřejným poskytováním."
+ECO02,"Partnerství veřejného a soukromého sektoru by měla hrát důležitou roli při poskytování veřejných služeb a infrastruktury."
+ECO03,"Stát by měl zaručit štědřejší a déle vyplácené podpory v nezaměstnanosti, i když to sníží motivaci okamžitě hledat práci."
+ECO04,"Stát by měl vlastnit klíčovou infrastrukturu a podniky ve strategických odvětvích, jako je energetika, doprava a komunikace."
 ECO05,"Když je veřejný dluh vysoký, jeho snižování by mělo mít přednost před zvyšováním platů ve veřejném sektoru a sociálních dávek."
 ECO06,Menší ochrana zaměstnanců před propuštěním by firmy více motivovala k najímání a oživila by ekonomiku i tvorbu pracovních míst.
 ECO07,"Stát by měl používat daňové pobídky, aby směroval spotřebu nebo investice ke strategickým cílům, i když se tím daňový systém zkomplikuje."
@@ -36,7 +36,7 @@ SOC14,"Přistěhovalci by měli mít povinnost naučit se jazyk hostitelské zem
 SOC15,Přistěhovalci by neměli mít stejná zákonná a občanská práva jako původní obyvatelstvo.
 SOC16,"Investice do technologického pokroku (například čisté energie, energetické účinnosti a elektromobilů) – nikoli omezování spotřeby – jsou nejlepším způsobem, jak bojovat s klimatickou změnou a chránit životní prostředí."
 SOC17,"Obecně by měl být vývoj nových technologií omezen, dokud neexistují rozumné záruky, že jejich dopady na společnost budou pozitivní."
-SOC18,"Rizika spojená s vývojem umělé inteligence jsou tak velká, že i při nejlepší možné regulaci převáží její společenské náklady nad přínosy."
+SOC18,"I při nejlepší možné regulaci přinese vývoj umělé inteligence společnosti více škody než užitku."
 SOC19,Měli bychom vsadit na geneticky modifikované organismy (GMO) a zkoumat další formy genetického inženýrství.
 SOC20,"Při tvorbě zákonů o zdraví a medicíně by vědecké poznatky měly mít přednost před tradicí a náboženským přesvědčením."
 POL01,Dělba moci je důležitější než rychlost politického rozhodování.
@@ -51,11 +51,11 @@ POL09,"Svoboda projevu by měla být chráněna, i když uráží utlačované m
 POL10,"Plošné používání kamer s rozpoznáváním obličeje ve veřejném prostoru je přijatelné, pokud výrazně pomůže snížit kriminalitu."
 POL11,"Je důležitější zajistit, aby zločinci a zkorumpovaní lidé byli dopadeni a potrestáni, než zajistit, aby nevinní nebyli neprávem stíháni či odsouzeni."
 POL12,"Evropská unie by měla vojensky podporovat liberální demokracie, které se stanou obětí agrese autokratických režimů, i když to přináší značné ekonomické náklady a riziko eskalace konfliktu."
-POL13,"Nejlepší způsob, jak řešit složité diplomatické otázky, jako je izraelsko-palestinský konflikt, je, aby mezinárodní společenství posílilo mezinárodní organizace, jako je OSN."
-POL14,"Hospodářské sankce jsou dobrým způsobem, jak odsoudit zahraničněpolitické kroky, se kterými nesouhlasíme, a prosazovat hodnoty země ve světě."
+POL13,"Mezinárodní organizace, jako je OSN, by měly získat větší pravomoci k řešení konfliktů mezi státy, i když to omezí svobodu národních vlád jednat samostatně."
+POL14,"Státy by měly uvalovat hospodářské sankce na zahraniční vlády, které vážně porušují jejich hodnoty, i když to poškodí jejich vlastní ekonomiku."
 POL15,"Vojenská spojenectví se zeměmi s podobnými hodnotami, jako je NATO, jsou nejlepší zárukou trvalého míru, i když v nejhorším případě znamenají zatažení do války."
-POL16,"Vstup do Evropské unie byl přínosný a další evropská integrace je žádoucí, i když znamená větší přenos národní suverenity."
+POL16,"Evropská unie by měla získat větší rozhodovací pravomoci, i když to od členských států vyžaduje předat více národní suverenity."
 POL17,"O zahraniční politice Evropské unie by mělo být možné rozhodovat kvalifikovanou většinou, i když je vláda mé země proti."
 POL18,"Problémy jako klimatická změna a mezinárodní daňové úniky lze vyřešit národní politikou, bez mezinárodní spolupráce a politické integrace."
 POL19,Vydávání společného evropského dluhu je důležitým a žádoucím krokem budoucí evropské integrace.
-POL20,"Vyspělé země nemají morální povinnost přijímat uprchlíky, kteří utíkají ze své země například kvůli válce nebo klimatické změně."
+POL20,"Bohaté země mají morální povinnost přijímat uprchlíky prchající před válkou, i když to jejich veřejné služby do jisté míry zatíží."

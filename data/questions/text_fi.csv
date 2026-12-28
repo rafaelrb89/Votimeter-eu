@@ -1,8 +1,8 @@
 id,text
-ECO01,"Valtion pitäisi rahoittaa julkiset palvelut, kuten terveydenhuolto ja koulutus, mutta jättää niiden tuottaminen mahdollisuuksien mukaan keskenään kilpaileville yksityisille toimijoille."
-ECO02,"Julkisen ja yksityisen sektorin kumppanuudet eivät ole hyödyllinen väline maalle."
-ECO03,"On parempi taata anteliaammat ja pidempikestoiset työttömyysetuudet, vaikka se vähentäisi kannustinta hakea heti töitä."
-ECO04,"Monien infrastruktuurien ja yritysten pitää pysyä julkisessa omistuksessa, koska ne ovat strategisesti tärkeitä maan itsemääräämisoikeudelle."
+ECO01,"Kun valtio rahoittaa palveluja, kuten terveydenhuoltoa ja koulutusta, sen pitäisi aina kun mahdollista suosia keskenään kilpailevia yksityisiä palveluntuottajia julkisen tuotannon sijaan."
+ECO02,"Julkisen ja yksityisen sektorin kumppanuuksilla pitäisi olla tärkeä rooli julkisten palvelujen ja infrastruktuurin tuottamisessa."
+ECO03,"Valtion pitäisi taata anteliaammat ja pidempään maksettavat työttömyysetuudet, vaikka se heikentäisi kannustinta hakea töitä heti."
+ECO04,"Valtion pitäisi omistaa keskeinen infrastruktuuri ja yritykset strategisilla aloilla, kuten energiassa, liikenteessä ja viestinnässä."
 ECO05,"Kun julkinen velka on suuri, sen vähentämisen pitäisi mennä julkisen sektorin palkkojen ja sosiaalietuuksien korottamisen edelle."
 ECO06,Irtisanomissuojan keventäminen kannustaisi yrityksiä palkkaamaan ja vauhdittaisi taloutta ja työllisyyttä.
 ECO07,"Valtion pitäisi käyttää verokannustimia ohjatakseen kulutusta tai investointeja strategisiin tavoitteisiin, vaikka verojärjestelmä monimutkaistuisi."
@@ -36,7 +36,7 @@ SOC14,"Maahanmuuttajat pitäisi velvoittaa opettelemaan vastaanottavan maan kiel
 SOC15,Maahanmuuttajilla ei pitäisi olla samoja oikeudellisia ja kansalaisoikeuksia kuin kantaväestöllä.
 SOC16,"Teknologiseen kehitykseen investoiminen (kuten puhtaaseen energiaan, energiatehokkuuteen ja sähköautoihin) – eikä kulutuksen vähentäminen – on paras tapa torjua ilmastonmuutosta ja suojella ympäristöä."
 SOC17,"Yleisesti ottaen uusien teknologioiden kehittämistä pitäisi rajoittaa, kunnes on kohtuulliset takeet siitä, että niiden vaikutukset yhteiskuntaan ovat myönteisiä."
-SOC18,"Tekoälyn kehittämiseen liittyvät riskit ovat niin suuret, että sen yhteiskunnalliset kustannukset ylittävät hyödyt parhaankin mahdollisen sääntelyn oloissa."
+SOC18,"Parhaankin mahdollisen sääntelyn vallitessa tekoälyn kehitys aiheuttaa yhteiskunnalle enemmän haittaa kuin hyötyä."
 SOC19,Meidän pitäisi panostaa geenimuunneltuihin organismeihin (GMO) ja tutkia muitakin geenitekniikan muotoja.
 SOC20,"Terveyttä ja lääketiedettä koskevissa laeissa tieteellisen näytön pitäisi mennä perinteiden ja uskonnollisten vakaumusten edelle."
 POL01,Vallanjako on tärkeämpää kuin poliittisen päätöksenteon nopeus.
@@ -51,11 +51,11 @@ POL09,"Sananvapautta pitää suojella, vaikka se loukkaisi sorrettuja vähemmist
 POL10,"Kasvojentunnistuskameroiden laaja käyttö julkisilla paikoilla on hyväksyttävää, jos se vähentää rikollisuutta merkittävästi."
 POL11,"On tärkeämpää varmistaa, että rikolliset ja korruptoituneet saadaan kiinni ja rangaistua, kuin varmistaa, ettei syyttömiä syytetä tai tuomita väärin perustein."
 POL12,"EU:n pitäisi tukea sotilaallisesti liberaaleja demokratioita, jotka joutuvat autoritaaristen hallintojen hyökkäyksen kohteeksi, vaikka se aiheuttaisi merkittäviä taloudellisia kustannuksia ja konfliktin kärjistymisen riskin."
-POL13,"Paras tapa ratkaista vaikeita diplomaattisia kysymyksiä, kuten Israelin ja Palestiinan konflikti, on vahvistaa kansainvälisiä järjestöjä, kuten YK:ta."
-POL14,"Talouspakotteet ovat hyvä keino tuomita ulkopoliittisia tekoja, joita emme hyväksy, ja edistää maan arvoja kansainvälisesti."
+POL13,"Kansainvälisille järjestöille, kuten YK:lle, pitäisi antaa enemmän valtaa ratkaista valtioiden välisiä konflikteja, vaikka se rajoittaisi kansallisten hallitusten vapautta toimia itsenäisesti."
+POL14,"Valtioiden pitäisi asettaa talouspakotteita ulkomaisille hallituksille, jotka loukkaavat vakavasti niiden arvoja, vaikka se vahingoittaisi niiden omaa taloutta."
 POL15,"Sotilasliitot samoja arvoja jakavien maiden kanssa, kuten Nato, ovat paras tapa taata kestävä rauha, vaikka pahimmassa tapauksessa se tarkoittaisi sotaan joutumista."
-POL16,"EU-jäsenyys on ollut hyödyllinen, ja Euroopan yhdentymisen syventäminen on toivottavaa, vaikka se tarkoittaisi kansallisen päätösvallan siirtämistä."
+POL16,"Euroopan unionille pitäisi antaa enemmän päätösvaltaa, vaikka se edellyttäisi jäsenvaltioilta kansallisen suvereniteetin luovuttamista."
 POL17,"EU:n ulkopoliittiset päätökset pitäisi voida tehdä määräenemmistöllä, vaikka oman maani hallitus vastustaisi päätöstä."
 POL18,Ilmastonmuutoksen ja kansainvälisen veronkierron kaltaiset ongelmat voidaan ratkaista kansallisella politiikalla ilman kansainvälistä yhteistyötä ja poliittista yhdentymistä.
 POL19,Yhteisen EU-velan ottaminen on tärkeä ja toivottava askel Euroopan tulevassa yhdentymisessä.
-POL20,"Kehittyneillä mailla ei ole moraalista velvollisuutta ottaa vastaan pakolaisia, jotka pakenevat maastaan esimerkiksi sodan tai ilmastonmuutoksen vuoksi."
+POL20,"Varakkailla mailla on moraalinen velvollisuus ottaa vastaan sotaa pakenevia pakolaisia, vaikka se kuormittaisi jonkin verran niiden julkisia palveluja."

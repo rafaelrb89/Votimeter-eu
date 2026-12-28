@@ -1,8 +1,8 @@
 id,text
-ECO01,"Valstybė turėtų finansuoti viešąsias paslaugas, tokias kaip sveikatos priežiūra ir švietimas, tačiau jų teikimą, kai tik įmanoma, patikėti tarpusavyje konkuruojantiems privatiems teikėjams."
-ECO02,"Viešojo ir privataus sektorių partnerystė nėra naudinga priemonė šaliai."
-ECO03,"Geriau užtikrinti dosnesnes ir ilgiau mokamas nedarbo išmokas, net jei tai sumažina paskatą nedelsiant ieškoti darbo."
-ECO04,"Kai kurios infrastruktūros ir įmonės turi likti valstybinės, nes jos yra strategiškai svarbios šalies suverenitetui."
+ECO01,"Kai valstybė finansuoja tokias paslaugas kaip sveikatos priežiūra ir švietimas, ji turėtų, kai tik įmanoma, teikti pirmenybę tarpusavyje konkuruojantiems privatiems teikėjams, o ne tiesioginiam viešajam teikimui."
+ECO02,"Viešojo ir privačiojo sektorių partnerystė turėtų atlikti svarbų vaidmenį teikiant viešąsias paslaugas ir kuriant infrastruktūrą."
+ECO03,"Valstybė turėtų užtikrinti dosnesnes ir ilgiau mokamas nedarbo išmokas, net jei tai sumažina paskatą nedelsiant ieškoti darbo."
+ECO04,"Valstybei turėtų priklausyti pagrindinė infrastruktūra ir įmonės strateginiuose sektoriuose, tokiuose kaip energetika, transportas ir ryšiai."
 ECO05,"Kai valstybės skola didelė, jos mažinimas turėtų būti svarbesnis už viešojo sektoriaus atlyginimų ir socialinių išmokų didinimą."
 ECO06,Mažesnė darbuotojų apsauga nuo atleidimo paskatintų įmones daugiau samdyti ir pagyvintų ekonomiką bei darbo vietų kūrimą.
 ECO07,"Valstybė turėtų naudoti mokesčių lengvatas, kad nukreiptų vartojimą ar investicijas į strateginius tikslus, net jei mokesčių sistema taptų sudėtingesnė."
@@ -36,7 +36,7 @@ SOC14,"Imigrantai turėtų privalėti išmokti priimančiosios šalies kalbą, n
 SOC15,Imigrantai neturėtų turėti tokių pačių teisinių ir pilietinių teisių kaip vietos gyventojai.
 SOC16,"Investicijos į technologijų pažangą (pvz., švarią energiją, energijos vartojimo efektyvumą ir elektromobilius), o ne vartojimo mažinimas, yra geriausias būdas kovoti su klimato kaita ir saugoti aplinką."
 SOC17,"Apskritai naujų technologijų plėtra turėtų būti ribojama tol, kol nėra pagrįstų garantijų, kad jų poveikis visuomenei bus teigiamas."
-SOC18,"Dirbtinio intelekto kūrimo rizika tokia didelė, kad net ir esant geriausiam įmanomam reguliavimui jo socialinės sąnaudos viršys naudą."
+SOC18,"Net ir esant geriausiam įmanomam reguliavimui, dirbtinio intelekto plėtra visuomenei padarys daugiau žalos nei naudos."
 SOC19,Turėtume remtis genetiškai modifikuotais organizmais (GMO) ir tyrinėti kitas genų inžinerijos formas.
 SOC20,"Leidžiant sveikatos ir medicinos įstatymus, moksliniai įrodymai turėtų būti svarbesni už tradicijas ir religinius įsitikinimus."
 POL01,Valdžių padalijimas yra svarbesnis už politinių sprendimų greitį.
@@ -51,11 +51,11 @@ POL09,"Žodžio laisvė turi būti saugoma, net kai ji įžeidžia engiamas maž
 POL10,"Platus veido atpažinimo kamerų naudojimas viešose erdvėse yra priimtinas, jei tai gerokai padeda mažinti nusikalstamumą."
 POL11,"Svarbiau užtikrinti, kad nusikaltėliai ir korupcionieriai būtų sugauti ir nubausti, nei užtikrinti, kad nekalti nebūtų nepagrįstai persekiojami ar nuteisti."
 POL12,"Europos Sąjunga turėtų kariškai remti liberaliąsias demokratijas, tapusias autokratinių režimų agresijos aukomis, net jei tai reikštų dideles ekonomines sąnaudas ir konflikto eskalacijos riziką."
-POL13,"Geriausias būdas spręsti sudėtingus diplomatinius klausimus, tokius kaip Izraelio ir Palestinos konfliktas, yra tarptautinei bendruomenei stiprinti tarptautines organizacijas, pavyzdžiui, JT."
-POL14,"Ekonominės sankcijos yra geras būdas pasmerkti užsienio politikos veiksmus, su kuriais nesutinkame, ir skleisti šalies vertybes tarptautiniu mastu."
+POL13,"Tarptautinėms organizacijoms, tokioms kaip JT, turėtų būti suteikta daugiau galių spręsti konfliktus tarp valstybių, net jei tai riboja nacionalinių vyriausybių laisvę veikti savarankiškai."
+POL14,"Valstybės turėtų taikyti ekonomines sankcijas užsienio vyriausybėms, kurios šiurkščiai pažeidžia jų vertybes, net jei tai kenkia jų pačių ekonomikai."
 POL15,"Kariniai aljansai su panašių vertybių šalimis, tokie kaip NATO, yra geriausias būdas užtikrinti ilgalaikę taiką, net jei blogiausiu atveju tai reikštų būti įtrauktiems į karą."
-POL16,"Narystė Europos Sąjungoje buvo naudinga, o tolesnė Europos integracija yra pageidautina, net jei ji reiškia didesnį nacionalinio suvereniteto perdavimą."
+POL16,"Europos Sąjungai turėtų būti suteikta daugiau sprendimų priėmimo galių, net jei tam valstybės narės turi perduoti daugiau nacionalinio suvereniteto."
 POL17,"Europos Sąjungos užsienio politikos sprendimai turėtų būti priimami kvalifikuota balsų dauguma, net jei mano šalies vyriausybė jiems prieštarauja."
 POL18,"Tokias problemas kaip klimato kaita ir tarptautinis mokesčių vengimas galima išspręsti nacionaline politika, be tarptautinio bendradarbiavimo ir politinės integracijos."
 POL19,Bendros Europos skolos išleidimas yra svarbus ir pageidautinas žingsnis tolesnėje Europos integracijoje.
-POL20,"Išsivysčiusios šalys neturi moralinės pareigos priimti pabėgėlių, bėgančių iš savo šalies dėl karo ar klimato kaitos."
+POL20,"Turtingos šalys turi moralinę pareigą priimti nuo karo bėgančius pabėgėlius, net jei tai šiek tiek apkrauna jų viešąsias paslaugas."

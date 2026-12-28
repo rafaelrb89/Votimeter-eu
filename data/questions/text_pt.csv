@@ -1,8 +1,8 @@
 id,text
-ECO01,"O Estado deve financiar serviços públicos como a saúde e a educação, mas deixar a sua prestação, sempre que possível, a entidades privadas em concorrência entre si."
-ECO02,"As Parcerias Público-Privadas não são um instrumento útil para o País."
-ECO03,"É preferível garantir subsídios de desemprego mais generosos e duradouros, mesmo que isso reduza os incentivos à procura imediata de trabalho."
-ECO04,Existem várias infra-estruturas e empresas que devem permanecer públicas por serem estrategicas para a soberania do país.
+ECO01,"Quando o Estado financia serviços como a saúde e a educação, deve privilegiar, sempre que possível, prestadores privados em concorrência em vez da prestação pública directa."
+ECO02,"As parcerias público-privadas devem ter um papel importante na prestação de serviços públicos e de infra-estruturas."
+ECO03,"O Estado deve garantir subsídios de desemprego mais generosos e duradouros, mesmo que isso reduza o incentivo para procurar trabalho de imediato."
+ECO04,"O Estado deve ser proprietário das principais infra-estruturas e empresas de sectores estratégicos como a energia, os transportes e as comunicações."
 ECO05,"Quando a dívida pública é elevada, a sua redução deve ter prioridade sobre o aumento dos salários da função pública e das prestações sociais."
 ECO06,"Reduzir protecção laboral daria mais incentivo à contratação, dinamizando a economia e a criação de emprego"
 ECO07,"O governo deve utilizar incentivos fiscais para influenciar decisões de consumo ou investimento com fins estratégicos, mesmo que isso resulte num sistema fiscal mais complexo."
@@ -36,7 +36,7 @@ SOC14,"Os imigrantes devem ser obrigados a aprender a língua do país de acolhi
 SOC15,Os imigrantes não devem ter os mesmos direitos legais e cívicos que a população nativa.
 SOC16,"Investir em avanços tecnológicos (como fontes de energia limpa, eficiência energética e veículos eléctricos) é a melhor forma de combater as alterações climáticas e proteger o ambiente, e não reduzir o consumo."
 SOC17,"Em geral, o desenvolvimento de novas tecnologias deve ser restringido enquanto não houver garantias razoáveis de que os seus efeitos sobre a sociedade serão positivos."
-SOC18,"Os riscos inerentes ao desenvolvimento da inteligência artificial são de tal ordem que, mesmo nas melhores condições de regulação, os seus custos sociais deverão superar os benefícios."
+SOC18,"Mesmo com a melhor regulação possível, o desenvolvimento da inteligência artificial fará mais mal do que bem à sociedade."
 SOC19,Deveríamos apostar em Organismos Geneticamente Modificados (OGM) e explorar outras formas de engenharia genética
 SOC20,"Ao fazer leis sobre saúde e medicina, a evidência científica deve prevalecer sobre a tradição e as crenças religiosas."
 POL01,A separação de poderes políticos é mais importante do que a rapidez nas decisões políticas.
@@ -51,11 +51,11 @@ POL09,"A liberdade de expressão deve ser protegida, mesmo quando causa angústi
 POL10,"A utilização generalizada de câmaras com reconhecimento facial em espaços públicos é aceitável se contribuir significativamente para reduzir a criminalidade."
 POL11,"É mais importante garantir que criminosos e corruptos são apanhados e punidos, do que garantir que inocentes não são injustamente perseguidos ou condenados pela justiça."
 POL12,"A União Europeia deve apoiar militarmente as democracias liberais que sejam vítimas de agressão por parte de regimes autocráticos, mesmo que isso implique custos económicos significativos e o risco de escalada do conflito."
-POL13,A melhor maneira de resolver questões diplomáticas complexas como o conflito Israel-Palestina é a comunidade internacional capacitar organizações internacionais como as Nações Unidas.
-POL14,Sanções económicas são uma boa forma de condenar actos de política externa dos quais discordamos e de promover os valores do país internacionalmente.
+POL13,"As organizações internacionais, como as Nações Unidas, devem ter mais autoridade para resolver conflitos entre países, mesmo que isso limite a liberdade dos governos nacionais de agirem de forma independente."
+POL14,"Os países devem impor sanções económicas a governos estrangeiros que violem gravemente os seus valores, mesmo quando isso prejudica as suas próprias economias."
 POL15,"As alianças militares com países que partilham valores semelhantes, como a NATO, são a melhor forma de garantir uma paz duradoura, mesmo que isso signifique ser arrastado para uma guerra, no pior dos cenários."
-POL16,"A adesão à União Europeia foi benéfica e uma maior integração europeia é desejável, mesmo que isso implique uma maior transferência de soberania nacional"
+POL16,"A União Europeia deve ter mais poderes de decisão, mesmo que isso obrigue os Estados-membros a transferir mais da sua soberania nacional."
 POL17,"As decisões da União Europeia em matéria de política externa devem poder ser tomadas por maioria qualificada, mesmo quando o Governo do meu país se opõe à decisão."
 POL18,"É possível encontrar soluções para problemas como as alterações climáticas e a evasão fiscal internacional através de políticas nacionais, sem cooperação e integração política internacional."
 POL19,A emissão de dívida europeia é um passo importante e desejável na integração europeia futura.
-POL20,As nações desenvolvidas não têm uma obrigação moral de acolher refugiados que fogem do seu país por questões como a guerra ou alterações climáticas.
+POL20,"Os países ricos têm a obrigação moral de acolher refugiados que fogem da guerra, mesmo quando isso exerce alguma pressão sobre os seus serviços públicos."

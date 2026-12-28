@@ -1,6 +1,6 @@
 id,axis,subaxis,multiplier,short
 ECO01,economic,eco_state,1,1
-ECO02,economic,eco_state,-1,0
+ECO02,economic,eco_state,1,0
 ECO03,economic,eco_state,-1,1
 ECO04,economic,eco_state,-1,0
 ECO05,economic,eco_state,1,0
@@ -58,4 +58,4 @@ POL16,political,pol_sovereignty,1,1
 POL17,political,pol_sovereignty,1,0
 POL18,political,pol_sovereignty,-1,1
 POL19,political,pol_sovereignty,1,0
-POL20,political,pol_sovereignty,-1,0
+POL20,political,pol_sovereignty,1,0

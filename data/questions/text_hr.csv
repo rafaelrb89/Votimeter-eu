@@ -1,8 +1,8 @@
 id,text
-ECO01,"Država bi trebala financirati javne usluge poput zdravstva i obrazovanja, ali njihovo pružanje, gdje god je moguće, prepustiti privatnim pružateljima koji se međusobno natječu."
-ECO02,"Javno-privatna partnerstva nisu koristan instrument za zemlju."
-ECO03,"Bolje je jamčiti izdašnije i dugotrajnije naknade za nezaposlene, čak i ako to smanjuje poticaj za trenutačno traženje posla."
-ECO04,Brojne infrastrukture i poduzeća trebaju ostati javni jer su strateški važni za suverenitet države.
+ECO01,"Kada država financira usluge poput zdravstva i obrazovanja, trebala bi kad god je moguće dati prednost privatnim pružateljima koji se međusobno natječu umjesto izravnog javnog pružanja."
+ECO02,"Javno-privatna partnerstva trebala bi imati važnu ulogu u pružanju javnih usluga i infrastrukture."
+ECO03,"Država bi trebala jamčiti izdašnije i dulje naknade za nezaposlene, čak i ako to smanjuje poticaj da se odmah traži posao."
+ECO04,"Država bi trebala biti vlasnik ključne infrastrukture i poduzeća u strateškim sektorima kao što su energetika, promet i komunikacije."
 ECO05,"Kad je javni dug visok, njegovo smanjenje treba imati prednost pred povećanjem plaća u javnom sektoru i socijalnih naknada."
 ECO06,Manja zaštita radnika od otpuštanja potaknula bi poduzeća na zapošljavanje i oživjela gospodarstvo i otvaranje radnih mjesta.
 ECO07,"Država bi trebala koristiti porezne olakšice za usmjeravanje potrošnje ili ulaganja prema strateškim ciljevima, čak i ako porezni sustav postane složeniji."
@@ -36,7 +36,7 @@ SOC14,"Useljenici bi trebali biti obvezni naučiti jezik zemlje domaćina, čak 
 SOC15,Useljenici ne bi trebali imati ista zakonska i građanska prava kao domaće stanovništvo.
 SOC16,"Ulaganje u tehnološki napredak (poput čiste energije, energetske učinkovitosti i električnih automobila) – a ne smanjenje potrošnje – najbolji je način borbe protiv klimatskih promjena i zaštite okoliša."
 SOC17,"Općenito, razvoj novih tehnologija trebalo bi ograničiti dok ne postoje razumna jamstva da će njihovi učinci na društvo biti pozitivni."
-SOC18,"Rizici razvoja umjetne inteligencije toliki su da će njezini društveni troškovi, čak i uz najbolju moguću regulaciju, nadmašiti koristi."
+SOC18,"Čak i uz najbolju moguću regulaciju, razvoj umjetne inteligencije donijet će društvu više štete nego koristi."
 SOC19,Trebali bismo se osloniti na genetski modificirane organizme (GMO) i istraživati druge oblike genetskog inženjerstva.
 SOC20,"Pri donošenju zakona o zdravlju i medicini znanstveni dokazi trebali bi imati prednost pred tradicijom i vjerskim uvjerenjima."
 POL01,Dioba vlasti važnija je od brzine političkog odlučivanja.
@@ -51,11 +51,11 @@ POL09,"Sloboda izražavanja treba biti zaštićena i kad vrijeđa potlačene man
 POL10,"Široka uporaba kamera s prepoznavanjem lica u javnom prostoru prihvatljiva je ako znatno pridonosi smanjenju kriminala."
 POL11,Važnije je osigurati da kriminalci i korumpirani budu uhvaćeni i kažnjeni nego osigurati da nevini ne budu neopravdano progonjeni ili osuđeni.
 POL12,"Europska unija trebala bi vojno podupirati liberalne demokracije koje su žrtve agresije autokratskih režima, čak i ako to podrazumijeva znatne gospodarske troškove i rizik od eskalacije sukoba."
-POL13,Najbolji način rješavanja složenih diplomatskih pitanja poput izraelsko-palestinskog sukoba jest da međunarodna zajednica ojača međunarodne organizacije poput UN-a.
-POL14,Gospodarske sankcije dobar su način za osudu vanjskopolitičkih postupaka s kojima se ne slažemo i za promicanje vrijednosti zemlje u svijetu.
+POL13,"Međunarodne organizacije poput UN-a trebale bi dobiti veće ovlasti za rješavanje sukoba među državama, čak i ako to ograničava slobodu nacionalnih vlada da djeluju samostalno."
+POL14,"Države bi trebale uvoditi gospodarske sankcije stranim vladama koje teško krše njihove vrijednosti, čak i kada to šteti njihovim vlastitim gospodarstvima."
 POL15,"Vojni savezi sa zemljama sličnih vrijednosti, poput NATO-a, najbolje su jamstvo trajnog mira, čak i ako u najgorem slučaju znače uvlačenje u rat."
-POL16,"Ulazak u Europsku uniju bio je koristan, a daljnja europska integracija poželjna je, čak i ako znači veći prijenos nacionalnog suvereniteta."
+POL16,"Europska unija trebala bi dobiti veće ovlasti odlučivanja, čak i ako to od država članica zahtijeva prijenos većeg dijela nacionalnog suvereniteta."
 POL17,"Vanjskopolitičke odluke Europske unije trebale bi se moći donositi kvalificiranom većinom, čak i kad se vlada moje zemlje protivi."
 POL18,"Probleme poput klimatskih promjena i međunarodne utaje poreza moguće je riješiti nacionalnim politikama, bez međunarodne suradnje i političke integracije."
 POL19,Izdavanje zajedničkog europskog duga važan je i poželjan korak u budućoj europskoj integraciji.
-POL20,Razvijene zemlje nemaju moralnu obvezu primati izbjeglice koje bježe iz svoje zemlje zbog rata ili klimatskih promjena.
+POL20,"Bogate zemlje imaju moralnu obvezu primiti izbjeglice koje bježe od rata, čak i kada to donekle opterećuje njihove javne usluge."

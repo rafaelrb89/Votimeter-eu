@@ -1,8 +1,8 @@
 id,text
-ECO01,"Štát by mal verejné služby, ako je zdravotníctvo a vzdelávanie, financovať, ale ich poskytovanie, kde je to možné, prenechať súkromným poskytovateľom, ktorí si navzájom konkurujú."
-ECO02,"Partnerstvá verejného a súkromného sektora nie sú pre krajinu užitočným nástrojom."
-ECO03,"Je lepšie zaručiť štedrejšiu a dlhšie trvajúcu podporu v nezamestnanosti, aj keď to znižuje motiváciu hneď hľadať prácu."
-ECO04,"Viaceré infraštruktúry a podniky by mali zostať verejné, pretože sú strategické pre suverenitu krajiny."
+ECO01,"Keď štát financuje služby ako zdravotníctvo a vzdelávanie, mal by vždy, keď je to možné, uprednostniť konkurujúcich si súkromných poskytovateľov pred priamym verejným poskytovaním."
+ECO02,"Partnerstvá verejného a súkromného sektora by mali zohrávať dôležitú úlohu pri poskytovaní verejných služieb a infraštruktúry."
+ECO03,"Štát by mal zaručiť štedrejšie a dlhšie vyplácané dávky v nezamestnanosti, aj keď to zníži motiváciu okamžite si hľadať prácu."
+ECO04,"Štát by mal vlastniť kľúčovú infraštruktúru a podniky v strategických odvetviach, ako je energetika, doprava a komunikácie."
 ECO05,"Keď je verejný dlh vysoký, jeho znižovanie by malo mať prednosť pred zvyšovaním platov vo verejnom sektore a sociálnych dávok."
 ECO06,Menšia ochrana zamestnancov pred prepustením by firmy viac motivovala zamestnávať a oživila by ekonomiku a tvorbu pracovných miest.
 ECO07,"Štát by mal používať daňové stimuly, aby smeroval spotrebu alebo investície k strategickým cieľom, aj keď sa tým daňový systém skomplikuje."
@@ -36,7 +36,7 @@ SOC14,"Prisťahovalci by mali mať povinnosť naučiť sa jazyk hostiteľskej kr
 SOC15,Prisťahovalci by nemali mať rovnaké zákonné a občianske práva ako pôvodné obyvateľstvo.
 SOC16,"Investície do technologického pokroku (napríklad čistej energie, energetickej efektívnosti a elektromobilov) – nie obmedzovanie spotreby – sú najlepším spôsobom, ako bojovať so zmenou klímy a chrániť životné prostredie."
 SOC17,"Vo všeobecnosti by mal byť vývoj nových technológií obmedzený, kým neexistujú rozumné záruky, že ich vplyv na spoločnosť bude pozitívny."
-SOC18,"Riziká spojené s vývojom umelej inteligencie sú také veľké, že aj pri najlepšej možnej regulácii prevážia jej spoločenské náklady nad prínosmi."
+SOC18,"Aj pri najlepšej možnej regulácii prinesie vývoj umelej inteligencie spoločnosti viac škody ako úžitku."
 SOC19,Mali by sme staviť na geneticky modifikované organizmy (GMO) a skúmať ďalšie formy genetického inžinierstva.
 SOC20,"Pri tvorbe zákonov o zdraví a medicíne by vedecké poznatky mali mať prednosť pred tradíciou a náboženským presvedčením."
 POL01,Deľba moci je dôležitejšia ako rýchlosť politického rozhodovania.
@@ -51,11 +51,11 @@ POL09,"Sloboda prejavu by mala byť chránená, aj keď uráža utláčané men�
 POL10,"Plošné používanie kamier s rozpoznávaním tváre vo verejnom priestore je prijateľné, ak výrazne pomôže znížiť kriminalitu."
 POL11,"Je dôležitejšie zabezpečiť, aby zločinci a skorumpovaní ľudia boli dolapení a potrestaní, než zabezpečiť, aby nevinní neboli neprávom stíhaní či odsúdení."
 POL12,"Európska únia by mala vojensky podporovať liberálne demokracie, ktoré sa stanú obeťou agresie autokratických režimov, aj keď to so sebou prináša značné ekonomické náklady a riziko eskalácie konfliktu."
-POL13,"Najlepší spôsob, ako riešiť zložité diplomatické otázky, ako je izraelsko-palestínsky konflikt, je, aby medzinárodné spoločenstvo posilnilo medzinárodné organizácie, ako je OSN."
-POL14,"Hospodárske sankcie sú dobrým spôsobom, ako odsúdiť zahraničnopolitické kroky, s ktorými nesúhlasíme, a presadzovať hodnoty krajiny vo svete."
+POL13,"Medzinárodné organizácie, ako je OSN, by mali získať väčšie právomoci na riešenie konfliktov medzi štátmi, aj keď to obmedzí slobodu národných vlád konať samostatne."
+POL14,"Štáty by mali uvaľovať hospodárske sankcie na zahraničné vlády, ktoré vážne porušujú ich hodnoty, aj keď to poškodí ich vlastné hospodárstvo."
 POL15,"Vojenské aliancie s krajinami s podobnými hodnotami, ako je NATO, sú najlepšou zárukou trvalého mieru, aj keď v najhoršom prípade znamenajú zatiahnutie do vojny."
-POL16,"Vstup do Európskej únie bol prínosný a ďalšia európska integrácia je žiaduca, aj keď znamená väčší prenos národnej suverenity."
+POL16,"Európska únia by mala získať väčšie rozhodovacie právomoci, aj keď si to od členských štátov vyžaduje odovzdať viac národnej suverenity."
 POL17,"O zahraničnej politike Európskej únie by malo byť možné rozhodovať kvalifikovanou väčšinou, aj keď je vláda mojej krajiny proti."
 POL18,"Problémy ako zmena klímy a medzinárodné daňové úniky možno vyriešiť národnou politikou, bez medzinárodnej spolupráce a politickej integrácie."
 POL19,Vydávanie spoločného európskeho dlhu je dôležitým a žiaducim krokom budúcej európskej integrácie.
-POL20,"Vyspelé krajiny nemajú morálnu povinnosť prijímať utečencov, ktorí utekajú zo svojej krajiny napríklad pre vojnu alebo zmenu klímy."
+POL20,"Bohaté krajiny majú morálnu povinnosť prijímať utečencov, ktorí utekajú pred vojnou, aj keď to do istej miery zaťaží ich verejné služby."

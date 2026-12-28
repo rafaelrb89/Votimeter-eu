@@ -1,8 +1,8 @@
 id,text
-ECO01,"L-Istat għandu jiffinanzja servizzi pubbliċi bħas-saħħa u l-edukazzjoni, iżda jħalli l-provvista tagħhom, kull fejn ikun possibbli, f'idejn fornituri privati li jikkompetu bejniethom."
-ECO02,"Is-sħubijiet pubbliċi-privati mhumiex strument utli għall-pajjiż."
-ECO03,"Huwa aħjar li jiġu garantiti benefiċċji tal-qgħad aktar ġenerużi u li jdumu aktar, anke jekk dan inaqqas l-inċentiv biex wieħed ifittex xogħol minnufih."
-ECO04,Ħafna infrastrutturi u kumpaniji għandhom jibqgħu pubbliċi għax huma strateġiċi għas-sovranità tal-pajjiż.
+ECO01,"Meta l-Istat jiffinanzja servizzi bħas-saħħa u l-edukazzjoni, għandu, kull meta jkun possibbli, jippreferi fornituri privati li jikkompetu bejniethom minflok il-provvista pubblika diretta."
+ECO02,"Is-sħubijiet pubbliċi-privati għandu jkollhom rwol importanti fil-provvista ta' servizzi pubbliċi u infrastruttura."
+ECO03,"L-Istat għandu jiggarantixxi benefiċċji tal-qgħad aktar ġenerużi u li jdumu aktar, anke jekk dan inaqqas l-inċentiv biex wieħed ifittex xogħol minnufih."
+ECO04,"L-Istat għandu jkun sid ta' infrastruttura ewlenija u ta' kumpaniji f'setturi strateġiċi bħall-enerġija, it-trasport u l-komunikazzjoni."
 ECO05,"Meta d-dejn pubbliku jkun għoli, it-tnaqqis tiegħu għandu jingħata prijorità fuq iż-żieda fil-pagi tas-settur pubbliku u fil-benefiċċji soċjali."
 ECO06,Inqas protezzjoni tal-ħaddiema kontra t-tkeċċija tħeġġeġ lill-kumpaniji jimpjegaw u tagħti spinta lill-ekonomija u lill-ħolqien tax-xogħol.
 ECO07,"L-Istat għandu juża inċentivi fiskali biex jidderieġi l-konsum jew l-investiment lejn għanijiet strateġiċi, anki jekk is-sistema tat-taxxa ssir aktar kumplessa."
@@ -36,7 +36,7 @@ SOC14,"L-immigranti għandhom ikunu obbligati jitgħallmu l-lingwa tal-pajjiż o
 SOC15,L-immigranti m'għandux ikollhom l-istess drittijiet legali u ċiviċi bħall-popolazzjoni lokali.
 SOC16,"L-investiment fil-progress teknoloġiku (bħall-enerġija nadifa, l-effiċjenza enerġetika u l-karozzi elettriċi) – u mhux it-tnaqqis tal-konsum – huwa l-aħjar mod biex niġġieldu t-tibdil fil-klima u nipproteġu l-ambjent."
 SOC17,"B'mod ġenerali, l-iżvilupp ta' teknoloġiji ġodda għandu jiġi ristrett sakemm ma jkunx hemm garanziji raġonevoli li l-effetti tagħhom fuq is-soċjetà jkunu pożittivi."
-SOC18,"Ir-riskji tal-iżvilupp tal-intelliġenza artifiċjali huma tali li, anke bl-aħjar regolamentazzjoni possibbli, l-ispejjeż soċjali tagħha se jaqbżu l-benefiċċji."
+SOC18,"Anke bl-aħjar regolamentazzjoni possibbli, l-iżvilupp tal-intelliġenza artifiċjali se jagħmel aktar ħsara milli ġid lis-soċjetà."
 SOC19,Għandna nserrħu fuq l-organiżmi modifikati ġenetikament (OĠM) u nesploraw forom oħra ta' inġinerija ġenetika.
 SOC20,"Meta jsiru liġijiet dwar is-saħħa u l-mediċina, l-evidenza xjentifika għandha tieħu preċedenza fuq it-tradizzjoni u t-twemmin reliġjuż."
 POL01,Is-separazzjoni tal-poteri hija aktar importanti mill-ħeffa tat-teħid tad-deċiżjonijiet politiċi.
@@ -51,11 +51,11 @@ POL09,"Il-libertà tal-espressjoni għandha tkun protetta anki meta toffendi min
 POL10,"L-użu mifrux ta' kameras b'rikonoxximent tal-wiċċ fi spazji pubbliċi huwa aċċettabbli jekk jgħin b'mod sinifikanti biex titnaqqas il-kriminalità."
 POL11,Huwa aktar importanti li niżguraw li l-kriminali u l-korrotti jinqabdu u jiġu kkastigati milli niżguraw li l-innoċenti ma jiġux ipproċessati jew ikkundannati inġustament.
 POL12,"L-Unjoni Ewropea għandha tagħti appoġġ militari lid-demokraziji liberali li jkunu vittmi ta' aggressjoni minn reġimi awtokratiċi, anke jekk dan ifisser spejjeż ekonomiċi sinifikanti u r-riskju li l-kunflitt jeskala."
-POL13,L-aħjar mod biex jiġu solvuti kwistjonijiet diplomatiċi kumplessi bħall-kunflitt Iżraeljan-Palestinjan huwa li l-komunità internazzjonali ssaħħaħ organizzazzjonijiet internazzjonali bħan-NU.
-POL14,Is-sanzjonijiet ekonomiċi huma mod tajjeb biex nikkundannaw azzjonijiet ta' politika barranija li ma naqblux magħhom u nippromwovu l-valuri tal-pajjiż fid-dinja.
+POL13,"L-organizzazzjonijiet internazzjonali bħan-Nazzjonijiet Uniti għandhom jingħataw aktar awtorità biex isolvu kunflitti bejn il-pajjiżi, anke jekk dan jillimita l-libertà tal-gvernijiet nazzjonali li jaġixxu b'mod indipendenti."
+POL14,"Il-pajjiżi għandhom jimponu sanzjonijiet ekonomiċi fuq gvernijiet barranin li jiksru serjament il-valuri tagħhom, anke meta dan jagħmel ħsara lill-ekonomiji tagħhom stess."
 POL15,"L-alleanzi militari ma' pajjiżi b'valuri simili, bħan-NATO, huma l-aħjar garanzija ta' paċi dejjiema, anki jekk fl-agħar każ ifissru li nidħlu fi gwerra."
-POL16,"Is-sħubija fl-Unjoni Ewropea kienet ta' benefiċċju, u aktar integrazzjoni Ewropea hija mixtieqa, anki jekk tfisser trasferiment akbar ta' sovranità nazzjonali."
+POL16,"L-Unjoni Ewropea għandha tingħata aktar setgħat ta' teħid ta' deċiżjonijiet, anke jekk dan jirrikjedi li l-Istati Membri jittrasferixxu aktar mis-sovranità nazzjonali tagħhom."
 POL17,"Id-deċiżjonijiet tal-Unjoni Ewropea dwar il-politika barranija għandhom ikunu jistgħu jittieħdu b'maġġoranza kwalifikata, anke meta l-gvern ta' pajjiżi jopponihom."
 POL18,"Problemi bħat-tibdil fil-klima u l-evażjoni internazzjonali tat-taxxa jistgħu jiġu solvuti b'politiki nazzjonali, mingħajr kooperazzjoni internazzjonali u integrazzjoni politika."
 POL19,Il-ħruġ ta' dejn Ewropew komuni huwa pass importanti u mixtieq fl-integrazzjoni Ewropea futura.
-POL20,Il-pajjiżi żviluppati m'għandhom l-ebda obbligu morali li jilqgħu refuġjati li jaħarbu minn pajjiżhom minħabba gwerra jew tibdil fil-klima.
+POL20,"Il-pajjiżi sinjuri għandhom obbligu morali li jilqgħu r-rifuġjati li qed jaħarbu mill-gwerra, anke meta dan ipoġġi ċertu pressjoni fuq is-servizzi pubbliċi tagħhom."
