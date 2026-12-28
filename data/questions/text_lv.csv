@@ -1,8 +1,8 @@
 id,text
-ECO01,"Valstij būtu jāfinansē sabiedriskie pakalpojumi, piemēram, veselības aprūpe un izglītība, bet to sniegšana, kur vien iespējams, jāuztic savstarpēji konkurējošiem privātiem pakalpojumu sniedzējiem."
-ECO02,"Publiskās un privātās partnerības nav valstij noderīgs instruments."
-ECO03,"Labāk ir garantēt dāsnākus un ilgākus bezdarbnieka pabalstus, pat ja tas mazina stimulu nekavējoties meklēt darbu."
-ECO04,"Vairākām infrastruktūrām un uzņēmumiem jāpaliek valsts īpašumā, jo tie ir stratēģiski svarīgi valsts suverenitātei."
+ECO01,"Ja valsts finansē tādus pakalpojumus kā veselības aprūpe un izglītība, tai, kad vien iespējams, būtu jādod priekšroka savstarpēji konkurējošiem privātiem sniedzējiem, nevis tiešai valsts pakalpojumu sniegšanai."
+ECO02,"Publiskā un privātā sektora partnerībām būtu jāspēlē nozīmīga loma sabiedrisko pakalpojumu un infrastruktūras nodrošināšanā."
+ECO03,"Valstij būtu jāgarantē dāsnāki un ilgāk izmaksāti bezdarbnieka pabalsti, pat ja tas mazina motivāciju nekavējoties meklēt darbu."
+ECO04,"Valstij būtu jāpieder svarīgākajai infrastruktūrai un uzņēmumiem stratēģiskās nozarēs, piemēram, enerģētikā, transportā un sakaros."
 ECO05,"Ja valsts parāds ir liels, tā samazināšanai jābūt prioritārai pār valsts sektora algu un sociālo pabalstu palielināšanu."
 ECO06,Mazāka darbinieku aizsardzība pret atlaišanu mudinātu uzņēmumus vairāk pieņemt darbā un veicinātu ekonomiku un darbvietu radīšanu.
 ECO07,"Valstij būtu jāizmanto nodokļu atvieglojumi, lai virzītu patēriņu vai investīcijas uz stratēģiskiem mērķiem, pat ja nodokļu sistēma kļūst sarežģītāka."
@@ -36,7 +36,7 @@ SOC14,"Imigrantiem jābūt pienākumam apgūt uzņēmējvalsts valodu, pat ja vi
 SOC15,Imigrantiem nevajadzētu būt tādām pašām juridiskajām un pilsoniskajām tiesībām kā vietējiem iedzīvotājiem.
 SOC16,"Ieguldījumi tehnoloģiju attīstībā (piemēram, tīrā enerģijā, energoefektivitātē un elektroauto) – nevis patēriņa samazināšana – ir labākais veids, kā cīnīties pret klimata pārmaiņām un aizsargāt vidi."
 SOC17,"Kopumā jaunu tehnoloģiju attīstība būtu jāierobežo, kamēr nav saprātīgu garantiju, ka to ietekme uz sabiedrību būs pozitīva."
-SOC18,"Mākslīgā intelekta attīstības riski ir tik lieli, ka pat ar vislabāko iespējamo regulējumu tā sociālās izmaksas pārsniegs ieguvumus."
+SOC18,"Pat ar vislabāko iespējamo regulējumu mākslīgā intelekta attīstība sabiedrībai nodarīs vairāk ļauna nekā laba."
 SOC19,Mums vajadzētu likt uz ģenētiski modificētiem organismiem (ĢMO) un pētīt citus gēnu inženierijas veidus.
 SOC20,"Pieņemot likumus par veselību un medicīnu, zinātniskajiem pierādījumiem jābūt svarīgākiem par tradīcijām un reliģisko pārliecību."
 POL01,Varas dalīšana ir svarīgāka par politisko lēmumu ātrumu.
@@ -51,11 +51,11 @@ POL09,"Vārda brīvība ir jāaizsargā arī tad, ja tā aizvaino apspiestas min
 POL10,"Plaša sejas atpazīšanas kameru izmantošana sabiedriskās vietās ir pieņemama, ja tā ievērojami palīdz samazināt noziedzību."
 POL11,"Svarīgāk ir panākt, lai noziedznieki un korumpanti tiktu notverti un sodīti, nekā panākt, lai nevainīgie netiktu nepamatoti vajāti vai notiesāti."
 POL12,"Eiropas Savienībai būtu militāri jāatbalsta liberālās demokrātijas, kas kļuvušas par autokrātisku režīmu agresijas upuriem, pat ja tas rada ievērojamas ekonomiskās izmaksas un konflikta saasināšanās risku."
-POL13,"Labākais veids, kā atrisināt sarežģītus diplomātiskos jautājumus, piemēram, Izraēlas un Palestīnas konfliktu, ir starptautiskajai sabiedrībai stiprināt starptautiskās organizācijas, piemēram, ANO."
-POL14,"Ekonomiskās sankcijas ir labs veids, kā nosodīt ārpolitiskas darbības, kurām nepiekrītam, un popularizēt valsts vērtības starptautiski."
+POL13,"Starptautiskajām organizācijām, piemēram, ANO, būtu jāpiešķir lielākas pilnvaras risināt konfliktus starp valstīm, pat ja tas ierobežo nacionālo valdību brīvību rīkoties patstāvīgi."
+POL14,"Valstīm būtu jāpiemēro ekonomiskās sankcijas ārvalstu valdībām, kas smagi pārkāpj to vērtības, pat ja tas kaitē to pašu ekonomikai."
 POL15,"Militārās alianses ar līdzīgu vērtību valstīm, piemēram, NATO, ir labākais veids, kā nodrošināt ilgstošu mieru, pat ja sliktākajā gadījumā tas nozīmē tikt ierautam karā."
-POL16,"Iestāšanās Eiropas Savienībā ir bijusi izdevīga, un tālāka Eiropas integrācija ir vēlama, pat ja tā nozīmē lielāku nacionālās suverenitātes nodošanu."
+POL16,"Eiropas Savienībai būtu jāpiešķir lielākas lēmumu pieņemšanas pilnvaras, pat ja dalībvalstīm tādēļ jānodod vairāk savas nacionālās suverenitātes."
 POL17,"Eiropas Savienības ārpolitikas lēmumus būtu jāvar pieņemt ar kvalificētu balsu vairākumu, pat ja manas valsts valdība tiem iebilst."
 POL18,"Tādas problēmas kā klimata pārmaiņas un starptautiska izvairīšanās no nodokļiem var atrisināt ar valsts politiku, bez starptautiskas sadarbības un politiskas integrācijas."
 POL19,Kopīga Eiropas parāda emisija ir svarīgs un vēlams solis turpmākajā Eiropas integrācijā.
-POL20,"Attīstītajām valstīm nav morāla pienākuma uzņemt bēgļus, kas bēg no savas valsts, piemēram, kara vai klimata pārmaiņu dēļ."
+POL20,"Attīstītajām valstīm nav morāla pienākuma uzņemt bēgļus, kas bēg no kara, ja tas zināmā mērā noslogo to sabiedriskos pakalpojumus."

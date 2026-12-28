@@ -1,8 +1,8 @@
 id,text
-ECO01,"Država naj financira javne storitve, kot sta zdravstvo in izobraževanje, njihovo izvajanje pa naj, kjer je mogoče, prepusti zasebnim izvajalcem, ki med seboj tekmujejo."
-ECO02,"Javno-zasebna partnerstva niso koristen instrument za državo."
-ECO03,"Bolje je zagotoviti radodarnejša in dlje trajajoča nadomestila za brezposelnost, tudi če to zmanjša spodbudo za takojšnje iskanje dela."
-ECO04,"Številne infrastrukture in podjetja morajo ostati javni, ker so strateškega pomena za suverenost države."
+ECO01,"Kadar država financira storitve, kot sta zdravstvo in izobraževanje, bi morala, kadar je mogoče, dati prednost konkurenčnim zasebnim izvajalcem pred neposrednim javnim izvajanjem."
+ECO02,"Javno-zasebna partnerstva bi morala imeti pomembno vlogo pri zagotavljanju javnih storitev in infrastrukture."
+ECO03,"Država bi morala zagotoviti radodarnejša in dlje trajajoča nadomestila za brezposelnost, tudi če to zmanjša spodbudo za takojšnje iskanje dela."
+ECO04,"Država bi morala biti lastnica ključne infrastrukture in podjetij v strateških sektorjih, kot so energetika, promet in komunikacije."
 ECO05,"Ko je javni dolg visok, mora imeti njegovo zmanjševanje prednost pred zviševanjem plač v javnem sektorju in socialnih transferjev."
 ECO06,Manjša zaščita delavcev pred odpuščanjem bi podjetja bolj spodbudila k zaposlovanju ter oživila gospodarstvo in odpiranje delovnih mest.
 ECO07,"Država bi morala z davčnimi olajšavami usmerjati potrošnjo ali naložbe k strateškim ciljem, tudi če davčni sistem postane bolj zapleten."
@@ -36,7 +36,7 @@ SOC14,"Priseljenci bi morali biti dolžni naučiti se jezika države gostiteljic
 SOC15,Priseljenci ne bi smeli imeti enakih pravnih in državljanskih pravic kot domače prebivalstvo.
 SOC16,"Vlaganje v tehnološki napredek (na primer čisto energijo, energetsko učinkovitost in električne avtomobile) – ne zmanjševanje porabe – je najboljši način za boj proti podnebnim spremembam in varovanje okolja."
 SOC17,"Na splošno bi bilo treba razvoj novih tehnologij omejiti, dokler ni razumnih zagotovil, da bodo njihovi učinki na družbo pozitivni."
-SOC18,"Tveganja, povezana z razvojem umetne inteligence, so tolikšna, da bodo njeni družbeni stroški tudi ob najboljši možni regulaciji presegli koristi."
+SOC18,"Tudi ob najboljši mogoči ureditvi bo razvoj umetne inteligence družbi prinesel več škode kot koristi."
 SOC19,Morali bi staviti na gensko spremenjene organizme (GSO) in raziskovati druge oblike genskega inženiringa.
 SOC20,"Pri sprejemanju zakonov o zdravju in medicini bi morali imeti znanstveni dokazi prednost pred tradicijo in verskim prepričanjem."
 POL01,Delitev oblasti je pomembnejša od hitrosti političnega odločanja.
@@ -51,11 +51,11 @@ POL09,"Svobodo izražanja je treba varovati, tudi ko žali zatirane manjšine al
 POL10,"Široka uporaba kamer s prepoznavanjem obrazov v javnem prostoru je sprejemljiva, če bistveno pomaga zmanjšati kriminal."
 POL11,"Pomembneje je zagotoviti, da so kriminalci in podkupljivci ujeti in kaznovani, kot zagotoviti, da nedolžni niso neupravičeno preganjani ali obsojeni."
 POL12,"Evropska unija bi morala vojaško podpirati liberalne demokracije, ki postanejo žrtve agresije avtokratskih režimov, tudi če to pomeni znatne gospodarske stroške in tveganje za stopnjevanje spopada."
-POL13,"Najboljši način za reševanje zapletenih diplomatskih vprašanj, kot je izraelsko-palestinski konflikt, je, da mednarodna skupnost okrepi mednarodne organizacije, kot so Združeni narodi."
-POL14,"Gospodarske sankcije so dober način za obsodbo zunanjepolitičnih dejanj, s katerimi se ne strinjamo, in za promocijo vrednot države v svetu."
+POL13,"Mednarodne organizacije, kot so Združeni narodi, bi morale dobiti več pristojnosti za reševanje sporov med državami, tudi če to omejuje svobodo nacionalnih vlad, da delujejo samostojno."
+POL14,"Države bi morale uvajati gospodarske sankcije proti tujim vladam, ki hudo kršijo njihove vrednote, tudi kadar to škodi njihovim lastnim gospodarstvom."
 POL15,"Vojaška zavezništva z državami s podobnimi vrednotami, kot je Nato, so najboljše jamstvo za trajen mir, tudi če v najslabšem primeru pomenijo vpletenost v vojno."
-POL16,"Vstop v Evropsko unijo je bil koristen in nadaljnje evropsko povezovanje je zaželeno, tudi če pomeni večji prenos nacionalne suverenosti."
+POL16,"Evropska unija bi morala dobiti več pristojnosti odločanja, tudi če to od držav članic zahteva prenos večjega dela nacionalne suverenosti."
 POL17,"Zunanjepolitične odločitve Evropske unije bi morale biti lahko sprejete s kvalificirano večino, tudi kadar vlada moje države nasprotuje."
 POL18,"Težave, kot so podnebne spremembe in mednarodna davčna utaja, je mogoče rešiti z nacionalnimi politikami, brez mednarodnega sodelovanja in političnega povezovanja."
 POL19,Izdaja skupnega evropskega dolga je pomemben in zaželen korak v prihodnjem evropskem povezovanju.
-POL20,"Razvite države nimajo moralne dolžnosti sprejemati beguncev, ki bežijo iz svoje države zaradi vojne ali podnebnih sprememb."
+POL20,"Razvite države nimajo moralne dolžnosti sprejeti beguncev, ki bežijo pred vojno, če to nekoliko obremeni njihove javne storitve."

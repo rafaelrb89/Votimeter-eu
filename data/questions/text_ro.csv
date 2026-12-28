@@ -1,8 +1,8 @@
 id,text
-ECO01,"Statul ar trebui să finanțeze servicii publice precum sănătatea și educația, dar să lase furnizarea lor, ori de câte ori este posibil, în seama unor furnizori privați aflați în concurență."
-ECO02,"Parteneriatele public-private nu sunt un instrument util pentru țară."
-ECO03,"Este preferabil să se garanteze ajutoare de șomaj mai generoase și de mai lungă durată, chiar dacă asta reduce stimulentul de a căuta imediat un loc de muncă."
-ECO04,"Există mai multe infrastructuri și companii care trebuie să rămână publice, pentru că sunt strategice pentru suveranitatea țării."
+ECO01,"Atunci când statul finanțează servicii precum sănătatea și educația, ar trebui, ori de câte ori este posibil, să prefere furnizori privați aflați în concurență în locul furnizării publice directe."
+ECO02,"Parteneriatele public-privat ar trebui să joace un rol important în furnizarea serviciilor publice și a infrastructurii."
+ECO03,"Statul ar trebui să garanteze ajutoare de șomaj mai generoase și pe o durată mai lungă, chiar dacă acest lucru reduce stimulentul de a căuta imediat un loc de muncă."
+ECO04,"Statul ar trebui să dețină infrastructura esențială și companiile din sectoare strategice precum energia, transporturile și comunicațiile."
 ECO05,"Când datoria publică este ridicată, reducerea ei ar trebui să aibă prioritate față de creșterea salariilor din sectorul public și a prestațiilor sociale."
 ECO06,"O protecție mai redusă împotriva concedierii ar stimula firmele să angajeze, dinamizând economia și crearea de locuri de muncă."
 ECO07,"Statul ar trebui să folosească facilități fiscale pentru a orienta consumul sau investițiile spre obiective strategice, chiar dacă sistemul fiscal devine mai complicat."
@@ -36,7 +36,7 @@ SOC14,"Imigranții ar trebui obligați să învețe limba țării-gazdă, chiar 
 SOC15,Imigranții nu ar trebui să aibă aceleași drepturi legale și civice ca populația autohtonă.
 SOC16,"Investițiile în progres tehnologic (energie curată, eficiență energetică, vehicule electrice) – nu reducerea consumului – sunt cea mai bună cale de a combate schimbările climatice și de a proteja mediul."
 SOC17,"În general, dezvoltarea noilor tehnologii ar trebui restrânsă până când există garanții rezonabile că efectele lor asupra societății vor fi pozitive."
-SOC18,"Riscurile dezvoltării inteligenței artificiale sunt atât de mari încât, chiar și cu cea mai bună reglementare posibilă, costurile ei sociale vor depăși beneficiile."
+SOC18,"Chiar și cu cea mai bună reglementare posibilă, dezvoltarea inteligenței artificiale va face societății mai mult rău decât bine."
 SOC19,Ar trebui să mizăm pe organismele modificate genetic (OMG) și să explorăm alte forme de inginerie genetică.
 SOC20,"La elaborarea legilor privind sănătatea și medicina, dovezile științifice ar trebui să primeze în fața tradiției și a convingerilor religioase."
 POL01,Separația puterilor este mai importantă decât rapiditatea deciziilor politice.
@@ -51,11 +51,11 @@ POL09,"Libertatea de exprimare trebuie protejată chiar și atunci când ofensea
 POL10,"Utilizarea pe scară largă a camerelor cu recunoaștere facială în spațiul public este acceptabilă dacă ajută semnificativ la reducerea criminalității."
 POL11,Este mai important să ne asigurăm că infractorii și corupții sunt prinși și pedepsiți decât că nevinovații nu sunt urmăriți sau condamnați pe nedrept.
 POL12,"Uniunea Europeană ar trebui să sprijine militar democrațiile liberale care sunt victime ale agresiunii unor regimuri autocratice, chiar dacă acest lucru implică costuri economice semnificative și riscul escaladării conflictului."
-POL13,Cea mai bună cale de a rezolva chestiuni diplomatice complexe precum conflictul israeliano-palestinian este ca comunitatea internațională să consolideze organizațiile internaționale precum ONU.
-POL14,Sancțiunile economice sunt o modalitate bună de a condamna acțiuni de politică externă cu care nu suntem de acord și de a promova valorile țării la nivel internațional.
+POL13,"Organizațiile internaționale precum ONU ar trebui să primească mai multă autoritate pentru a rezolva conflictele dintre țări, chiar dacă acest lucru limitează libertatea guvernelor naționale de a acționa independent."
+POL14,"Țările ar trebui să impună sancțiuni economice guvernelor străine care încalcă grav valorile lor, chiar și atunci când acest lucru le afectează propria economie."
 POL15,"Alianțele militare cu țări care au valori asemănătoare, precum NATO, sunt cea mai bună garanție a unei păci durabile, chiar dacă, în cel mai rău caz, înseamnă să fim atrași într-un război."
-POL16,"Aderarea la Uniunea Europeană a fost benefică, iar o integrare europeană mai profundă este de dorit, chiar dacă implică un transfer mai mare de suveranitate națională."
+POL16,"Uniunea Europeană ar trebui să primească mai multe puteri de decizie, chiar dacă acest lucru cere statelor membre să transfere mai mult din suveranitatea lor națională."
 POL17,"Deciziile Uniunii Europene în materie de politică externă ar trebui să poată fi luate cu majoritate calificată, chiar și atunci când guvernul țării mele se opune."
 POL18,"Probleme precum schimbările climatice și evaziunea fiscală internațională pot fi rezolvate prin politici naționale, fără cooperare și integrare politică internațională."
 POL19,Emiterea de datorie europeană comună este un pas important și dezirabil pentru integrarea europeană viitoare.
-POL20,Țările dezvoltate nu au obligația morală de a primi refugiați care fug din țara lor din cauza războiului sau a schimbărilor climatice.
+POL20,"Țările dezvoltate nu au obligația morală de a primi refugiații care fug de război dacă acest lucru pune o anumită presiune pe serviciile lor publice."

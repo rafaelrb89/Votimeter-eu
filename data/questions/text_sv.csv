@@ -1,8 +1,8 @@
 id,text
-ECO01,"Staten bör finansiera offentliga tjänster som vård och utbildning, men så långt som möjligt överlåta själva utförandet till privata aktörer som konkurrerar med varandra."
-ECO02,"Offentlig-privata partnerskap är inte ett användbart instrument för landet."
-ECO03,"Det är bättre att garantera mer generösa och långvariga arbetslöshetsersättningar, även om det minskar drivkraften att genast söka arbete."
-ECO04,Det finns flera infrastrukturer och företag som bör förbli offentliga eftersom de är strategiskt viktiga för landets suveränitet.
+ECO01,"När staten finansierar tjänster som vård och utbildning bör den när det är möjligt föredra konkurrerande privata utförare framför direkt offentlig drift."
+ECO02,"Offentlig-privata partnerskap bör spela en viktig roll i att tillhandahålla offentliga tjänster och infrastruktur."
+ECO03,"Staten bör garantera mer generösa och längre arbetslöshetsersättningar, även om det minskar drivkraften att söka arbete direkt."
+ECO04,"Staten bör äga viktig infrastruktur och viktiga företag i strategiska sektorer som energi, transporter och kommunikationer."
 ECO05,"När statsskulden är hög bör det gå före att minska den framför att höja lönerna i offentlig sektor och de sociala förmånerna."
 ECO06,Svagare anställningsskydd skulle ge företagen större incitament att anställa och därmed få fart på ekonomin och jobbskapandet.
 ECO07,"Staten bör använda skatteincitament för att styra konsumtion eller investeringar mot strategiska mål, även om skattesystemet blir krångligare."
@@ -36,7 +36,7 @@ SOC14,"Invandrare bör vara skyldiga att lära sig värdlandets språk, även om
 SOC15,Invandrare bör inte ha samma juridiska och medborgerliga rättigheter som den infödda befolkningen.
 SOC16,"Att investera i tekniska framsteg (som ren energi, energieffektivitet och elbilar) – inte att konsumera mindre – är det bästa sättet att bekämpa klimatförändringarna och skydda miljön."
 SOC17,"I allmänhet bör utvecklingen av ny teknik begränsas så länge det inte finns rimliga garantier för att dess effekter på samhället blir positiva."
-SOC18,"Riskerna med utvecklingen av artificiell intelligens är så stora att dess samhälleliga kostnader, även med bästa möjliga reglering, kommer att överstiga fördelarna."
+SOC18,"Även med bästa möjliga reglering kommer utvecklingen av artificiell intelligens att göra samhället mer skada än nytta."
 SOC19,Vi bör satsa på genetiskt modifierade organismer (GMO) och utforska andra former av genteknik.
 SOC20,"När lagar om hälsa och medicin stiftas bör vetenskapliga belägg gå före tradition och religiösa övertygelser."
 POL01,Maktdelningen är viktigare än snabba politiska beslut.
@@ -51,11 +51,11 @@ POL09,"Yttrandefriheten bör skyddas även när den kränker förtryckta minorit
 POL10,"Utbredd användning av kameror med ansiktsigenkänning på offentliga platser är acceptabel om det väsentligt bidrar till att minska brottsligheten."
 POL11,Det är viktigare att se till att brottslingar och korrupta personer grips och straffas än att se till att oskyldiga inte åtalas eller döms felaktigt.
 POL12,"EU bör ge militärt stöd till liberala demokratier som utsätts för angrepp från auktoritära regimer, även om det innebär betydande ekonomiska kostnader och en risk för att konflikten eskalerar."
-POL13,Det bästa sättet att lösa komplexa diplomatiska frågor som konflikten mellan Israel och Palestina är att det internationella samfundet stärker internationella organisationer som FN.
-POL14,Ekonomiska sanktioner är ett bra sätt att fördöma utrikespolitiska handlingar vi ogillar och att främja landets värderingar internationellt.
+POL13,"Internationella organisationer som FN bör få större befogenheter att lösa konflikter mellan länder, även om det begränsar nationella regeringars frihet att agera självständigt."
+POL14,"Länder bör införa ekonomiska sanktioner mot utländska regeringar som allvarligt kränker deras värderingar, även när det skadar deras egen ekonomi."
 POL15,"Militära allianser med länder med liknande värderingar, som Nato, är det bästa sättet att säkra varaktig fred, även om det i värsta fall innebär att dras in i ett krig."
-POL16,"EU-medlemskapet har varit fördelaktigt och ytterligare europeisk integration är önskvärd, även om den innebär att mer nationell suveränitet överlåts."
+POL16,"EU bör få större beslutsmakt, även om det kräver att medlemsstaterna överlåter mer av sin nationella suveränitet."
 POL17,"Det bör vara möjligt att fatta EU:s utrikespolitiska beslut med kvalificerad majoritet, även när mitt lands regering motsätter sig beslutet."
 POL18,"Problem som klimatförändringar och internationellt skatteundandragande kan lösas med nationell politik, utan internationellt samarbete och politisk integration."
 POL19,Att ge ut gemensamma europeiska lån är ett viktigt och önskvärt steg för den framtida europeiska integrationen.
-POL20,Utvecklade länder har ingen moralisk skyldighet att ta emot flyktingar som flyr sitt land på grund av exempelvis krig eller klimatförändringar.
+POL20,"Utvecklade länder har ingen moralisk skyldighet att ta emot flyktingar från krig om det sätter en viss press på deras offentliga tjänster."

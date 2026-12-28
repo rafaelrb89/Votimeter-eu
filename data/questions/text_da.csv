@@ -1,8 +1,8 @@
 id,text
-ECO01,"Staten bør finansiere offentlige ydelser som sundhed og uddannelse, men så vidt muligt overlade selve leveringen til private udbydere, der konkurrerer med hinanden."
-ECO02,"Offentlig-private partnerskaber er ikke et nyttigt redskab for landet."
-ECO03,"Det er bedre at sikre mere generøse og længerevarende dagpenge, også selv om det mindsker tilskyndelsen til straks at søge arbejde."
-ECO04,"Der er en række infrastrukturer og virksomheder, der bør forblive offentlige, fordi de er strategisk vigtige for landets suverænitet."
+ECO01,"Når staten finansierer ydelser som sundhed og uddannelse, bør den så vidt muligt foretrække konkurrerende private udbydere frem for direkte offentlig levering."
+ECO02,"Offentlig-private partnerskaber bør spille en vigtig rolle i leveringen af offentlige ydelser og infrastruktur."
+ECO03,"Staten bør garantere mere generøse og længerevarende arbejdsløshedsydelser, selv om det mindsker tilskyndelsen til at søge arbejde med det samme."
+ECO04,"Staten bør eje vigtig infrastruktur og virksomheder i strategiske sektorer som energi, transport og kommunikation."
 ECO05,"Når statsgælden er høj, bør det have forrang at nedbringe den frem for at hæve lønningerne i den offentlige sektor og de sociale ydelser."
 ECO06,Mindre jobbeskyttelse ville give virksomhederne større lyst til at ansætte og dermed sætte gang i økonomien og jobskabelsen.
 ECO07,"Staten bør bruge skattefordele til at styre forbrug eller investeringer mod strategiske mål, selv om skattesystemet bliver mere kompliceret."
@@ -36,7 +36,7 @@ SOC14,"Indvandrere bør være forpligtet til at lære værtslandets sprog, også
 SOC15,Indvandrere bør ikke have de samme juridiske og borgerlige rettigheder som den oprindelige befolkning.
 SOC16,"At investere i teknologiske fremskridt (som ren energi, energieffektivitet og elbiler) – ikke at forbruge mindre – er den bedste måde at bekæmpe klimaforandringerne og beskytte miljøet på."
 SOC17,"Generelt bør udviklingen af nye teknologier begrænses, så længe der ikke er rimelige garantier for, at deres virkninger på samfundet bliver positive."
-SOC18,"Risiciene ved udviklingen af kunstig intelligens er så store, at dens samfundsmæssige omkostninger selv med den bedst mulige regulering vil overstige fordelene."
+SOC18,"Selv med den bedst mulige regulering vil udviklingen af kunstig intelligens gøre samfundet mere skade end gavn."
 SOC19,Vi bør satse på genmodificerede organismer (GMO) og udforske andre former for genteknologi.
 SOC20,"Når der laves love om sundhed og medicin, bør videnskabelig evidens gå forud for tradition og religiøs overbevisning."
 POL01,Magtens tredeling er vigtigere end hurtige politiske beslutninger.
@@ -51,11 +51,11 @@ POL09,"Ytringsfriheden bør beskyttes, også når den krænker undertrykte mindr
 POL10,"Udbredt brug af kameraer med ansigtsgenkendelse i det offentlige rum er acceptabelt, hvis det i væsentlig grad bidrager til at mindske kriminaliteten."
 POL11,"Det er vigtigere at sikre, at kriminelle og korrupte bliver fanget og straffet, end at sikre, at uskyldige ikke uretmæssigt retsforfølges eller dømmes."
 POL12,"EU bør støtte liberale demokratier, der udsættes for aggression fra autokratiske regimer, militært, selv hvis det medfører betydelige økonomiske omkostninger og en risiko for, at konflikten eskalerer."
-POL13,"Den bedste måde at løse komplekse diplomatiske spørgsmål som konflikten mellem Israel og Palæstina på er, at det internationale samfund styrker internationale organisationer som FN."
-POL14,"Økonomiske sanktioner er en god måde at fordømme udenrigspolitiske handlinger, vi er uenige i, og at fremme landets værdier internationalt."
+POL13,"Internationale organisationer som FN bør få større myndighed til at løse konflikter mellem lande, selv om det begrænser de nationale regeringers frihed til at handle selvstændigt."
+POL14,"Lande bør indføre økonomiske sanktioner mod udenlandske regeringer, der groft krænker deres værdier, selv når det skader deres egen økonomi."
 POL15,"Militære alliancer med lande med lignende værdier, som NATO, er den bedste garanti for varig fred, selv om det i værste fald betyder at blive trukket ind i en krig."
-POL16,"Medlemskabet af EU har været gavnligt, og yderligere europæisk integration er ønskværdig, selv om det indebærer større overdragelse af national suverænitet."
+POL16,"EU bør få større beslutningskompetence, selv om det kræver, at medlemslandene overdrager mere af deres nationale suverænitet."
 POL17,"Det bør være muligt at træffe EU's udenrigspolitiske beslutninger med kvalificeret flertal, også når mit lands regering er imod."
 POL18,Problemer som klimaforandringer og international skatteunddragelse kan løses med national politik uden internationalt samarbejde og politisk integration.
 POL19,Udstedelse af fælles europæisk gæld er et vigtigt og ønskværdigt skridt i den fremtidige europæiske integration.
-POL20,"Udviklede lande har ingen moralsk forpligtelse til at tage imod flygtninge, der flygter fra deres land på grund af fx krig eller klimaforandringer."
+POL20,"Udviklede lande har ingen moralsk pligt til at modtage flygtninge fra krig, hvis det lægger et vist pres på deres offentlige ydelser."
