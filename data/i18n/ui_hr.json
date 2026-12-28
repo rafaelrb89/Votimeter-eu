@@ -157,5 +157,9 @@
   "web_axis_liberal": "Politika",
   "web_axis_international": "Međunarodna politika",
   "axis_liberal_desc": "**Politika**: Mjeri potporu diobi vlasti, neovisnim institucijama i osobnim slobodama nasuprot snažnom vodstvu, redu i kažnjavanju.",
-  "axis_international_desc": "**Međunarodna politika**: Mjeri potporu međunarodnoj suradnji, savezima i europskoj integraciji nasuprot nacionalnom suverenitetu i držanju po strani od svjetskih zbivanja."
+  "axis_international_desc": "**Međunarodna politika**: Mjeri potporu međunarodnoj suradnji, savezima i europskoj integraciji nasuprot nacionalnom suverenitetu i držanju po strani od svjetskih zbivanja.",
+  "web_compass_x": "Vodoravna os",
+  "web_compass_y": "Okomita os",
+  "web_compass_caption_custom": "Vodoravno: {x}. Okomito: {y}. Vaš položaj je zlatni trokut.",
+  "web_compass_no_you_axes": "Vaš položaj nije prikazan jer ste odgovorili na premalo pitanja o: {axes}."
 }

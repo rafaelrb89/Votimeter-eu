@@ -157,5 +157,9 @@
   "web_axis_liberal": "Politiikka",
   "web_axis_international": "Kansainvälinen politiikka",
   "axis_liberal_desc": "**Politiikka**: Mittaa vallanjaon, riippumattomien instituutioiden ja yksilönvapauksien kannatusta suhteessa vahvaan johtajuuteen, järjestykseen ja rangaistuksiin.",
-  "axis_international_desc": "**Kansainvälinen politiikka**: Mittaa kansainvälisen yhteistyön, liittoumien ja Euroopan yhdentymisen kannatusta suhteessa kansalliseen itsemääräämisoikeuteen ja maailman asioista pidättäytymiseen."
+  "axis_international_desc": "**Kansainvälinen politiikka**: Mittaa kansainvälisen yhteistyön, liittoumien ja Euroopan yhdentymisen kannatusta suhteessa kansalliseen itsemääräämisoikeuteen ja maailman asioista pidättäytymiseen.",
+  "web_compass_x": "Vaaka-akseli",
+  "web_compass_y": "Pystyakseli",
+  "web_compass_caption_custom": "Vaaka: {x}. Pysty: {y}. Sijaintisi on kultainen kolmio.",
+  "web_compass_no_you_axes": "Sijaintiasi ei näytetä, koska vastasit liian harvaan kysymykseen aiheesta: {axes}."
 }

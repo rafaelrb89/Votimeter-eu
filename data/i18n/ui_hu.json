@@ -157,5 +157,9 @@
   "web_axis_liberal": "Politika",
   "web_axis_international": "Nemzetközi politika",
   "axis_liberal_desc": "**Politika**: A fékek és ellensúlyok, a független intézmények és az egyéni szabadságjogok támogatását méri az erős vezetéssel, a renddel és a büntetéssel szemben.",
-  "axis_international_desc": "**Nemzetközi politika**: A nemzetközi együttműködés, a szövetségek és az európai integráció támogatását méri a nemzeti szuverenitással és a világügyektől való távolmaradással szemben."
+  "axis_international_desc": "**Nemzetközi politika**: A nemzetközi együttműködés, a szövetségek és az európai integráció támogatását méri a nemzeti szuverenitással és a világügyektől való távolmaradással szemben.",
+  "web_compass_x": "Vízszintes tengely",
+  "web_compass_y": "Függőleges tengely",
+  "web_compass_caption_custom": "Vízszintes: {x}. Függőleges: {y}. Az Ön helye az arany háromszög.",
+  "web_compass_no_you_axes": "Az Ön helye nem látható, mert túl kevés kérdésre válaszolt ebben: {axes}."
 }

@@ -157,5 +157,9 @@
   "web_axis_liberal": "Político",
   "web_axis_international": "Internacional",
   "axis_liberal_desc": "**Político**: Mede o apoio aos pesos e contrapesos, às instituições independentes e às liberdades individuais, face à liderança forte, à ordem e à punição.",
-  "axis_international_desc": "**Internacional**: Mede o apoio à cooperação internacional, às alianças e à integração europeia, face à soberania nacional e ao afastamento dos assuntos mundiais."
+  "axis_international_desc": "**Internacional**: Mede o apoio à cooperação internacional, às alianças e à integração europeia, face à soberania nacional e ao afastamento dos assuntos mundiais.",
+  "web_compass_x": "Eixo horizontal",
+  "web_compass_y": "Eixo vertical",
+  "web_compass_caption_custom": "Horizontal: {x}. Vertical: {y}. A sua posição é o triângulo dourado.",
+  "web_compass_no_you_axes": "A sua posição não aparece porque respondeu a poucas perguntas sobre: {axes}."
 }

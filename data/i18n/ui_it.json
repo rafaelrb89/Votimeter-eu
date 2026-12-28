@@ -157,5 +157,9 @@
   "web_axis_liberal": "Politico",
   "web_axis_international": "Internazionale",
   "axis_liberal_desc": "**Politico**: Misura il sostegno a pesi e contrappesi, istituzioni indipendenti e libertà individuali, rispetto a una leadership forte, all'ordine e alla punizione.",
-  "axis_international_desc": "**Internazionale**: Misura il sostegno alla cooperazione internazionale, alle alleanze e all'integrazione europea, rispetto alla sovranità nazionale e al disimpegno dagli affari mondiali."
+  "axis_international_desc": "**Internazionale**: Misura il sostegno alla cooperazione internazionale, alle alleanze e all'integrazione europea, rispetto alla sovranità nazionale e al disimpegno dagli affari mondiali.",
+  "web_compass_x": "Asse orizzontale",
+  "web_compass_y": "Asse verticale",
+  "web_compass_caption_custom": "Orizzontale: {x}. Verticale: {y}. La tua posizione è il triangolo dorato.",
+  "web_compass_no_you_axes": "La tua posizione non è mostrata perché hai risposto a troppe poche domande su: {axes}."
 }
