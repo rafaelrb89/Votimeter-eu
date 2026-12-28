@@ -9,6 +9,7 @@
   "entity_label": "Stranka",
   "leader_label": "Predsednik/-i (2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Sedeži v Sejmu po poslanskih skupinah, stanje decembra 2026, od leve proti desni. Skupine, ki jih v testu ni (npr. Rozwój Plus in Centrum), ter nepovezani poslanci so prikazani kot Drugi. 460 poslancev.",
-  "unaffiliated_label": "Drugi"
+  "hemicycle_note": "Sedeži v Sejmu po poslanskih skupinah, stanje decembra 2026, od leve proti desni. Nepovezani poslanci so prikazani kot Drugi. 460 poslancev.",
+  "unaffiliated_label": "Drugi",
+  "parties": {}
 }

@@ -9,7 +9,7 @@
   "entity_label": "Party",
   "leader_label": "Leader(s) (as of 2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Seats in the Sejm by parliamentary group, as of December 2026, arranged left to right. Groups that are not in the test (such as Rozwój Plus and Centrum) and unaffiliated MPs are shown as Other. 460 members.",
+  "hemicycle_note": "Seats in the Sejm by parliamentary group, as of December 2026, arranged left to right. Unaffiliated MPs are shown as Other. 460 members.",
   "unaffiliated_label": "Other",
   "parties": {
     "Razem": {
@@ -52,6 +52,16 @@
       "description": "Poland 2050, a centrist party founded by TV presenter Szymon Hołownia, part of the governing coalition.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Poland%202050"
     },
+    "Centrum": {
+      "name": "Unia Centrum",
+      "leader": "Paulina Hennig-Kloska (Chair)",
+      "founded": "2026",
+      "spectrum": "Centre",
+      "ideologies": "Centrism, Economic liberalism, Pro-Europeanism",
+      "priorities": "Competitive economy and entrepreneurship, Energy transition, Efficient state, Poland's standing in the EU",
+      "description": "Centre Union, founded in 2026 by Paulina Hennig-Kloska after the split of Polska 2050. Centrist and economically liberal, it is part of the governing coalition.",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Centre%20Union%20Poland"
+    },
     "KO": {
       "name": "Koalicja Obywatelska",
       "leader": "Donald Tusk (Prime Minister)",
@@ -72,6 +82,16 @@
       "description": "Polish People's Party, an agrarian Christian-democratic party whose leader is defence minister.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Polish%20People%27s%20Party"
     },
+    "Rozwój Plus": {
+      "name": "Rozwój Plus",
+      "leader": "Mateusz Morawiecki (Chair)",
+      "founded": "2026",
+      "spectrum": "Right",
+      "ideologies": "National conservatism, State-led development, Atlanticism",
+      "priorities": "Investment and economic development, Controlled migration and assimilation, Defence, Poland's weight in the EU",
+      "description": "Development Plus, the movement of former prime minister Mateusz Morawiecki, formed in July 2026 by MPs who left Law and Justice. It plans to run on its own in the 2027 election.",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Rozw%C3%B3j%20Plus"
+    },
     "PiS": {
       "name": "Prawo i Sprawiedliwość",
       "leader": "Jarosław Kaczyński (Chair)",
@@ -81,6 +101,16 @@
       "priorities": "Traditional family values, National sovereignty, Defence and support for Ukraine, Welfare state",
       "description": "Law and Justice, which governed from 2015 to 2023; national-conservative with generous family benefits, in conflict with the EU over judicial reforms.",
       "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Law%20and%20Justice"
+    },
+    "DB": {
+      "name": "Demokracja Bezpośrednia",
+      "leader": "Jarosław Sachajko (Chair), with Paweł Kukiz",
+      "founded": "2024 (parliamentary circle)",
+      "spectrum": "Right",
+      "ideologies": "Direct democracy, Agrarianism, Conservatism",
+      "priorities": "Referendums and citizens' initiatives, Electoral reform, Farmers' interests, Reform of the political system",
+      "description": "Direct Democracy, the parliamentary circle of Paweł Kukiz, Jarosław Sachajko and Jan Krzysztof Ardanowski, focused on direct democracy and agriculture.",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special:Search?search=Demokracja%20Bezpo%C5%9Brednia"
     },
     "Konfederacja": {
       "name": "Konfederacja Wolność i Niepodległość",

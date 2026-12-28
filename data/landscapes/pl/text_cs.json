@@ -9,6 +9,7 @@
   "entity_label": "Strana",
   "leader_label": "Předseda/předsedové (2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Mandáty v Sejmu podle poslaneckých klubů, stav k prosinci 2026, zleva doprava. Skupiny, které v testu nejsou (např. Rozwój Plus a Centrum), a nezařazení poslanci jsou uvedeni jako Ostatní. 460 poslanců.",
-  "unaffiliated_label": "Ostatní"
+  "hemicycle_note": "Mandáty v Sejmu podle poslaneckých klubů, stav k prosinci 2026, zleva doprava. Nezařazení poslanci jsou uvedeni jako Ostatní. 460 poslanců.",
+  "unaffiliated_label": "Ostatní",
+  "parties": {}
 }

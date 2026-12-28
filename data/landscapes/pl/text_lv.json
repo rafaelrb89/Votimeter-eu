@@ -9,6 +9,7 @@
   "entity_label": "Partija",
   "leader_label": "Vadītājs(-i) (2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Vietas Sejmā pa frakcijām 2026. gada decembrī, no kreisās uz labo pusi. Grupas, kuru nav testā (piemēram, Rozwój Plus un Centrum), un pie frakcijām nepiederošie deputāti parādīti kā Citi. 460 deputāti.",
-  "unaffiliated_label": "Citi"
+  "hemicycle_note": "Vietas Sejmā pa frakcijām 2026. gada decembrī, no kreisās uz labo pusi. Pie frakcijām nepiederošie deputāti parādīti kā Citi. 460 deputāti.",
+  "unaffiliated_label": "Citi",
+  "parties": {}
 }

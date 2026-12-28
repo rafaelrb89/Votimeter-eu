@@ -9,6 +9,7 @@
   "entity_label": "Stranka",
   "leader_label": "Predsjednik/ci (2025.)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Mandati u Sejmu po zastupničkim klubovima, stanje u prosincu 2026., slijeva nadesno. Skupine koje nisu u testu (npr. Rozwój Plus i Centrum) i nezavisni zastupnici prikazani su kao Ostali. 460 zastupnika.",
-  "unaffiliated_label": "Ostali"
+  "hemicycle_note": "Mandati u Sejmu po zastupničkim klubovima, stanje u prosincu 2026., slijeva nadesno. Nezavisni zastupnici prikazani su kao Ostali. 460 zastupnika.",
+  "unaffiliated_label": "Ostali",
+  "parties": {}
 }

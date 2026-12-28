@@ -9,6 +9,7 @@
   "entity_label": "Parti",
   "leader_label": "Partiledare (2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Mandat i Sejm per partigrupp, december 2026, från vänster till höger. Grupper som inte finns i testet (som Rozwój Plus och Centrum) och politiska vildar visas som Övriga. 460 ledamöter.",
-  "unaffiliated_label": "Övriga"
+  "hemicycle_note": "Mandat i Sejm per partigrupp, december 2026, från vänster till höger. Politiska vildar visas som Övriga. 460 ledamöter.",
+  "unaffiliated_label": "Övriga",
+  "parties": {}
 }

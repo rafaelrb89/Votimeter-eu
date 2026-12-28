@@ -9,6 +9,7 @@
   "entity_label": "Puolue",
   "leader_label": "Puheenjohtaja(t) (2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Paikat Sejmissä eduskuntaryhmittäin joulukuussa 2026, vasemmalta oikealle. Ryhmät, jotka eivät ole testissä (kuten Rozwój Plus ja Centrum), sekä sitoutumattomat edustajat näytetään kohdassa Muut. 460 edustajaa.",
-  "unaffiliated_label": "Muut"
+  "hemicycle_note": "Paikat Sejmissä eduskuntaryhmittäin joulukuussa 2026, vasemmalta oikealle. Sitoutumattomat edustajat näytetään kohdassa Muut. 460 edustajaa.",
+  "unaffiliated_label": "Muut",
+  "parties": {}
 }

@@ -9,6 +9,7 @@
   "entity_label": "Partid",
   "leader_label": "Lider(i) (2025)",
   "hashtags": "Votimeter,Poland",
-  "hemicycle_note": "Mandate în Sejm pe grupuri parlamentare, în decembrie 2026, de la stânga la dreapta. Grupurile care nu apar în test (precum Rozwój Plus și Centrum) și deputații neafiliați sunt afișați la Alții. 460 de membri.",
-  "unaffiliated_label": "Alții"
+  "hemicycle_note": "Mandate în Sejm pe grupuri parlamentare, în decembrie 2026, de la stânga la dreapta. Deputații neafiliați sunt afișați la Alții. 460 de membri.",
+  "unaffiliated_label": "Alții",
+  "parties": {}
 }
