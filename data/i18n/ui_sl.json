@@ -170,5 +170,10 @@
   "web_img_me": "Jaz",
   "web_share_preview_alt": "Predogled slike za deljenje",
   "web_share_preview_caption": "To sliko boste delili",
-  "web_compass_caption_two": "Dva pogleda na vaš položaj: gospodarstvo × družba ter politika × mednarodne zadeve. Vaš položaj je zlati trikotnik."
+  "web_compass_caption_two": "Dva pogleda na vaš položaj: gospodarstvo × družba ter politika × mednarodne zadeve. Vaš položaj je zlati trikotnik.",
+  "web_label_language": "Jezik:",
+  "web_label_parliament": "Parlament:",
+  "web_home_change_hint": "Druga država ali Evropski parlament? Izberite v meniju **Parlament** na vrhu.",
+  "web_results_change_hint": "Primerjajte se s strankami druge države: izberite jo v meniju **Parlament** na vrhu. Vaši odgovori ostanejo shranjeni, testa vam ni treba ponoviti.",
+  "web_change": "Spremeni"
 }

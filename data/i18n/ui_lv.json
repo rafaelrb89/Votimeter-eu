@@ -170,5 +170,10 @@
   "web_img_me": "Es",
   "web_share_preview_alt": "Kopīgojamā attēla priekšskatījums",
   "web_share_preview_caption": "Šo attēlu jūs kopīgosiet",
-  "web_compass_caption_two": "Divi skati uz jūsu pozīciju: ekonomika × sabiedrība un politika × starptautiskā joma. Jūsu pozīcija ir zelta trijstūris."
+  "web_compass_caption_two": "Divi skati uz jūsu pozīciju: ekonomika × sabiedrība un politika × starptautiskā joma. Jūsu pozīcija ir zelta trijstūris.",
+  "web_label_language": "Valoda:",
+  "web_label_parliament": "Parlaments:",
+  "web_home_change_hint": "Cita valsts vai Eiropas Parlaments? Izvēlieties to augšā izvēlnē **Parlaments**.",
+  "web_results_change_hint": "Salīdziniet sevi ar citas valsts partijām: izvēlieties to augšā izvēlnē **Parlaments**. Jūsu atbildes saglabājas, tests nav jāatkārto.",
+  "web_change": "Mainīt"
 }

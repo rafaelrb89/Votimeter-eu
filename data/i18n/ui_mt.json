@@ -170,5 +170,10 @@
   "web_img_me": "Jien",
   "web_share_preview_alt": "Dehra minn qabel tal-istampa li se taqsam",
   "web_share_preview_caption": "Din hija l-istampa li se taqsam",
-  "web_compass_caption_two": "Żewġ ħarsiet lejn fejn tinsab: ekonomija × soċjetà, u politika × affarijiet internazzjonali. Il-pożizzjoni tiegħek hija t-trijangolu tad-deheb."
+  "web_compass_caption_two": "Żewġ ħarsiet lejn fejn tinsab: ekonomija × soċjetà, u politika × affarijiet internazzjonali. Il-pożizzjoni tiegħek hija t-trijangolu tad-deheb.",
+  "web_label_language": "Lingwa:",
+  "web_label_parliament": "Parlament:",
+  "web_home_change_hint": "Pajjiż ieħor, jew il-Parlament Ewropew? Agħżel fil-menu **Parlament** fuq nett.",
+  "web_results_change_hint": "Qabbel lilek innifsek mal-partiti ta' pajjiż ieħor: agħżlu fil-menu **Parlament** fuq nett. It-tweġibiet tiegħek jinżammu, m'hemmx bżonn terġa' tagħmel it-test.",
+  "web_change": "Ibdel"
 }

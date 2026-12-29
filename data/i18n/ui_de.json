@@ -170,5 +170,10 @@
   "web_img_me": "Ich",
   "web_share_preview_alt": "Vorschau des Bildes zum Teilen",
   "web_share_preview_caption": "Dieses Bild teilen Sie",
-  "web_compass_caption_two": "Zwei Blicke auf Ihre Position: Wirtschaft × Gesellschaft sowie Politik × Internationales. Ihre Position ist das goldene Dreieck."
+  "web_compass_caption_two": "Zwei Blicke auf Ihre Position: Wirtschaft × Gesellschaft sowie Politik × Internationales. Ihre Position ist das goldene Dreieck.",
+  "web_label_language": "Sprache:",
+  "web_label_parliament": "Parlament:",
+  "web_home_change_hint": "Ein anderes Land oder das Europäische Parlament? Wählen Sie es oben im Menü **Parlament**.",
+  "web_results_change_hint": "Vergleichen Sie sich mit den Parteien eines anderen Landes: Wählen Sie es oben im Menü **Parlament**. Ihre Antworten bleiben erhalten, Sie müssen den Test nicht wiederholen.",
+  "web_change": "Ändern"
 }

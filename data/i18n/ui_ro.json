@@ -170,5 +170,10 @@
   "web_img_me": "Eu",
   "web_share_preview_alt": "Previzualizarea imaginii de distribuit",
   "web_share_preview_caption": "Aceasta este imaginea pe care o veți distribui",
-  "web_compass_caption_two": "Două perspective asupra poziției dumneavoastră: economic × social și politic × internațional. Poziția dumneavoastră este triunghiul auriu."
+  "web_compass_caption_two": "Două perspective asupra poziției dumneavoastră: economic × social și politic × internațional. Poziția dumneavoastră este triunghiul auriu.",
+  "web_label_language": "Limbă:",
+  "web_label_parliament": "Parlament:",
+  "web_home_change_hint": "Altă țară sau Parlamentul European? Alegeți din meniul **Parlament** de sus.",
+  "web_results_change_hint": "Comparați-vă cu partidele altei țări: alegeți-o din meniul **Parlament** de sus. Răspunsurile se păstrează, așa că nu trebuie să refaceți testul.",
+  "web_change": "Schimbați"
 }

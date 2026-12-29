@@ -170,5 +170,10 @@
   "web_img_me": "Ja",
   "web_share_preview_alt": "Podgląd obrazu do udostępnienia",
   "web_share_preview_caption": "Ten obraz zostanie udostępniony",
-  "web_compass_caption_two": "Dwa spojrzenia na Twoją pozycję: gospodarka × społeczeństwo oraz polityka × sprawy międzynarodowe. Twoja pozycja to złoty trójkąt."
+  "web_compass_caption_two": "Dwa spojrzenia na Twoją pozycję: gospodarka × społeczeństwo oraz polityka × sprawy międzynarodowe. Twoja pozycja to złoty trójkąt.",
+  "web_label_language": "Język:",
+  "web_label_parliament": "Parlament:",
+  "web_home_change_hint": "Inny kraj albo Parlament Europejski? Wybierz go w menu **Parlament** u góry.",
+  "web_results_change_hint": "Porównaj się z partiami innego kraju: wybierz go w menu **Parlament** u góry. Odpowiedzi zostaną zachowane, więc nie trzeba powtarzać testu.",
+  "web_change": "Zmień"
 }

@@ -170,5 +170,10 @@
   "web_img_me": "Jag",
   "web_share_preview_alt": "Förhandsvisning av bilden som delas",
   "web_share_preview_caption": "Det är den här bilden du delar",
-  "web_compass_caption_two": "Två vyer av var du står: ekonomi × samhälle och politik × internationellt. Din position är den gyllene triangeln."
+  "web_compass_caption_two": "Två vyer av var du står: ekonomi × samhälle och politik × internationellt. Din position är den gyllene triangeln.",
+  "web_label_language": "Språk:",
+  "web_label_parliament": "Parlament:",
+  "web_home_change_hint": "Ett annat land, eller Europaparlamentet? Välj det i menyn **Parlament** högst upp.",
+  "web_results_change_hint": "Jämför dig med ett annat lands partier: välj det i menyn **Parlament** högst upp. Dina svar sparas, så du behöver inte göra om testet.",
+  "web_change": "Ändra"
 }

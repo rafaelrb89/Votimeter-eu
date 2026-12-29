@@ -170,5 +170,10 @@
   "web_img_me": "Ik",
   "web_share_preview_alt": "Voorbeeld van de afbeelding om te delen",
   "web_share_preview_caption": "Dit is de afbeelding die je deelt",
-  "web_compass_caption_two": "Twee blikken op je positie: economisch × sociaal, en politiek × internationaal. Jouw positie is de gouden driehoek."
+  "web_compass_caption_two": "Twee blikken op je positie: economisch × sociaal, en politiek × internationaal. Jouw positie is de gouden driehoek.",
+  "web_label_language": "Taal:",
+  "web_label_parliament": "Parlement:",
+  "web_home_change_hint": "Een ander land, of het Europees Parlement? Kies het bovenaan in het menu **Parlement**.",
+  "web_results_change_hint": "Vergelijk jezelf met de partijen van een ander land: kies het bovenaan in het menu **Parlement**. Je antwoorden blijven bewaard, dus je hoeft de test niet opnieuw te doen.",
+  "web_change": "Wijzigen"
 }

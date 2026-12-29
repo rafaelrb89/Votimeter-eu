@@ -170,5 +170,10 @@
   "web_img_me": "Minä",
   "web_share_preview_alt": "Esikatselu jaettavasta kuvasta",
   "web_share_preview_caption": "Tämän kuvan jaat",
-  "web_compass_caption_two": "Kaksi näkymää sijaintiisi: talous × arvot sekä politiikka × kansainvälisyys. Sijaintisi on kultainen kolmio."
+  "web_compass_caption_two": "Kaksi näkymää sijaintiisi: talous × arvot sekä politiikka × kansainvälisyys. Sijaintisi on kultainen kolmio.",
+  "web_label_language": "Kieli:",
+  "web_label_parliament": "Parlamentti:",
+  "web_home_change_hint": "Toinen maa tai Euroopan parlamentti? Valitse se yläreunan **Parlamentti**-valikosta.",
+  "web_results_change_hint": "Vertaa itseäsi toisen maan puolueisiin: valitse maa yläreunan **Parlamentti**-valikosta. Vastauksesi säilyvät, joten testiä ei tarvitse tehdä uudelleen.",
+  "web_change": "Vaihda"
 }
