@@ -158,9 +158,6 @@
   "web_axis_international": "Mezinárodní politika",
   "axis_liberal_desc": "**Politika**: Měří podporu brzd a protivah, nezávislých institucí a osobních svobod oproti silnému vedení, pořádku a trestu.",
   "axis_international_desc": "**Mezinárodní politika**: Měří podporu mezinárodní spolupráce, spojenectví a evropské integrace oproti národní suverenitě a odstupu od světového dění.",
-  "web_compass_x": "Vodorovná osa",
-  "web_compass_y": "Svislá osa",
-  "web_compass_caption_custom": "Vodorovně: {x}. Svisle: {y}. Vaše pozice je zlatý trojúhelník.",
   "web_compass_no_you_axes": "Vaše pozice není zobrazena, protože jste odpověděli na příliš málo otázek v oblasti: {axes}.",
   "web_share_download": "Stáhnout obrázek",
   "web_share_image": "Sdílet obrázek",
@@ -172,5 +169,6 @@
   "web_img_headline_tie": "Stejně blízko mám k: {party}",
   "web_img_me": "Já",
   "web_share_preview_alt": "Náhled obrázku ke sdílení",
-  "web_share_preview_caption": "Tento obrázek budete sdílet"
+  "web_share_preview_caption": "Tento obrázek budete sdílet",
+  "web_compass_caption_two": "Dva pohledy na vaši pozici: ekonomika × společnost a politika × mezinárodní vztahy. Vaše pozice je zlatý trojúhelník."
 }

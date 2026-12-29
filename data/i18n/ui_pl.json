@@ -158,9 +158,6 @@
   "web_axis_international": "Polityka międzynarodowa",
   "axis_liberal_desc": "**Polityka**: Mierzy poparcie dla trójpodziału władzy, niezależnych instytucji i wolności osobistych w opozycji do silnego przywództwa, porządku i kary.",
   "axis_international_desc": "**Polityka międzynarodowa**: Mierzy poparcie dla współpracy międzynarodowej, sojuszy i integracji europejskiej w opozycji do suwerenności narodowej i trzymania się z dala od spraw świata.",
-  "web_compass_x": "Oś pozioma",
-  "web_compass_y": "Oś pionowa",
-  "web_compass_caption_custom": "Poziomo: {x}. Pionowo: {y}. Twoja pozycja to złoty trójkąt.",
   "web_compass_no_you_axes": "Twoja pozycja nie jest pokazana, ponieważ odpowiedziano na zbyt mało pytań w obszarze: {axes}.",
   "web_share_download": "Pobierz obraz",
   "web_share_image": "Udostępnij obraz",
@@ -172,5 +169,6 @@
   "web_img_headline_tie": "Jestem równie blisko: {party}",
   "web_img_me": "Ja",
   "web_share_preview_alt": "Podgląd obrazu do udostępnienia",
-  "web_share_preview_caption": "Ten obraz zostanie udostępniony"
+  "web_share_preview_caption": "Ten obraz zostanie udostępniony",
+  "web_compass_caption_two": "Dwa spojrzenia na Twoją pozycję: gospodarka × społeczeństwo oraz polityka × sprawy międzynarodowe. Twoja pozycja to złoty trójkąt."
 }

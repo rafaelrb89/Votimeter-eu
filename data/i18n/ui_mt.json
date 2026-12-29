@@ -158,9 +158,6 @@
   "web_axis_international": "Politika internazzjonali",
   "axis_liberal_desc": "**Politika**: Ikejjel l-appoġġ għall-kontrolli u l-bilanċi, l-istituzzjonijiet indipendenti u l-libertajiet individwali, kontra tmexxija qawwija, ordni u kastig.",
   "axis_international_desc": "**Politika internazzjonali**: Ikejjel l-appoġġ għall-kooperazzjoni internazzjonali, l-alleanzi u l-integrazzjoni Ewropea, kontra s-sovranità nazzjonali u ż-żamma 'l bogħod mill-affarijiet dinjija.",
-  "web_compass_x": "Ass orizzontali",
-  "web_compass_y": "Ass vertikali",
-  "web_compass_caption_custom": "Orizzontali: {x}. Vertikali: {y}. Il-pożizzjoni tiegħek hija t-trijangolu tad-deheb.",
   "web_compass_no_you_axes": "Il-pożizzjoni tiegħek ma tidhirx għax wieġibt ftit wisq mistoqsijiet dwar: {axes}.",
   "web_share_download": "Niżżel l-istampa",
   "web_share_image": "Aqsam l-istampa",
@@ -172,5 +169,6 @@
   "web_img_headline_tie": "L-eqreb partiti lejja: {party}",
   "web_img_me": "Jien",
   "web_share_preview_alt": "Dehra minn qabel tal-istampa li se taqsam",
-  "web_share_preview_caption": "Din hija l-istampa li se taqsam"
+  "web_share_preview_caption": "Din hija l-istampa li se taqsam",
+  "web_compass_caption_two": "Żewġ ħarsiet lejn fejn tinsab: ekonomija × soċjetà, u politika × affarijiet internazzjonali. Il-pożizzjoni tiegħek hija t-trijangolu tad-deheb."
 }

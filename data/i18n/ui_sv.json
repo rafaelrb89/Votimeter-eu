@@ -158,9 +158,6 @@
   "web_axis_international": "Internationell politik",
   "axis_liberal_desc": "**Politik**: Mäter stöd för maktdelning, oberoende institutioner och individuella fri- och rättigheter, mot starkt ledarskap, ordning och straff.",
   "axis_international_desc": "**Internationell politik**: Mäter stöd för internationellt samarbete, allianser och europeisk integration, mot nationell suveränitet och att hålla sig utanför världspolitiken.",
-  "web_compass_x": "Vågrät axel",
-  "web_compass_y": "Lodrät axel",
-  "web_compass_caption_custom": "Vågrätt: {x}. Lodrätt: {y}. Din position är den gyllene triangeln.",
   "web_compass_no_you_axes": "Din position visas inte eftersom du har besvarat för få frågor om: {axes}.",
   "web_share_download": "Ladda ned bild",
   "web_share_image": "Dela bild",
@@ -172,5 +169,6 @@
   "web_img_headline_tie": "Jag står lika nära {party}",
   "web_img_me": "Jag",
   "web_share_preview_alt": "Förhandsvisning av bilden som delas",
-  "web_share_preview_caption": "Det är den här bilden du delar"
+  "web_share_preview_caption": "Det är den här bilden du delar",
+  "web_compass_caption_two": "Två vyer av var du står: ekonomi × samhälle och politik × internationellt. Din position är den gyllene triangeln."
 }

@@ -158,9 +158,6 @@
   "web_axis_international": "Internationale Politik",
   "axis_liberal_desc": "**Politik**: Misst die Unterstützung für Gewaltenteilung, unabhängige Institutionen und individuelle Freiheiten gegenüber starker Führung, Ordnung und Strafe.",
   "axis_international_desc": "**Internationale Politik**: Misst die Unterstützung für internationale Zusammenarbeit, Bündnisse und europäische Integration gegenüber nationaler Souveränität und Zurückhaltung in der Weltpolitik.",
-  "web_compass_x": "Horizontale Achse",
-  "web_compass_y": "Vertikale Achse",
-  "web_compass_caption_custom": "Horizontal: {x}. Vertikal: {y}. Ihre Position ist das goldene Dreieck.",
   "web_compass_no_you_axes": "Ihre Position wird nicht angezeigt, weil Sie zu wenige Fragen beantwortet haben zu: {axes}.",
   "web_share_download": "Bild herunterladen",
   "web_share_image": "Bild teilen",
@@ -172,5 +169,6 @@
   "web_img_headline_tie": "Ich stehe {party} gleich nahe",
   "web_img_me": "Ich",
   "web_share_preview_alt": "Vorschau des Bildes zum Teilen",
-  "web_share_preview_caption": "Dieses Bild teilen Sie"
+  "web_share_preview_caption": "Dieses Bild teilen Sie",
+  "web_compass_caption_two": "Zwei Blicke auf Ihre Position: Wirtschaft × Gesellschaft sowie Politik × Internationales. Ihre Position ist das goldene Dreieck."
 }

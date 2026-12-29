@@ -158,9 +158,6 @@
   "web_axis_international": "Tarptautinė politika",
   "axis_liberal_desc": "**Politika**: Matuoja paramą valdžių atskyrimui, nepriklausomoms institucijoms ir asmens laisvėms, priešpriešinant stipriai lyderystei, tvarkai ir bausmėms.",
   "axis_international_desc": "**Tarptautinė politika**: Matuoja paramą tarptautiniam bendradarbiavimui, aljansams ir Europos integracijai, priešpriešinant nacionaliniam suverenitetui ir nesikišimui į pasaulio reikalus.",
-  "web_compass_x": "Horizontali ašis",
-  "web_compass_y": "Vertikali ašis",
-  "web_compass_caption_custom": "Horizontaliai: {x}. Vertikaliai: {y}. Jūsų padėtis – auksinis trikampis.",
   "web_compass_no_you_axes": "Jūsų padėtis nerodoma, nes atsakėte į per mažai klausimų apie: {axes}.",
   "web_share_download": "Atsisiųsti paveikslėlį",
   "web_share_image": "Bendrinti paveikslėlį",
@@ -172,5 +169,6 @@
   "web_img_headline_tie": "Man vienodai artimos: {party}",
   "web_img_me": "Aš",
   "web_share_preview_alt": "Bendrinamo paveikslėlio peržiūra",
-  "web_share_preview_caption": "Šį paveikslėlį bendrinsite"
+  "web_share_preview_caption": "Šį paveikslėlį bendrinsite",
+  "web_compass_caption_two": "Du požiūriai į jūsų padėtį: ekonomika × visuomenė ir politika × tarptautiniai reikalai. Jūsų padėtis – auksinis trikampis."
 }

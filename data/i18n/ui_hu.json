@@ -158,9 +158,6 @@
   "web_axis_international": "Nemzetközi politika",
   "axis_liberal_desc": "**Politika**: A fékek és ellensúlyok, a független intézmények és az egyéni szabadságjogok támogatását méri az erős vezetéssel, a renddel és a büntetéssel szemben.",
   "axis_international_desc": "**Nemzetközi politika**: A nemzetközi együttműködés, a szövetségek és az európai integráció támogatását méri a nemzeti szuverenitással és a világügyektől való távolmaradással szemben.",
-  "web_compass_x": "Vízszintes tengely",
-  "web_compass_y": "Függőleges tengely",
-  "web_compass_caption_custom": "Vízszintes: {x}. Függőleges: {y}. Az Ön helye az arany háromszög.",
   "web_compass_no_you_axes": "Az Ön helye nem látható, mert túl kevés kérdésre válaszolt ebben: {axes}.",
   "web_share_download": "Kép letöltése",
   "web_share_image": "Kép megosztása",
@@ -172,5 +169,6 @@
   "web_img_headline_tie": "Hozzám egyformán közel: {party}",
   "web_img_me": "Én",
   "web_share_preview_alt": "A megosztandó kép előnézete",
-  "web_share_preview_caption": "Ezt a képet fogja megosztani"
+  "web_share_preview_caption": "Ezt a képet fogja megosztani",
+  "web_compass_caption_two": "Két nézet a helyéről: gazdaság × társadalom, valamint politika × nemzetközi ügyek. Az Ön helye az arany háromszög."
 }

@@ -158,9 +158,6 @@
   "web_axis_international": "Rahvusvaheline poliitika",
   "axis_liberal_desc": "**Poliitika**: Mõõdab toetust võimude lahususele, sõltumatutele institutsioonidele ja isikuvabadustele vastandina tugevale juhtimisele, korrale ja karistusele.",
   "axis_international_desc": "**Rahvusvaheline poliitika**: Mõõdab toetust rahvusvahelisele koostööle, liitudele ja Euroopa lõimumisele vastandina rahvuslikule suveräänsusele ja maailma asjadest eemale hoidmisele.",
-  "web_compass_x": "Horisontaaltelg",
-  "web_compass_y": "Vertikaaltelg",
-  "web_compass_caption_custom": "Horisontaalselt: {x}. Vertikaalselt: {y}. Sinu asukoht on kuldne kolmnurk.",
   "web_compass_no_you_axes": "Sinu asukohta ei näidata, sest vastasid liiga vähestele küsimustele teemal: {axes}.",
   "web_share_download": "Laadi pilt alla",
   "web_share_image": "Jaga pilti",
@@ -172,5 +169,6 @@
   "web_img_headline_tie": "Mulle on võrdselt lähedal: {party}",
   "web_img_me": "Mina",
   "web_share_preview_alt": "Jagatava pildi eelvaade",
-  "web_share_preview_caption": "Seda pilti sa jagad"
+  "web_share_preview_caption": "Seda pilti sa jagad",
+  "web_compass_caption_two": "Kaks vaadet sinu asukohale: majandus × ühiskond ning poliitika × rahvusvaheline. Sinu asukoht on kuldne kolmnurk."
 }

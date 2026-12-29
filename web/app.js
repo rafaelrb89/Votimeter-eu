@@ -47,12 +47,9 @@
     answers: {},
   };
   let resumable = false;
-  let partyBasis = "same";
-  const compassAxes = () => {
-    const c = state.compass || {};
-    const x = AXES.includes(c.x) ? c.x : "economic", y = AXES.includes(c.y) && c.y !== x ? c.y : (x === "social" ? "economic" : "social");
-    return { x, y };
-  }; // "same": parties scored on the user's answered questions; "full": on all questions
+  let partyBasis = "same"; // "same": parties scored on the user's answered questions; "full": on all questions
+  // The two compasses on the results page and in the share image: together they cover all four axes.
+  const COMPASSES = [{ x: "economic", y: "social" }, { x: "liberal", y: "international" }];
 
   const view = document.getElementById("view");
   const footer = document.getElementById("footer");
@@ -555,32 +552,21 @@
     comp.className = "section";
     comp.innerHTML = `
       <div class="section-head"><h2 class="section-title">${esc(t("compass_title"))}</h2>
-        <p class="prose compass-caption"></p>
-        <div class="compass-axes">
-          ${["x", "y"].map((k) => `<label class="select-wrap compass-pick"><span class="sr">${esc(t("web_compass_" + k))}</span>
-            <span class="compass-pick-label" aria-hidden="true">${esc(t("web_compass_" + k))}</span>
-            <select data-compass="${k}">${AXES.map((a) => `<option value="${a}">${esc(t("web_axis_" + a))}</option>`).join("")}</select></label>`).join("")}
-        </div>
+        <p class="prose">${esc(t("web_compass_caption_two"))}</p>
         ${partial ? `<p class="note same-basis">${esc(t("web_parties_same_questions", { n }))}</p>
           <label class="basis-toggle"><input type="checkbox" class="basis-input"${partyBasis === "full" ? " checked" : ""}>
             <span>${esc(t("web_show_full_positions", { m: allIds().length }))}</span></label>` : ""}</div>
-      <figure class="compass" style="margin:0"></figure>
-      <p class="small compass-no-you" hidden></p>`;
+      <div class="compass-pair">
+        ${COMPASSES.map(({ x, y }) => {
+          const missing = [x, y].filter((a) => you[a] === null);
+          return `<div class="compass-cell">
+            <h3 class="compass-heading">${esc(t("web_axis_" + x))} × ${esc(t("web_axis_" + y))}</h3>
+            <figure class="compass" data-x="${x}" data-y="${y}" style="margin:0"></figure>
+            ${missing.length ? `<p class="small">${esc(t("web_compass_no_you_axes", { axes: listText(missing.map((a) => t("web_axis_" + a))) }))}</p>` : ""}
+          </div>`;
+        }).join("")}
+      </div>`;
     view.appendChild(comp);
-    const describeCompass = () => {
-      const { x, y } = compassAxes();
-      const isDefault = x === "economic" && y === "social";
-      comp.querySelector(".compass-caption").textContent = isDefault
-        ? t("web_compass_caption")
-        : t("web_compass_caption_custom", { x: t("web_axis_" + x), y: t("web_axis_" + y) });
-      comp.querySelector('[data-compass="x"]').value = x;
-      comp.querySelector('[data-compass="y"]').value = y;
-      const missing = [x, y].filter((a) => you[a] === null);
-      const note = comp.querySelector(".compass-no-you");
-      note.hidden = !missing.length;
-      note.textContent = !missing.length ? "" : isDefault ? t("web_compass_no_you")
-        : t("web_compass_no_you_axes", { axes: listText(missing.map((a) => t("web_axis_" + a))) });
-    };
 
     const dims = document.createElement("section");
     dims.className = "section";
@@ -617,10 +603,10 @@
     view.appendChild(dims);
     const drawCharts = () => {
       const ps = partiesFor(partyBasis), subPs = subPartiesFor(partyBasis);
-      const fig = comp.querySelector(".compass");
-      fig.innerHTML = "";
-      drawCompass(fig, you, ps, compassAxes());
-      describeCompass();
+      comp.querySelectorAll(".compass[data-x]").forEach((fig) => {
+        fig.innerHTML = "";
+        drawCompass(fig, you, ps, { x: fig.dataset.x, y: fig.dataset.y });
+      });
       dims.querySelectorAll(".strip-plot").forEach((el) => { el.innerHTML = ""; });
       dims.querySelectorAll(".strip-plot[data-axis]").forEach((el) => drawStrip(el, el.dataset.axis, you, ps, t("web_axis_" + el.dataset.axis)));
       dims.querySelectorAll(".strip-plot[data-sub]").forEach((el) => drawStrip(el, el.dataset.sub, subYou, subPs, subLabel(el.dataset.sub)));
@@ -628,17 +614,6 @@
     drawCharts();
     const toggle = comp.querySelector(".basis-input");
     if (toggle) toggle.addEventListener("change", () => { partyBasis = toggle.checked ? "full" : "same"; drawCharts(); });
-    comp.querySelectorAll("select[data-compass]").forEach((sel) => sel.addEventListener("change", () => {
-      const cur = compassAxes(), k = sel.dataset.compass, other = k === "x" ? "y" : "x";
-      const next = { ...cur, [k]: sel.value };
-      if (next[other] === next[k]) next[other] = cur[k]; // picking the other axis's value swaps them
-      state.compass = next;
-      save();
-      const fig = comp.querySelector(".compass");
-      fig.innerHTML = "";
-      drawCompass(fig, you, partiesFor(partyBasis), compassAxes());
-      describeCompass();
-    }));
 
     // 4. Group details
     const scoreOf = Object.fromEntries(ranking.map((r) => [r.code, r.score]));
@@ -736,7 +711,7 @@
         title: lt("short_name"),
         national: top,
         europe: state.landscape === "eu" || !eu ? null : { title: textOf(eu, "short_name"), top: topOf(eu, affinity(answers, eu)) },
-        compass: { axes: compassAxes(), you, parties: ps.map((p) => ({ ...p, top: topCodes.includes(p.code) })) },
+        compass: { you, parties: ps.map((p) => ({ ...p, top: topCodes.includes(p.code) })) },
         profileTitle: full ? t("subaxes_title") : t("web_dimensions_title"),
         groups: AXES.map((a) => ({ title: t("web_axis_" + a),
           lines: full ? DATA.subaxes.filter((sub) => subAxis(sub) === a).map((sub) => line(sub.id, subYou[sub.id], pick(subPs)))
@@ -1182,7 +1157,6 @@
       state._last = ["quiz", "midpoint", "results"].includes(saved.mode) ? saved.mode : saved._last;
       resumable = Object.keys(state.answers).length > 0 && !!state._last;
     }
-    if (saved && saved.compass && typeof saved.compass === "object") state.compass = { x: saved.compass.x, y: saved.compass.y };
     state.mode = "intro";
     render();
   }
