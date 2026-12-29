@@ -161,5 +161,14 @@
   "web_compass_x": "Vodoravna os",
   "web_compass_y": "Okomita os",
   "web_compass_caption_custom": "Vodoravno: {x}. Okomito: {y}. Vaš položaj je zlatni trokut.",
-  "web_compass_no_you_axes": "Vaš položaj nije prikazan jer ste odgovorili na premalo pitanja o: {axes}."
+  "web_compass_no_you_axes": "Vaš položaj nije prikazan jer ste odgovorili na premalo pitanja o: {axes}.",
+  "web_share_download": "Preuzmi sliku",
+  "web_share_image": "Podijeli sliku",
+  "web_share_preparing": "Priprema slike…",
+  "web_share_saved": "Slika je spremljena.",
+  "web_img_full_test": "Riješite cijeli test za profil na {n} podosi",
+  "web_img_cta": "Provjeri gdje si ti",
+  "web_img_headline": "Najbliža mi je stranka: {party}",
+  "web_img_headline_tie": "Jednako su mi blizu: {party}",
+  "web_img_me": "Ja"
 }

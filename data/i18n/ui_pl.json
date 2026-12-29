@@ -161,5 +161,14 @@
   "web_compass_x": "Oś pozioma",
   "web_compass_y": "Oś pionowa",
   "web_compass_caption_custom": "Poziomo: {x}. Pionowo: {y}. Twoja pozycja to złoty trójkąt.",
-  "web_compass_no_you_axes": "Twoja pozycja nie jest pokazana, ponieważ odpowiedziano na zbyt mało pytań w obszarze: {axes}."
+  "web_compass_no_you_axes": "Twoja pozycja nie jest pokazana, ponieważ odpowiedziano na zbyt mało pytań w obszarze: {axes}.",
+  "web_share_download": "Pobierz obraz",
+  "web_share_image": "Udostępnij obraz",
+  "web_share_preparing": "Przygotowywanie obrazu…",
+  "web_share_saved": "Obraz zapisany.",
+  "web_img_full_test": "Wypełnij pełny test, aby zobaczyć profil na {n} podosiach",
+  "web_img_cta": "Sprawdź, gdzie jesteś",
+  "web_img_headline": "Najbliżej mi do: {party}",
+  "web_img_headline_tie": "Jestem równie blisko: {party}",
+  "web_img_me": "Ja"
 }

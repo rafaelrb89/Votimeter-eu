@@ -161,5 +161,14 @@
   "web_compass_x": "Ass orizzontali",
   "web_compass_y": "Ass vertikali",
   "web_compass_caption_custom": "Orizzontali: {x}. Vertikali: {y}. Il-pożizzjoni tiegħek hija t-trijangolu tad-deheb.",
-  "web_compass_no_you_axes": "Il-pożizzjoni tiegħek ma tidhirx għax wieġibt ftit wisq mistoqsijiet dwar: {axes}."
+  "web_compass_no_you_axes": "Il-pożizzjoni tiegħek ma tidhirx għax wieġibt ftit wisq mistoqsijiet dwar: {axes}.",
+  "web_share_download": "Niżżel l-istampa",
+  "web_share_image": "Aqsam l-istampa",
+  "web_share_preparing": "Qed titħejja l-istampa…",
+  "web_share_saved": "L-istampa ġiet issejvjata.",
+  "web_img_full_test": "Agħmel it-test sħiħ għall-profil tiegħek fuq {n} sotto-assi",
+  "web_img_cta": "Ara fejn tinsab int",
+  "web_img_headline": "L-eqreb partit lejja: {party}",
+  "web_img_headline_tie": "L-eqreb partiti lejja: {party}",
+  "web_img_me": "Jien"
 }

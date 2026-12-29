@@ -161,5 +161,14 @@
   "web_compass_x": "Vågrät axel",
   "web_compass_y": "Lodrät axel",
   "web_compass_caption_custom": "Vågrätt: {x}. Lodrätt: {y}. Din position är den gyllene triangeln.",
-  "web_compass_no_you_axes": "Din position visas inte eftersom du har besvarat för få frågor om: {axes}."
+  "web_compass_no_you_axes": "Din position visas inte eftersom du har besvarat för få frågor om: {axes}.",
+  "web_share_download": "Ladda ned bild",
+  "web_share_image": "Dela bild",
+  "web_share_preparing": "Förbereder bild…",
+  "web_share_saved": "Bilden har sparats.",
+  "web_img_full_test": "Gör hela testet för din profil på {n} delaxlar",
+  "web_img_cta": "Ta reda på var du står",
+  "web_img_headline": "Jag står närmast {party}",
+  "web_img_headline_tie": "Jag står lika nära {party}",
+  "web_img_me": "Jag"
 }

@@ -121,10 +121,9 @@
   }
 
   // ---------------------------------------------------------------- scoring
-  function affinity(answers) {
+  function affinity(answers, L = landscape()) {
     const ids = Object.keys(answers);
     if (!ids.length) return [];
-    const L = landscape();
     return L.parties
       .map((p) => {
         const pos = L.positions[p.code];
@@ -695,10 +694,265 @@
           <a href="https://www.facebook.com/sharer/sharer.php?u=${enc(pageUrl)}" target="_blank" rel="noopener">Facebook</a>
           <a href="mailto:?subject=${enc(t("share_email_subject"))}&body=${enc(shareText + " " + pageUrl)}">Email</a>
         </div>
+        <div class="btn-row share-image-row">
+          <button type="button" class="image-btn" data-share-image="download">⤓ ${esc(t("web_share_download"))}</button>
+          <button type="button" class="image-btn" data-share-image="share" hidden>${esc(t("web_share_image"))}</button>
+        </div>
         <p class="share-status" id="share-status" role="status"></p>
       </div>
       <div class="btn-row"><button class="btn" data-action="restart">↺ ${esc(t("restart"))}</button></div>`;
     view.appendChild(share);
+
+    // Shareable image: drawn in the browser from the results on screen; nothing is sent anywhere.
+    const eu = DATA.landscapes.find((l) => l.id === "eu");
+    const pctOf = (list) => {
+      const dec = list.some((r, i) => i && r.dist !== list[i - 1].dist && Math.round(r.score * 100) === Math.round(list[i - 1].score * 100)) ? 1 : 0;
+      return (x) => `${(x * 100).toFixed(dec)}%`;
+    };
+    const colorIn = (L, code) => (L.parties.find((p) => p.code === code) || {}).color || UNAFFILIATED_COLOR;
+    const nameIn = (L, code) => (((L.text[state.lang] || {}).parties || {})[code] || (L.text.en.parties || {})[code] || {}).name || "";
+    const topOf = (L, list) => { const f = pctOf(list); return list.slice(0, 3).map((r) => ({ code: r.code, pct: f(r.score), color: colorIn(L, r.code), name: nameIn(L, r.code) })); };
+    const imageData = () => {
+      const L = landscape();
+      const top = topOf(L, ranking);
+      const ps = partiesFor(partyBasis), subPs = subPartiesFor(partyBasis);
+      const topCodes = top.map((p) => p.code);
+      const pick = (list) => topCodes.map((code) => list.find((p) => p.code === code)).filter(Boolean);
+      const line = (key, youV, parties) => ({ left: t(endKeys(key)[0]), right: t(endKeys(key)[1]),
+        you: youV === null || youV === undefined ? null : shown(key, youV),
+        marks: parties.map((p) => ({ color: p.color, v: p[key] === null || p[key] === undefined ? null : shown(key, p[key]) })) });
+      return {
+        headline: t(leaders.length > 1 ? "web_img_headline_tie" : "web_img_headline", { party: listText(leaders) }),
+        me: t("web_img_me"),
+        title: lt("short_name"),
+        national: top,
+        europe: state.landscape === "eu" || !eu ? null : { title: textOf(eu, "short_name"), top: topOf(eu, affinity(answers, eu)) },
+        compass: { axes: compassAxes(), you, parties: ps.map((p) => ({ ...p, top: topCodes.includes(p.code) })) },
+        profileTitle: full ? t("subaxes_title") : t("web_dimensions_title"),
+        groups: AXES.map((a) => ({ title: t("web_axis_" + a),
+          lines: full ? DATA.subaxes.filter((sub) => subAxis(sub) === a).map((sub) => line(sub.id, subYou[sub.id], pick(subPs)))
+            : [line(a, you[a], pick(ps))] })),
+        note: full ? "" : t("web_img_full_test", { n: DATA.subaxes.length }),
+        url: (location.host + location.pathname).replace(/index\.html$/, "").replace(/\/$/, ""),
+        cta: t("web_img_cta"),
+      };
+    };
+    const status = share.querySelector("#share-status");
+    const fileName = `votimeter-${state.landscape}.png`;
+    const shareBtn = share.querySelector('[data-share-image="share"]');
+    try {
+      shareBtn.hidden = !(navigator.canShare && navigator.canShare({ files: [new File([""], fileName, { type: "image/png" })] }));
+    } catch (e) { shareBtn.hidden = true; }
+    share.querySelectorAll("[data-share-image]").forEach((btn) => btn.addEventListener("click", async () => {
+      status.textContent = t("web_share_preparing");
+      try {
+        const blob = await shareImageBlob(imageData());
+        if (btn.dataset.shareImage === "share") {
+          await navigator.share({ files: [new File([blob], fileName, { type: "image/png" })], text: `${shareText} ${pageUrl}` });
+          status.textContent = "";
+        } else {
+          const a = document.createElement("a");
+          a.href = URL.createObjectURL(blob);
+          a.download = fileName;
+          document.body.appendChild(a);
+          a.click();
+          setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+          status.textContent = t("web_share_saved");
+        }
+      } catch (e) {
+        status.textContent = e && e.name === "AbortError" ? "" : t("web_copy_failed");
+      }
+    }));
+  }
+
+  // ------------------------------------------------------------ share image
+  const IMG = { W: 1080, H: 1920, M: 60, bg: "#0B1330", panel: "#121C40", rule: "#26315A", ink: "#EEF1F8", ink2: "#BAC1D6", muted: "#8A93AE", gold: "#F7C531" };
+  const FONT = "Archivo, 'Helvetica Neue', Arial, sans-serif";
+
+  async function shareImageBlob(d) {
+    try { await Promise.all(["400", "600", "800"].map((w) => document.fonts.load(`${w} 32px Archivo`))); } catch (e) { /* fall back to system fonts */ }
+    const c = document.createElement("canvas");
+    c.width = IMG.W; c.height = IMG.H;
+    drawShareImage(c.getContext("2d"), d);
+    return new Promise((resolve, reject) => c.toBlob((b) => (b ? resolve(b) : reject(new Error("canvas"))), "image/png"));
+  }
+
+  function drawShareImage(ctx, d) {
+    const { W, H, M } = IMG;
+    const font = (size, weight = 400) => { ctx.font = `${weight} ${size}px ${FONT}`; };
+    const text = (str, x, y, { size = 28, weight = 400, color = IMG.ink, align = "left", max = 0, caps = false, min = 0.6 } = {}) => {
+      let s = caps ? String(str).toLocaleUpperCase(state.lang) : String(str);
+      let sz = size;
+      font(sz, weight);
+      if (max) {
+        while (ctx.measureText(s).width > max && sz > Math.round(size * min)) { sz -= 1; font(sz, weight); }
+        while (ctx.measureText(s).width > max && s.length > 2) s = s.slice(0, -2) + "…";
+      }
+      ctx.fillStyle = color; ctx.textAlign = align; ctx.textBaseline = "alphabetic";
+      ctx.fillText(s, x, y);
+      return ctx.measureText(s).width;
+    };
+    const rrect = (x, y, w, h, r, fill) => { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); ctx.fillStyle = fill; ctx.fill(); };
+    const dot = (x, y, r, color, alpha = 1) => {
+      ctx.globalAlpha = alpha; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = color; ctx.fill();
+      ctx.lineWidth = 2; ctx.strokeStyle = "rgba(238, 241, 248, 0.55)"; ctx.stroke(); ctx.globalAlpha = 1; // light ring: dark party colours stay visible
+    };
+    const tri = (x, y, r) => {
+      ctx.beginPath(); ctx.moveTo(x, y - r); ctx.lineTo(x + r * 0.9, y + r * 0.6); ctx.lineTo(x - r * 0.9, y + r * 0.6); ctx.closePath();
+      ctx.fillStyle = IMG.gold; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = IMG.bg; ctx.stroke();
+    };
+
+    ctx.fillStyle = IMG.bg; ctx.fillRect(0, 0, W, H);
+    // Oversized, faint logo watermark (bottom left, partly cropped)
+    ctx.save(); ctx.globalAlpha = 0.045; ctx.strokeStyle = IMG.ink; ctx.lineCap = "round"; ctx.lineWidth = 110;
+    ctx.beginPath(); ctx.arc(150, 1640, 760, Math.PI, 2 * Math.PI); ctx.stroke();
+    ctx.beginPath(); ctx.arc(150, 1640, 400, Math.PI, 2 * Math.PI); ctx.stroke();
+    ctx.fillStyle = IMG.gold; ctx.globalAlpha = 0.06; ctx.beginPath(); ctx.arc(150, 1640, 90, 0, 2 * Math.PI); ctx.fill();
+    ctx.restore();
+    // A parliament of gold seats in the top-right corner, partly cropped
+    ctx.save(); ctx.fillStyle = IMG.gold;
+    const hx = W - 70, hy = 300;
+    for (let r = 150, row = 0; r <= 390; r += 34, row++) {
+      const n = Math.round((Math.PI * r) / 30);
+      for (let k = 0; k <= n; k++) {
+        const a = Math.PI + (k / n) * Math.PI, x = hx + r * Math.cos(a), y = hy + r * Math.sin(a);
+        if (x > W + 12 || y < -12) continue;
+        ctx.globalAlpha = 0.035 + 0.035 * (1 - row / 8);
+        ctx.beginPath(); ctx.arc(x, y, 9, 0, 2 * Math.PI); ctx.fill();
+      }
+    }
+    ctx.restore();
+
+    // Header: wordmark and landscape
+    ctx.lineWidth = 5; ctx.strokeStyle = IMG.ink; ctx.lineCap = "round";
+    ctx.beginPath(); ctx.arc(M + 26, 104, 24, Math.PI, 0); ctx.stroke();
+    ctx.beginPath(); ctx.arc(M + 26, 104, 12, Math.PI, 0); ctx.stroke();
+    dot(M + 26, 104, 5, IMG.gold);
+    ctx.letterSpacing = "4px";
+    text("VOTIMETER", M + 66, 104, { size: 34, weight: 800 });
+    ctx.letterSpacing = "0px";
+    text(d.title, W - M, 104, { size: 30, weight: 600, color: IMG.ink2, align: "right", max: 460 });
+
+    // Headline
+    text(d.headline, M, 220, { size: 58, weight: 800, max: W - 2 * M });
+
+    // Closest parties: national (and European)
+    const panelTop = 260, panelH = 300;
+    const panels = d.europe ? [{ title: d.title, top: d.national }, { title: d.europe.title, top: d.europe.top }] : [{ title: d.title, top: d.national }];
+    const pw = (W - 2 * M - (panels.length - 1) * 30) / panels.length;
+    panels.forEach((pan, i) => {
+      const x = M + i * (pw + 30);
+      rrect(x, panelTop, pw, panelH, 22, IMG.panel);
+      text(pan.title, x + 28, panelTop + 50, { size: 22, weight: 600, color: IMG.muted, caps: true, max: pw - 56 });
+      pan.top.forEach((p, j) => {
+        const big = j === 0, y = panelTop + (big ? 120 : 120 + 30 + j * 58);
+        const size = big ? 46 : 32;
+        dot(x + 40, y - size * 0.33, big ? 14 : 11, p.color);
+        const pctW = text(p.pct, x + pw - 28, y, { size, weight: 600, align: "right" });
+        text(p.code, x + 66, y, { size, weight: big ? 800 : 600, max: pw - 66 - 28 - pctW - 20 });
+        if (big && p.name && p.name !== p.code) text(p.name, x + 66, y + 34, { size: 22, color: IMG.muted, max: pw - 94, min: 0.85 });
+      });
+    });
+
+    // Two compasses: economic × social and political × international
+    const cTop = 590, cH = 540;
+    rrect(M, cTop, W - 2 * M, cH, 22, IMG.panel);
+    text(t("compass_title"), M + 28, cTop + 50, { size: 22, weight: 600, color: IMG.muted, caps: true });
+    const chart = (x0, ax, ay) => {
+      const S = 350, y0 = cTop + 92, half = (W - 2 * M) / 2;
+      const X = (v) => x0 + ((v + 1.1) / 2.2) * S, Y = (v) => y0 + ((1.1 - v) / 2.2) * S;
+      ctx.strokeStyle = IMG.rule; ctx.lineWidth = 2; ctx.strokeRect(x0, y0, S, S);
+      ctx.setLineDash([6, 8]); ctx.beginPath(); ctx.moveTo(X(0), y0); ctx.lineTo(X(0), y0 + S); ctx.moveTo(x0, Y(0)); ctx.lineTo(x0 + S, Y(0)); ctx.stroke(); ctx.setLineDash([]);
+      const end = { size: 18, weight: 600, color: IMG.muted, caps: true, max: S / 2 - 8 };
+      text(t(endKeys(ax)[0]), x0, y0 + S + 32, end);
+      text(t(endKeys(ax)[1]), x0 + S, y0 + S + 32, { ...end, align: "right" });
+      ctx.save(); ctx.translate(x0 - 18, y0); ctx.rotate(-Math.PI / 2);
+      text(t(AXIS_ENDS[ay][1]), 0, 0, { ...end, align: "right" });
+      text(t(AXIS_ENDS[ay][0]), -S, 0, end);
+      ctx.restore();
+      const px = (o) => X(shown(ax, o[ax])), py = (o) => Y(o[ay]);
+      const placed = [];
+      const overlap = (b) => placed.reduce((sum, o) => {
+        const dx = Math.min(b.x + b.w, o.x + o.w) - Math.max(b.x, o.x), dy = Math.min(b.y + b.h, o.y + o.h) - Math.max(b.y, o.y);
+        return sum + (dx > 0 && dy > 0 ? dx * dy : 0);
+      }, 0);
+      const ok = (o) => o[ax] !== null && o[ax] !== undefined && o[ay] !== null && o[ay] !== undefined;
+      const parties = d.compass.parties.filter(ok);
+      const youOk = ok(d.compass.you);
+      parties.forEach((p) => placed.push({ x: px(p) - 8, y: py(p) - 8, w: 16, h: 16 }));
+      if (youOk) placed.push({ x: px(d.compass.you) - 13, y: py(d.compass.you) - 13, w: 26, h: 26 });
+      parties.filter((p) => !p.top).forEach((p) => dot(px(p), py(p), 6, p.color, 0.7));
+      parties.filter((p) => p.top).forEach((p) => dot(px(p), py(p), 11, p.color));
+      const label = (str, x, y, size, weight, color, optional) => {
+        font(size, weight);
+        const w = ctx.measureText(str).width + 4, h = size;
+        // right, left, above, below, the diagonals, then a second ring further out
+        const boxes = [[x + 13, y - h / 2], [x - 13 - w, y - h / 2], [x - w / 2, y - 15 - h], [x - w / 2, y + 13],
+          [x + 10, y - 10 - h], [x + 10, y + 10], [x - 10 - w, y - 10 - h], [x - 10 - w, y + 10],
+          [x + 34, y - h / 2], [x - 34 - w, y - h / 2], [x - w / 2, y - 36 - h], [x - w / 2, y + 34],
+          [x + 28, y + 24], [x + 28, y - 24 - h]]
+          .map(([bx, by]) => ({ x: bx, y: by, w, h }))
+          .filter((b) => b.x >= x0 - 4 && b.x + b.w <= x0 + S + (half - S) / 2 && b.y >= cTop + 62 && b.y + b.h <= y0 + S + 6);
+        let box = boxes.find((b) => overlap(b) === 0);
+        if (!box && !optional) box = boxes.reduce((best, b) => (overlap(b) < overlap(best) ? b : best), boxes[0]);
+        if (!box) return;
+        placed.push(box);
+        text(str, box.x, box.y + h * 0.82, { size, weight, color });
+      };
+      if (youOk) { tri(px(d.compass.you), py(d.compass.you), 15); label(d.me, px(d.compass.you), py(d.compass.you), 22, 800, IMG.gold); }
+      parties.filter((p) => p.top).forEach((p) => label(p.code, px(p), py(p), 21, 800, IMG.ink));
+      parties.filter((p) => !p.top).forEach((p) => label(p.code, px(p), py(p), 15, 600, IMG.muted, true));
+    };
+    chart(M + 74, "economic", "social");
+    chart(M + (W - 2 * M) / 2 + 74, "liberal", "international");
+
+    // Detailed profile: one line per axis, the user and the three closest parties
+    const pTop = 1160;
+    rrect(M, pTop, W - 2 * M, H - pTop - 90, 22, IMG.panel);
+    text(d.profileTitle, M + 28, pTop + 50, { size: 22, weight: 600, color: IMG.muted, caps: true, max: 360 });
+    // legend
+    let lx = W - M - 28;
+    [...d.national].reverse().forEach((p) => {
+      const w = text(p.code, lx, pTop + 50, { size: 20, weight: 600, color: IMG.ink2, align: "right", max: 140 });
+      dot(lx - w - 14, pTop + 43, 8, p.color); lx -= w + 40;
+    });
+    const yw = text(d.me, lx, pTop + 50, { size: 20, weight: 800, color: IMG.gold, align: "right" });
+    tri(lx - yw - 14, pTop + 44, 10);
+
+    const L0 = M + 250, L1 = W - M - 250;
+    const LX = (v) => L0 + ((v + 1) / 2) * (L1 - L0);
+    // Spread the lines over the panel: 12 sub-axes after the full test, 4 axes after the short one.
+    const nLines = d.groups.reduce((n, g) => n + g.lines.length, 0);
+    const headH = 32, avail = (H - 90) - (pTop + 84) - (d.note ? 90 : 40);
+    const lineH = Math.max(36, Math.min(110, (avail - d.groups.length * headH) / nLines));
+    let y = pTop + 84;
+    d.groups.forEach((g) => {
+      text(g.title, M + 28, y + 6, { size: 20, weight: 800, color: IMG.gold, caps: true, max: W - 2 * M - 56 });
+      y += headH;
+      g.lines.forEach((ln) => {
+        text(ln.left, L0 - 18, y + 7, { size: 19, color: IMG.ink2, align: "right", max: L0 - M - 46 });
+        text(ln.right, L1 + 18, y + 7, { size: 19, color: IMG.ink2, max: W - M - L1 - 46 });
+        ctx.strokeStyle = IMG.rule; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(L0, y); ctx.lineTo(L1, y); ctx.stroke();
+        ctx.fillStyle = IMG.rule; ctx.fillRect(LX(0) - 1, y - 7, 2, 14);
+        // overlapping markers stack vertically, keeping their exact horizontal position
+        const marks = ln.marks.filter((m) => m.v !== null).map((m) => ({ x: LX(m.v), color: m.color, you: false }));
+        if (ln.you !== null) marks.push({ x: LX(ln.you), you: true });
+        const lanes = [0, -12, 12, -24];
+        const used = [];
+        marks.sort((a, b) => a.x - b.x).forEach((m) => {
+          const lane = lanes.find((o) => !used.some((u) => u.lane === o && Math.abs(u.x - m.x) < 20)) ?? 0;
+          used.push({ lane, x: m.x }); m.y = y + lane;
+        });
+        marks.filter((m) => !m.you).forEach((m) => dot(m.x, m.y, 9, m.color));
+        marks.filter((m) => m.you).forEach((m) => tri(m.x, m.y, 12));
+        y += lineH;
+      });
+    });
+    if (d.note) text(d.note, W / 2, y + 10, { size: 22, color: IMG.muted, align: "center", max: W - 2 * M - 56 });
+
+    // Footer
+    text(d.url, M, H - 40, { size: 24, weight: 600, color: IMG.ink2, max: 560 });
+    text(d.cta, W - M, H - 40, { size: 24, weight: 600, color: IMG.gold, align: "right", max: 400 });
   }
 
   // Horizontal axis: drawn like its bar (mirrored axes put the progressive/liberal/internationalist end on the left).

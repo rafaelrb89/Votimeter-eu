@@ -161,5 +161,14 @@
   "web_compass_x": "Horizontali ašis",
   "web_compass_y": "Vertikali ašis",
   "web_compass_caption_custom": "Horizontaliai: {x}. Vertikaliai: {y}. Jūsų padėtis – auksinis trikampis.",
-  "web_compass_no_you_axes": "Jūsų padėtis nerodoma, nes atsakėte į per mažai klausimų apie: {axes}."
+  "web_compass_no_you_axes": "Jūsų padėtis nerodoma, nes atsakėte į per mažai klausimų apie: {axes}.",
+  "web_share_download": "Atsisiųsti paveikslėlį",
+  "web_share_image": "Bendrinti paveikslėlį",
+  "web_share_preparing": "Ruošiamas paveikslėlis…",
+  "web_share_saved": "Paveikslėlis išsaugotas.",
+  "web_img_full_test": "Atlikite visą testą ir pamatysite savo profilį {n} dalinėse ašyse",
+  "web_img_cta": "Sužinokite, kur esate jūs",
+  "web_img_headline": "Man artimiausia: {party}",
+  "web_img_headline_tie": "Man vienodai artimos: {party}",
+  "web_img_me": "Aš"
 }

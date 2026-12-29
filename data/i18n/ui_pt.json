@@ -161,5 +161,14 @@
   "web_compass_x": "Eixo horizontal",
   "web_compass_y": "Eixo vertical",
   "web_compass_caption_custom": "Horizontal: {x}. Vertical: {y}. A sua posição é o triângulo dourado.",
-  "web_compass_no_you_axes": "A sua posição não aparece porque respondeu a poucas perguntas sobre: {axes}."
+  "web_compass_no_you_axes": "A sua posição não aparece porque respondeu a poucas perguntas sobre: {axes}.",
+  "web_share_download": "Descarregar imagem",
+  "web_share_image": "Partilhar imagem",
+  "web_share_preparing": "A preparar a imagem…",
+  "web_share_saved": "Imagem guardada.",
+  "web_img_full_test": "Faça o teste completo para ver o seu perfil em {n} subeixos",
+  "web_img_cta": "Descubra a sua posição",
+  "web_img_headline": "Fico mais perto de {party}",
+  "web_img_headline_tie": "Fico igualmente perto de {party}",
+  "web_img_me": "Eu"
 }

@@ -464,6 +464,8 @@ main:focus, main:focus-visible { outline: none; }
 .share .btn-row a:hover, .share .btn-row button:hover { background: color-mix(in srgb, var(--paper) 12%, transparent); }
 .share .copy { background: var(--gold); color: #0E1A3A; border-color: var(--gold); }
 .share .copy:hover { background: var(--gold); filter: brightness(1.05); }
+.share .image-btn { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.share .image-btn:hover { background: var(--paper); filter: brightness(0.95); }
 .share-status { font-size: var(--step--1); min-height: 1.2em; }
 
 /* ---------- Footer ---------- */

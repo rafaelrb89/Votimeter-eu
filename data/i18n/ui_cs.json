@@ -161,5 +161,14 @@
   "web_compass_x": "Vodorovná osa",
   "web_compass_y": "Svislá osa",
   "web_compass_caption_custom": "Vodorovně: {x}. Svisle: {y}. Vaše pozice je zlatý trojúhelník.",
-  "web_compass_no_you_axes": "Vaše pozice není zobrazena, protože jste odpověděli na příliš málo otázek v oblasti: {axes}."
+  "web_compass_no_you_axes": "Vaše pozice není zobrazena, protože jste odpověděli na příliš málo otázek v oblasti: {axes}.",
+  "web_share_download": "Stáhnout obrázek",
+  "web_share_image": "Sdílet obrázek",
+  "web_share_preparing": "Připravuji obrázek…",
+  "web_share_saved": "Obrázek uložen.",
+  "web_img_full_test": "Vyplňte úplný test a získejte profil na {n} dílčích osách",
+  "web_img_cta": "Zjisti, kde stojíš",
+  "web_img_headline": "Nejblíž mám k: {party}",
+  "web_img_headline_tie": "Stejně blízko mám k: {party}",
+  "web_img_me": "Já"
 }

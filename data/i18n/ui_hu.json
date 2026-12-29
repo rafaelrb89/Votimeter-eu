@@ -161,5 +161,14 @@
   "web_compass_x": "Vízszintes tengely",
   "web_compass_y": "Függőleges tengely",
   "web_compass_caption_custom": "Vízszintes: {x}. Függőleges: {y}. Az Ön helye az arany háromszög.",
-  "web_compass_no_you_axes": "Az Ön helye nem látható, mert túl kevés kérdésre válaszolt ebben: {axes}."
+  "web_compass_no_you_axes": "Az Ön helye nem látható, mert túl kevés kérdésre válaszolt ebben: {axes}.",
+  "web_share_download": "Kép letöltése",
+  "web_share_image": "Kép megosztása",
+  "web_share_preparing": "Kép készítése…",
+  "web_share_saved": "Kép mentve.",
+  "web_img_full_test": "Töltse ki a teljes tesztet a(z) {n} altengelyes profilért",
+  "web_img_cta": "Nézd meg, te hol állsz",
+  "web_img_headline": "Hozzám legközelebb: {party}",
+  "web_img_headline_tie": "Hozzám egyformán közel: {party}",
+  "web_img_me": "Én"
 }

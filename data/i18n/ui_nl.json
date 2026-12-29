@@ -161,5 +161,14 @@
   "web_compass_x": "Horizontale as",
   "web_compass_y": "Verticale as",
   "web_compass_caption_custom": "Horizontaal: {x}. Verticaal: {y}. Jouw positie is de gouden driehoek.",
-  "web_compass_no_you_axes": "Je positie wordt niet getoond omdat je te weinig vragen hebt beantwoord over: {axes}."
+  "web_compass_no_you_axes": "Je positie wordt niet getoond omdat je te weinig vragen hebt beantwoord over: {axes}.",
+  "web_share_download": "Afbeelding downloaden",
+  "web_share_image": "Afbeelding delen",
+  "web_share_preparing": "Afbeelding wordt gemaakt…",
+  "web_share_saved": "Afbeelding opgeslagen.",
+  "web_img_full_test": "Doe de volledige test voor je profiel op {n} subassen",
+  "web_img_cta": "Ontdek waar jij staat",
+  "web_img_headline": "Ik sta het dichtst bij {party}",
+  "web_img_headline_tie": "Ik sta even dicht bij {party}",
+  "web_img_me": "Ik"
 }

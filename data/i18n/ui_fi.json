@@ -161,5 +161,14 @@
   "web_compass_x": "Vaaka-akseli",
   "web_compass_y": "Pystyakseli",
   "web_compass_caption_custom": "Vaaka: {x}. Pysty: {y}. Sijaintisi on kultainen kolmio.",
-  "web_compass_no_you_axes": "Sijaintiasi ei näytetä, koska vastasit liian harvaan kysymykseen aiheesta: {axes}."
+  "web_compass_no_you_axes": "Sijaintiasi ei näytetä, koska vastasit liian harvaan kysymykseen aiheesta: {axes}.",
+  "web_share_download": "Lataa kuva",
+  "web_share_image": "Jaa kuva",
+  "web_share_preparing": "Kuvaa valmistellaan…",
+  "web_share_saved": "Kuva tallennettu.",
+  "web_img_full_test": "Tee koko testi, niin saat profiilisi {n} ala-akselilla",
+  "web_img_cta": "Katso, missä sinä olet",
+  "web_img_headline": "Olen lähimpänä: {party}",
+  "web_img_headline_tie": "Olen yhtä lähellä: {party}",
+  "web_img_me": "Minä"
 }
