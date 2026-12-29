@@ -170,5 +170,7 @@
   "web_img_cta": "Ta reda på var du står",
   "web_img_headline": "Jag står närmast {party}",
   "web_img_headline_tie": "Jag står lika nära {party}",
-  "web_img_me": "Jag"
+  "web_img_me": "Jag",
+  "web_share_preview_alt": "Förhandsvisning av bilden som delas",
+  "web_share_preview_caption": "Det är den här bilden du delar"
 }

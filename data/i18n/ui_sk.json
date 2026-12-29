@@ -170,5 +170,7 @@
   "web_img_cta": "Zisti, kde stojíš",
   "web_img_headline": "Najbližšie mám k: {party}",
   "web_img_headline_tie": "Rovnako blízko mám k: {party}",
-  "web_img_me": "Ja"
+  "web_img_me": "Ja",
+  "web_share_preview_alt": "Náhľad obrázka na zdieľanie",
+  "web_share_preview_caption": "Tento obrázok budete zdieľať"
 }

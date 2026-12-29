@@ -170,5 +170,7 @@
   "web_img_cta": "Nézd meg, te hol állsz",
   "web_img_headline": "Hozzám legközelebb: {party}",
   "web_img_headline_tie": "Hozzám egyformán közel: {party}",
-  "web_img_me": "Én"
+  "web_img_me": "Én",
+  "web_share_preview_alt": "A megosztandó kép előnézete",
+  "web_share_preview_caption": "Ezt a képet fogja megosztani"
 }

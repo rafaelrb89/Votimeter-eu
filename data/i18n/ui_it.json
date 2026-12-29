@@ -170,5 +170,7 @@
   "web_img_cta": "Scopri dove ti collochi",
   "web_img_headline": "Il partito più vicino a me: {party}",
   "web_img_headline_tie": "I partiti più vicini a me: {party}",
-  "web_img_me": "Io"
+  "web_img_me": "Io",
+  "web_share_preview_alt": "Anteprima dell'immagine da condividere",
+  "web_share_preview_caption": "Questa è l'immagine che condividerai"
 }

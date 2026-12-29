@@ -170,5 +170,7 @@
   "web_img_cta": "Find out where you stand",
   "web_img_headline": "I sit closest to {party}",
   "web_img_headline_tie": "I'm equally close to {party}",
-  "web_img_me": "Me"
+  "web_img_me": "Me",
+  "web_share_preview_alt": "Preview of the image to share",
+  "web_share_preview_caption": "This is the image you will share"
 }

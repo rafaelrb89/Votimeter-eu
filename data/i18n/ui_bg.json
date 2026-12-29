@@ -170,5 +170,7 @@
   "web_img_cta": "Разбери къде си ти",
   "web_img_headline": "Най-близо съм до {party}",
   "web_img_headline_tie": "Еднакво близо съм до {party}",
-  "web_img_me": "Аз"
+  "web_img_me": "Аз",
+  "web_share_preview_alt": "Преглед на изображението за споделяне",
+  "web_share_preview_caption": "Това е изображението, което ще споделите"
 }

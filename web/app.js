@@ -685,6 +685,8 @@
     share.className = "section";
     share.innerHTML = `
       <div class="share">
+        <div class="share-layout">
+        <div class="share-main">
         <h2>${esc(t("share_title"))}</h2>
         <p class="share-text" id="share-text">${esc(shareText)} ${esc(pageUrl)}</p>
         <div class="btn-row">
@@ -699,6 +701,13 @@
           <button type="button" class="image-btn" data-share-image="share" hidden>${esc(t("web_share_image"))}</button>
         </div>
         <p class="share-status" id="share-status" role="status"></p>
+        </div>
+        <figure class="share-preview is-loading">
+          <a class="share-preview-link" target="_blank" rel="noopener" aria-label="${esc(t("web_share_preview_alt"))}">
+            <img class="share-preview-img" alt="${esc(t("web_share_preview_alt"))}" width="1080" height="1920"></a>
+          <figcaption>${esc(t("web_share_preview_caption"))}</figcaption>
+        </figure>
+        </div>
       </div>
       <div class="btn-row"><button class="btn" data-action="restart">↺ ${esc(t("restart"))}</button></div>`;
     view.appendChild(share);
@@ -743,10 +752,29 @@
     try {
       shareBtn.hidden = !(navigator.canShare && navigator.canShare({ files: [new File([""], fileName, { type: "image/png" })] }));
     } catch (e) { shareBtn.hidden = true; }
-    share.querySelectorAll("[data-share-image]").forEach((btn) => btn.addEventListener("click", async () => {
-      status.textContent = t("web_share_preparing");
+    // Preview: drawn once when the results load, redrawn if the party positions change; the
+    // buttons reuse it (sharing right away also keeps phones from rejecting a delayed share).
+    let cached = null, previewUrl = "";
+    const figure = share.querySelector(".share-preview");
+    const refreshPreview = async () => {
+      cached = null;
+      figure.classList.add("is-loading");
       try {
         const blob = await shareImageBlob(imageData());
+        cached = blob;
+        if (previewUrl) URL.revokeObjectURL(previewUrl);
+        previewUrl = URL.createObjectURL(blob);
+        share.querySelector(".share-preview-img").src = previewUrl;
+        share.querySelector(".share-preview-link").href = previewUrl;
+        figure.classList.remove("is-loading");
+      } catch (e) { figure.hidden = true; }
+    };
+    refreshPreview();
+    if (toggle) toggle.addEventListener("change", refreshPreview);
+    share.querySelectorAll("[data-share-image]").forEach((btn) => btn.addEventListener("click", async () => {
+      status.textContent = cached ? "" : t("web_share_preparing");
+      try {
+        const blob = cached || await shareImageBlob(imageData());
         if (btn.dataset.shareImage === "share") {
           await navigator.share({ files: [new File([blob], fileName, { type: "image/png" })], text: `${shareText} ${pageUrl}` });
           status.textContent = "";

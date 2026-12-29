@@ -170,5 +170,7 @@
   "web_img_cta": "Find ud af, hvor du står",
   "web_img_headline": "Jeg er tættest på {party}",
   "web_img_headline_tie": "Jeg er lige tæt på {party}",
-  "web_img_me": "Mig"
+  "web_img_me": "Mig",
+  "web_share_preview_alt": "Forhåndsvisning af billedet, der deles",
+  "web_share_preview_caption": "Det er dette billede, du deler"
 }

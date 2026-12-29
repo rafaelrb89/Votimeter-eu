@@ -170,5 +170,7 @@
   "web_img_cta": "Ara fejn tinsab int",
   "web_img_headline": "L-eqreb partit lejja: {party}",
   "web_img_headline_tie": "L-eqreb partiti lejja: {party}",
-  "web_img_me": "Jien"
+  "web_img_me": "Jien",
+  "web_share_preview_alt": "Dehra minn qabel tal-istampa li se taqsam",
+  "web_share_preview_caption": "Din hija l-istampa li se taqsam"
 }

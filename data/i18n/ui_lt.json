@@ -170,5 +170,7 @@
   "web_img_cta": "Sužinokite, kur esate jūs",
   "web_img_headline": "Man artimiausia: {party}",
   "web_img_headline_tie": "Man vienodai artimos: {party}",
-  "web_img_me": "Aš"
+  "web_img_me": "Aš",
+  "web_share_preview_alt": "Bendrinamo paveikslėlio peržiūra",
+  "web_share_preview_caption": "Šį paveikslėlį bendrinsite"
 }

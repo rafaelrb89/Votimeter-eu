@@ -170,5 +170,7 @@
   "web_img_cta": "Vaata, kus sina oled",
   "web_img_headline": "Mulle on kõige lähemal: {party}",
   "web_img_headline_tie": "Mulle on võrdselt lähedal: {party}",
-  "web_img_me": "Mina"
+  "web_img_me": "Mina",
+  "web_share_preview_alt": "Jagatava pildi eelvaade",
+  "web_share_preview_caption": "Seda pilti sa jagad"
 }

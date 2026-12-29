@@ -170,5 +170,7 @@
   "web_img_cta": "Faigh amach cá seasann tusa",
   "web_img_headline": "Is é {party} an páirtí is gaire dom",
   "web_img_headline_tie": "Táim chomh gar céanna do {party}",
-  "web_img_me": "Mise"
+  "web_img_me": "Mise",
+  "web_share_preview_alt": "Réamhamharc ar an íomhá le comhroinnt",
+  "web_share_preview_caption": "Seo an íomhá a chomhroinnfidh tú"
 }

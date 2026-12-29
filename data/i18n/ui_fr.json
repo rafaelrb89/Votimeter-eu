@@ -170,5 +170,7 @@
   "web_img_cta": "Découvrez où vous vous situez",
   "web_img_headline": "Je suis le plus proche de {party}",
   "web_img_headline_tie": "Je suis à égale distance de {party}",
-  "web_img_me": "Moi"
+  "web_img_me": "Moi",
+  "web_share_preview_alt": "Aperçu de l'image à partager",
+  "web_share_preview_caption": "Voici l'image que vous allez partager"
 }

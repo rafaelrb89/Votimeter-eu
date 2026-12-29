@@ -170,5 +170,7 @@
   "web_img_cta": "Ontdek waar jij staat",
   "web_img_headline": "Ik sta het dichtst bij {party}",
   "web_img_headline_tie": "Ik sta even dicht bij {party}",
-  "web_img_me": "Ik"
+  "web_img_me": "Ik",
+  "web_share_preview_alt": "Voorbeeld van de afbeelding om te delen",
+  "web_share_preview_caption": "Dit is de afbeelding die je deelt"
 }

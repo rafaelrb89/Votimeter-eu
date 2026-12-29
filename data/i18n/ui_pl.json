@@ -170,5 +170,7 @@
   "web_img_cta": "Sprawdź, gdzie jesteś",
   "web_img_headline": "Najbliżej mi do: {party}",
   "web_img_headline_tie": "Jestem równie blisko: {party}",
-  "web_img_me": "Ja"
+  "web_img_me": "Ja",
+  "web_share_preview_alt": "Podgląd obrazu do udostępnienia",
+  "web_share_preview_caption": "Ten obraz zostanie udostępniony"
 }

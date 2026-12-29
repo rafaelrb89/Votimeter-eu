@@ -170,5 +170,7 @@
   "web_img_cta": "Δες πού βρίσκεσαι εσύ",
   "web_img_headline": "Είμαι πιο κοντά στο κόμμα {party}",
   "web_img_headline_tie": "Είμαι εξίσου κοντά σε: {party}",
-  "web_img_me": "Εγώ"
+  "web_img_me": "Εγώ",
+  "web_share_preview_alt": "Προεπισκόπηση της εικόνας προς κοινοποίηση",
+  "web_share_preview_caption": "Αυτή είναι η εικόνα που θα μοιραστείτε"
 }

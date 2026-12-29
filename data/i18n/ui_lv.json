@@ -170,5 +170,7 @@
   "web_img_cta": "Uzzini, kur esi tu",
   "web_img_headline": "Man vistuvākā ir: {party}",
   "web_img_headline_tie": "Man vienlīdz tuvas ir: {party}",
-  "web_img_me": "Es"
+  "web_img_me": "Es",
+  "web_share_preview_alt": "Kopīgojamā attēla priekšskatījums",
+  "web_share_preview_caption": "Šo attēlu jūs kopīgosiet"
 }

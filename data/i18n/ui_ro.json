@@ -170,5 +170,7 @@
   "web_img_cta": "Află unde te situezi tu",
   "web_img_headline": "Sunt cel mai aproape de {party}",
   "web_img_headline_tie": "Sunt la fel de aproape de {party}",
-  "web_img_me": "Eu"
+  "web_img_me": "Eu",
+  "web_share_preview_alt": "Previzualizarea imaginii de distribuit",
+  "web_share_preview_caption": "Aceasta este imaginea pe care o veți distribui"
 }

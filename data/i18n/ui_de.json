@@ -170,5 +170,7 @@
   "web_img_cta": "Finde heraus, wo du stehst",
   "web_img_headline": "Ich stehe {party} am nächsten",
   "web_img_headline_tie": "Ich stehe {party} gleich nahe",
-  "web_img_me": "Ich"
+  "web_img_me": "Ich",
+  "web_share_preview_alt": "Vorschau des Bildes zum Teilen",
+  "web_share_preview_caption": "Dieses Bild teilen Sie"
 }

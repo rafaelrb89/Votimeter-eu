@@ -170,5 +170,7 @@
   "web_img_cta": "Descubre dónde te sitúas",
   "web_img_headline": "Estoy más cerca de {party}",
   "web_img_headline_tie": "Estoy igual de cerca de {party}",
-  "web_img_me": "Yo"
+  "web_img_me": "Yo",
+  "web_share_preview_alt": "Vista previa de la imagen para compartir",
+  "web_share_preview_caption": "Esta es la imagen que vas a compartir"
 }

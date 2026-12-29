@@ -170,5 +170,7 @@
   "web_img_cta": "Provjeri gdje si ti",
   "web_img_headline": "Najbliža mi je stranka: {party}",
   "web_img_headline_tie": "Jednako su mi blizu: {party}",
-  "web_img_me": "Ja"
+  "web_img_me": "Ja",
+  "web_share_preview_alt": "Pregled slike za dijeljenje",
+  "web_share_preview_caption": "Ovu ćete sliku podijeliti"
 }

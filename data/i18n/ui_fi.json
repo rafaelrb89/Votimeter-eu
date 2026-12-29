@@ -170,5 +170,7 @@
   "web_img_cta": "Katso, missä sinä olet",
   "web_img_headline": "Olen lähimpänä: {party}",
   "web_img_headline_tie": "Olen yhtä lähellä: {party}",
-  "web_img_me": "Minä"
+  "web_img_me": "Minä",
+  "web_share_preview_alt": "Esikatselu jaettavasta kuvasta",
+  "web_share_preview_caption": "Tämän kuvan jaat"
 }
