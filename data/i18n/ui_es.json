@@ -161,5 +161,11 @@
   "web_compass_x": "Eje horizontal",
   "web_compass_y": "Eje vertical",
   "web_compass_caption_custom": "Horizontal: {x}. Vertical: {y}. Tu posición es el triángulo dorado.",
-  "web_compass_no_you_axes": "Tu posición no se muestra porque has respondido muy pocas preguntas sobre: {axes}."
+  "web_compass_no_you_axes": "Tu posición no se muestra porque has respondido muy pocas preguntas sobre: {axes}.",
+  "web_share_download": "Descargar imagen",
+  "web_share_image": "Compartir imagen",
+  "web_share_preparing": "Preparando la imagen…",
+  "web_share_saved": "Imagen guardada.",
+  "web_img_full_test": "Haz el test completo para ver tu perfil en {n} subejes",
+  "web_img_cta": "Descubre dónde te sitúas"
 }

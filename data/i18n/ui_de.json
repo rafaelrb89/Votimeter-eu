@@ -161,5 +161,11 @@
   "web_compass_x": "Horizontale Achse",
   "web_compass_y": "Vertikale Achse",
   "web_compass_caption_custom": "Horizontal: {x}. Vertikal: {y}. Ihre Position ist das goldene Dreieck.",
-  "web_compass_no_you_axes": "Ihre Position wird nicht angezeigt, weil Sie zu wenige Fragen beantwortet haben zu: {axes}."
+  "web_compass_no_you_axes": "Ihre Position wird nicht angezeigt, weil Sie zu wenige Fragen beantwortet haben zu: {axes}.",
+  "web_share_download": "Bild herunterladen",
+  "web_share_image": "Bild teilen",
+  "web_share_preparing": "Bild wird erstellt…",
+  "web_share_saved": "Bild gespeichert.",
+  "web_img_full_test": "Machen Sie den vollständigen Test für Ihr Profil auf {n} Unterachsen",
+  "web_img_cta": "Finde heraus, wo du stehst"
 }

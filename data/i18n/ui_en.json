@@ -161,5 +161,11 @@
   "web_compass_x": "Horizontal axis",
   "web_compass_y": "Vertical axis",
   "web_compass_caption_custom": "Horizontal: {x}. Vertical: {y}. Your position is the gold triangle.",
-  "web_compass_no_you_axes": "Your position is not shown because you answered too few questions on: {axes}."
+  "web_compass_no_you_axes": "Your position is not shown because you answered too few questions on: {axes}.",
+  "web_share_download": "Download image",
+  "web_share_image": "Share image",
+  "web_share_preparing": "Preparing image…",
+  "web_share_saved": "Image saved.",
+  "web_img_full_test": "Take the full test for your profile on {n} sub-axes",
+  "web_img_cta": "Find out where you stand"
 }

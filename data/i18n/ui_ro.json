@@ -161,5 +161,11 @@
   "web_compass_x": "Axa orizontală",
   "web_compass_y": "Axa verticală",
   "web_compass_caption_custom": "Orizontal: {x}. Vertical: {y}. Poziția dumneavoastră este triunghiul auriu.",
-  "web_compass_no_you_axes": "Poziția dumneavoastră nu este afișată, deoarece ați răspuns la prea puține întrebări despre: {axes}."
+  "web_compass_no_you_axes": "Poziția dumneavoastră nu este afișată, deoarece ați răspuns la prea puține întrebări despre: {axes}.",
+  "web_share_download": "Descărcați imaginea",
+  "web_share_image": "Distribuiți imaginea",
+  "web_share_preparing": "Se pregătește imaginea…",
+  "web_share_saved": "Imagine salvată.",
+  "web_img_full_test": "Faceți testul complet pentru profilul pe {n} subaxe",
+  "web_img_cta": "Află unde te situezi tu"
 }

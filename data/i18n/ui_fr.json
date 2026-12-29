@@ -161,5 +161,11 @@
   "web_compass_x": "Axe horizontal",
   "web_compass_y": "Axe vertical",
   "web_compass_caption_custom": "Horizontal : {x}. Vertical : {y}. Votre position est le triangle doré.",
-  "web_compass_no_you_axes": "Votre position n'est pas affichée, car vous avez répondu à trop peu de questions sur : {axes}."
+  "web_compass_no_you_axes": "Votre position n'est pas affichée, car vous avez répondu à trop peu de questions sur : {axes}.",
+  "web_share_download": "Télécharger l'image",
+  "web_share_image": "Partager l'image",
+  "web_share_preparing": "Préparation de l'image…",
+  "web_share_saved": "Image enregistrée.",
+  "web_img_full_test": "Faites le test complet pour votre profil sur {n} sous-axes",
+  "web_img_cta": "Découvrez où vous vous situez"
 }

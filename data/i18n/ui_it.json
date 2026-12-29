@@ -161,5 +161,11 @@
   "web_compass_x": "Asse orizzontale",
   "web_compass_y": "Asse verticale",
   "web_compass_caption_custom": "Orizzontale: {x}. Verticale: {y}. La tua posizione è il triangolo dorato.",
-  "web_compass_no_you_axes": "La tua posizione non è mostrata perché hai risposto a troppe poche domande su: {axes}."
+  "web_compass_no_you_axes": "La tua posizione non è mostrata perché hai risposto a troppe poche domande su: {axes}.",
+  "web_share_download": "Scarica immagine",
+  "web_share_image": "Condividi immagine",
+  "web_share_preparing": "Preparazione dell'immagine…",
+  "web_share_saved": "Immagine salvata.",
+  "web_img_full_test": "Fai il test completo per il tuo profilo su {n} sottoassi",
+  "web_img_cta": "Scopri dove ti collochi"
 }

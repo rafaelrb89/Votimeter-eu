@@ -161,5 +161,11 @@
   "web_compass_x": "Horizontālā ass",
   "web_compass_y": "Vertikālā ass",
   "web_compass_caption_custom": "Horizontāli: {x}. Vertikāli: {y}. Jūsu pozīcija ir zelta trijstūris.",
-  "web_compass_no_you_axes": "Jūsu pozīcija netiek rādīta, jo atbildējāt uz pārāk maz jautājumiem par: {axes}."
+  "web_compass_no_you_axes": "Jūsu pozīcija netiek rādīta, jo atbildējāt uz pārāk maz jautājumiem par: {axes}.",
+  "web_share_download": "Lejupielādēt attēlu",
+  "web_share_image": "Kopīgot attēlu",
+  "web_share_preparing": "Gatavo attēlu…",
+  "web_share_saved": "Attēls saglabāts.",
+  "web_img_full_test": "Izpildi pilno testu, lai redzētu savu profilu {n} apakšasīs",
+  "web_img_cta": "Uzzini, kur esi tu"
 }

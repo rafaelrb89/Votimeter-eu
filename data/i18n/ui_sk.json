@@ -161,5 +161,11 @@
   "web_compass_x": "Vodorovná os",
   "web_compass_y": "Zvislá os",
   "web_compass_caption_custom": "Vodorovne: {x}. Zvisle: {y}. Vaša pozícia je zlatý trojuholník.",
-  "web_compass_no_you_axes": "Vaša pozícia nie je zobrazená, pretože ste odpovedali na príliš málo otázok v oblasti: {axes}."
+  "web_compass_no_you_axes": "Vaša pozícia nie je zobrazená, pretože ste odpovedali na príliš málo otázok v oblasti: {axes}.",
+  "web_share_download": "Stiahnuť obrázok",
+  "web_share_image": "Zdieľať obrázok",
+  "web_share_preparing": "Pripravujem obrázok…",
+  "web_share_saved": "Obrázok uložený.",
+  "web_img_full_test": "Vyplňte úplný test a získajte profil na {n} čiastkových osiach",
+  "web_img_cta": "Zisti, kde stojíš"
 }

@@ -161,5 +161,11 @@
   "web_compass_x": "Horisontaaltelg",
   "web_compass_y": "Vertikaaltelg",
   "web_compass_caption_custom": "Horisontaalselt: {x}. Vertikaalselt: {y}. Sinu asukoht on kuldne kolmnurk.",
-  "web_compass_no_you_axes": "Sinu asukohta ei näidata, sest vastasid liiga vähestele küsimustele teemal: {axes}."
+  "web_compass_no_you_axes": "Sinu asukohta ei näidata, sest vastasid liiga vähestele küsimustele teemal: {axes}.",
+  "web_share_download": "Laadi pilt alla",
+  "web_share_image": "Jaga pilti",
+  "web_share_preparing": "Pilti valmistatakse…",
+  "web_share_saved": "Pilt salvestatud.",
+  "web_img_full_test": "Tee täielik test, et näha oma profiili {n} alamteljel",
+  "web_img_cta": "Vaata, kus sina oled"
 }

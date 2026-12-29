@@ -161,5 +161,11 @@
   "web_compass_x": "Ais chothrománach",
   "web_compass_y": "Ais ingearach",
   "web_compass_caption_custom": "Cothrománach: {x}. Ingearach: {y}. Is é an triantán órga do shuíomh.",
-  "web_compass_no_you_axes": "Ní thaispeántar do shuíomh mar gur fhreagair tú ró-bheagán ceisteanna faoi: {axes}."
+  "web_compass_no_you_axes": "Ní thaispeántar do shuíomh mar gur fhreagair tú ró-bheagán ceisteanna faoi: {axes}.",
+  "web_share_download": "Íoslódáil an íomhá",
+  "web_share_image": "Comhroinn an íomhá",
+  "web_share_preparing": "Íomhá á hullmhú…",
+  "web_share_saved": "Íomhá sábháilte.",
+  "web_img_full_test": "Déan an tástáil iomlán le haghaidh do phróifíle ar {n} fo-ais",
+  "web_img_cta": "Faigh amach cá seasann tusa"
 }
