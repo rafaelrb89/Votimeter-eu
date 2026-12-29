@@ -158,9 +158,6 @@
   "web_axis_international": "Kansainvälinen politiikka",
   "axis_liberal_desc": "**Politiikka**: Mittaa vallanjaon, riippumattomien instituutioiden ja yksilönvapauksien kannatusta suhteessa vahvaan johtajuuteen, järjestykseen ja rangaistuksiin.",
   "axis_international_desc": "**Kansainvälinen politiikka**: Mittaa kansainvälisen yhteistyön, liittoumien ja Euroopan yhdentymisen kannatusta suhteessa kansalliseen itsemääräämisoikeuteen ja maailman asioista pidättäytymiseen.",
-  "web_compass_x": "Vaaka-akseli",
-  "web_compass_y": "Pystyakseli",
-  "web_compass_caption_custom": "Vaaka: {x}. Pysty: {y}. Sijaintisi on kultainen kolmio.",
   "web_compass_no_you_axes": "Sijaintiasi ei näytetä, koska vastasit liian harvaan kysymykseen aiheesta: {axes}.",
   "web_share_download": "Lataa kuva",
   "web_share_image": "Jaa kuva",
@@ -172,5 +169,6 @@
   "web_img_headline_tie": "Olen yhtä lähellä: {party}",
   "web_img_me": "Minä",
   "web_share_preview_alt": "Esikatselu jaettavasta kuvasta",
-  "web_share_preview_caption": "Tämän kuvan jaat"
+  "web_share_preview_caption": "Tämän kuvan jaat",
+  "web_compass_caption_two": "Kaksi näkymää sijaintiisi: talous × arvot sekä politiikka × kansainvälisyys. Sijaintisi on kultainen kolmio."
 }

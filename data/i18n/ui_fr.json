@@ -158,9 +158,6 @@
   "web_axis_international": "International",
   "axis_liberal_desc": "**Politique**: Mesure le soutien aux contre-pouvoirs, aux institutions indépendantes et aux libertés individuelles, face à l'autorité forte, à l'ordre et à la sanction.",
   "axis_international_desc": "**International**: Mesure le soutien à la coopération internationale, aux alliances et à l'intégration européenne, face à la souveraineté nationale et au retrait des affaires du monde.",
-  "web_compass_x": "Axe horizontal",
-  "web_compass_y": "Axe vertical",
-  "web_compass_caption_custom": "Horizontal : {x}. Vertical : {y}. Votre position est le triangle doré.",
   "web_compass_no_you_axes": "Votre position n'est pas affichée, car vous avez répondu à trop peu de questions sur : {axes}.",
   "web_share_download": "Télécharger l'image",
   "web_share_image": "Partager l'image",
@@ -172,5 +169,6 @@
   "web_img_headline_tie": "Je suis à égale distance de {party}",
   "web_img_me": "Moi",
   "web_share_preview_alt": "Aperçu de l'image à partager",
-  "web_share_preview_caption": "Voici l'image que vous allez partager"
+  "web_share_preview_caption": "Voici l'image que vous allez partager",
+  "web_compass_caption_two": "Deux vues de votre position : économique × social, et politique × international. Votre position est le triangle doré."
 }

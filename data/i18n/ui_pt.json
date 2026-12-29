@@ -158,9 +158,6 @@
   "web_axis_international": "Internacional",
   "axis_liberal_desc": "**Político**: Mede o apoio aos pesos e contrapesos, às instituições independentes e às liberdades individuais, face à liderança forte, à ordem e à punição.",
   "axis_international_desc": "**Internacional**: Mede o apoio à cooperação internacional, às alianças e à integração europeia, face à soberania nacional e ao afastamento dos assuntos mundiais.",
-  "web_compass_x": "Eixo horizontal",
-  "web_compass_y": "Eixo vertical",
-  "web_compass_caption_custom": "Horizontal: {x}. Vertical: {y}. A sua posição é o triângulo dourado.",
   "web_compass_no_you_axes": "A sua posição não aparece porque respondeu a poucas perguntas sobre: {axes}.",
   "web_share_download": "Descarregar imagem",
   "web_share_image": "Partilhar imagem",
@@ -172,5 +169,6 @@
   "web_img_headline_tie": "Fico igualmente perto de {party}",
   "web_img_me": "Eu",
   "web_share_preview_alt": "Pré-visualização da imagem a partilhar",
-  "web_share_preview_caption": "Esta é a imagem que vai partilhar"
+  "web_share_preview_caption": "Esta é a imagem que vai partilhar",
+  "web_compass_caption_two": "Duas perspectivas da sua posição: económico × social e político × internacional. A sua posição é o triângulo dourado."
 }

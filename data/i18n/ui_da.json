@@ -158,9 +158,6 @@
   "web_axis_international": "International politik",
   "axis_liberal_desc": "**Politik**: Måler støtte til magtens tredeling, uafhængige institutioner og individuelle frihedsrettigheder over for stærk ledelse, orden og straf.",
   "axis_international_desc": "**International politik**: Måler støtte til internationalt samarbejde, alliancer og europæisk integration over for national suverænitet og at holde sig ude af verdens anliggender.",
-  "web_compass_x": "Vandret akse",
-  "web_compass_y": "Lodret akse",
-  "web_compass_caption_custom": "Vandret: {x}. Lodret: {y}. Din placering er den gyldne trekant.",
   "web_compass_no_you_axes": "Din placering vises ikke, fordi du har besvaret for få spørgsmål om: {axes}.",
   "web_share_download": "Download billede",
   "web_share_image": "Del billede",
@@ -172,5 +169,6 @@
   "web_img_headline_tie": "Jeg er lige tæt på {party}",
   "web_img_me": "Mig",
   "web_share_preview_alt": "Forhåndsvisning af billedet, der deles",
-  "web_share_preview_caption": "Det er dette billede, du deler"
+  "web_share_preview_caption": "Det er dette billede, du deler",
+  "web_compass_caption_two": "To blik på, hvor du står: økonomi × samfund og politik × internationalt. Din placering er den gyldne trekant."
 }
