@@ -62,8 +62,8 @@
   "wiki_link": "Stranica na Wikipediji",
   "not_available": "–",
   "share_title": "Podijeli rezultate",
-  "share_text": "Riješio sam Votimeter test! Najbliža mi je stranka {party} ({affinity}). Provjeri gdje si ti:",
-  "share_email_subject": "Moj rezultat na Votimeteru",
+  "share_text": "Test Votimeter je riješen! {party} je stranka najsličnija meni ({affinity}). Otkrij koja je tvoja:",
+  "share_email_subject": "Moj rezultat na testu Votimeter",
   "none": "Nijedna",
   "invalid_state": "Pogreška: nevažeće stanje. Počinjem ispočetka.",
   "web_tagline": "Gdje sjedite?",
@@ -141,7 +141,7 @@
   "sub_pol_sovereignty_desc": "Produbiti europsku i međunarodnu integraciju ili zadržati odlučivanje na nacionalnoj razini.",
   "web_privacy": "**Privatnost:** Votimeter ne koristi kolačiće, analitiku ni praćenje. Vaši odgovori spremaju se samo u vašem pregledniku i nikamo se ne šalju.",
   "web_tie_note": "Izjednačeno: ove su stranke jednako blizu vašim odgovorima pa su navedene abecednim redom.",
-  "share_text_tie": "Riješio sam Votimeter test! Jednako su mi blizu {party} ({affinity}). Provjeri gdje si ti:",
+  "share_text_tie": "Test Votimeter je riješen! {party} su stranke najsličnije meni ({affinity}). Otkrij koja je tvoja:",
   "web_too_few_title": "Još nema dovoljno odgovora",
   "web_too_few_text": "Odgovorili ste na {n} pitanja. Za podudaranje sa strankom potrebno je najmanje {min} odgovora, kako bi odražavalo vaše stavove, a ne slučajnost.",
   "web_answer_more": "Nastavite odgovarati",
@@ -170,5 +170,7 @@
   "web_img_cta": "Provjeri gdje si ti",
   "web_img_headline": "Najbliža mi je stranka: {party}",
   "web_img_headline_tie": "Jednako su mi blizu: {party}",
-  "web_img_me": "Ja"
+  "web_img_me": "Ja",
+  "web_share_preview_alt": "Pregled slike za dijeljenje",
+  "web_share_preview_caption": "Ovu ćete sliku podijeliti"
 }

@@ -62,7 +62,7 @@
   "wiki_link": "Strona w Wikipedii",
   "not_available": "b.d.",
   "share_title": "Udostępnij wyniki",
-  "share_text": "Zrobiłem test Votimeter! Najbliżej mi do: {party} ({affinity}). Sprawdź, gdzie jesteś Ty:",
+  "share_text": "Test Votimeter za mną! {party} to partia najbardziej podobna do mnie ({affinity}). Sprawdź, która jest Twoja:",
   "share_email_subject": "Mój wynik w Votimeter",
   "none": "Brak",
   "invalid_state": "Błąd: nieprawidłowy stan. Zaczynam od nowa.",
@@ -141,7 +141,7 @@
   "sub_pol_sovereignty_desc": "Głębsza integracja europejska i międzynarodowa czy decyzje na poziomie krajowym.",
   "web_privacy": "**Prywatność:** Votimeter nie używa plików cookie, narzędzi analitycznych ani śledzenia. Twoje odpowiedzi są przechowywane tylko w Twojej przeglądarce i nigdzie nie są wysyłane.",
   "web_tie_note": "Remis: te partie są równie bliskie Twoim odpowiedziom, dlatego podano je w kolejności alfabetycznej.",
-  "share_text_tie": "Zrobiłem test Votimeter! Jestem równie blisko: {party} ({affinity}). Sprawdź, gdzie jesteś Ty:",
+  "share_text_tie": "Test Votimeter za mną! {party} to partie najbardziej podobne do mnie ({affinity}). Sprawdź, która jest Twoja:",
   "web_too_few_title": "Za mało odpowiedzi",
   "web_too_few_text": "Odpowiedziano na {n} pytań. Dopasowanie partii wymaga co najmniej {min} odpowiedzi, aby odzwierciedlało Twoje poglądy, a nie przypadek.",
   "web_answer_more": "Odpowiadaj dalej",
@@ -170,5 +170,7 @@
   "web_img_cta": "Sprawdź, gdzie jesteś",
   "web_img_headline": "Najbliżej mi do: {party}",
   "web_img_headline_tie": "Jestem równie blisko: {party}",
-  "web_img_me": "Ja"
+  "web_img_me": "Ja",
+  "web_share_preview_alt": "Podgląd obrazu do udostępnienia",
+  "web_share_preview_caption": "Ten obraz zostanie udostępniony"
 }

@@ -62,7 +62,7 @@
   "wiki_link": "Leathanach Vicipéide",
   "not_available": "–",
   "share_title": "Roinn na torthaí",
-  "share_text": "Rinne mé tástáil Votimeter! Is é {party} ({affinity}) an páirtí is gaire dom. Faigh amach cá seasann tusa:",
+  "share_text": "Rinne mé tástáil Votimeter! Is é {party} an páirtí is cosúla liom ({affinity}). Faigh amach cé acu atá agatsa:",
   "share_email_subject": "Mo thoradh ar Votimeter",
   "none": "Dada",
   "invalid_state": "Earráid: staid neamhbhailí. Ag tosú as an nua.",
@@ -141,7 +141,7 @@
   "sub_pol_sovereignty_desc": "Lánpháirtíocht Eorpach agus idirnáisiúnta níos doimhne nó cinntí a choinneáil ar an leibhéal náisiúnta.",
   "web_privacy": "**Príobháideachas:** Ní úsáideann Votimeter fianáin, anailísíocht ná rianú. Ní stóráiltear do fhreagraí ach i do bhrabhsálaí féin agus ní sheoltar áit ar bith iad.",
   "web_tie_note": "Comhscór: tá na páirtithe seo chomh gar céanna do do fhreagraí, mar sin tá siad in ord aibítre.",
-  "share_text_tie": "Rinne mé tástáil Votimeter! Tá mé chomh gar céanna do {party} ({affinity}). Faigh amach cá seasann tusa:",
+  "share_text_tie": "Rinne mé tástáil Votimeter! Is iad {party} na páirtithe is cosúla liom ({affinity}). Faigh amach cé acu atá agatsa:",
   "web_too_few_title": "Níl go leor freagraí fós",
   "web_too_few_text": "D'fhreagair tú {n} cheist. Teastaíonn {min} fhreagra ar a laghad chun páirtí a mheaitseáil, ionas go léireoidh sé do thuairimí agus nach seans é.",
   "web_answer_more": "Lean ort ag freagairt",
@@ -170,5 +170,7 @@
   "web_img_cta": "Faigh amach cá seasann tusa",
   "web_img_headline": "Is é {party} an páirtí is gaire dom",
   "web_img_headline_tie": "Táim chomh gar céanna do {party}",
-  "web_img_me": "Mise"
+  "web_img_me": "Mise",
+  "web_share_preview_alt": "Réamhamharc ar an íomhá le comhroinnt",
+  "web_share_preview_caption": "Seo an íomhá a chomhroinnfidh tú"
 }

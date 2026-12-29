@@ -62,8 +62,8 @@
   "wiki_link": "Stránka na Wikipedii",
   "not_available": "–",
   "share_title": "Sdílet výsledky",
-  "share_text": "Udělal jsem test Votimeter! Nejblíž mám k: {party} ({affinity}). Zjisti, kde stojíš ty:",
-  "share_email_subject": "Můj výsledek ve Votimeteru",
+  "share_text": "Mám za sebou test Votimeter! {party} je strana, která je mi nejbližší ({affinity}). Zjisti, která je tvoje:",
+  "share_email_subject": "Můj výsledek v testu Votimeter",
   "none": "Žádná",
   "invalid_state": "Chyba: neplatný stav. Začínám znovu.",
   "web_tagline": "Kde sedíte?",
@@ -141,7 +141,7 @@
   "sub_pol_sovereignty_desc": "Prohlubovat evropskou a mezinárodní integraci, nebo ponechat rozhodování na národní úrovni.",
   "web_privacy": "**Soukromí:** Votimeter nepoužívá cookies, analytiku ani sledování. Vaše odpovědi se ukládají jen ve vašem prohlížeči a nikam se neodesílají.",
   "web_tie_note": "Remíza: tyto strany jsou vašim odpovědím stejně blízko, proto jsou uvedeny abecedně.",
-  "share_text_tie": "Udělal jsem test Votimeter! Stejně blízko mám k: {party} ({affinity}). Zjisti, kde stojíš ty:",
+  "share_text_tie": "Mám za sebou test Votimeter! {party} jsou strany, které jsou mi nejbližší ({affinity}). Zjisti, která je tvoje:",
   "web_too_few_title": "Zatím málo odpovědí",
   "web_too_few_text": "Odpověděli jste na {n} otázek. Shoda se stranou vyžaduje alespoň {min} odpovědí, aby odrážela vaše názory, a ne náhodu.",
   "web_answer_more": "Pokračovat v odpovídání",
@@ -170,5 +170,7 @@
   "web_img_cta": "Zjisti, kde stojíš",
   "web_img_headline": "Nejblíž mám k: {party}",
   "web_img_headline_tie": "Stejně blízko mám k: {party}",
-  "web_img_me": "Já"
+  "web_img_me": "Já",
+  "web_share_preview_alt": "Náhled obrázku ke sdílení",
+  "web_share_preview_caption": "Tento obrázek budete sdílet"
 }

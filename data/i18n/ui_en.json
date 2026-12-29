@@ -62,7 +62,7 @@
   "wiki_link": "Wikipedia page",
   "not_available": "N/A",
   "share_title": "Share Results",
-  "share_text": "I took the Votimeter test! My closest match was {party} ({affinity}). Find out where you stand:",
+  "share_text": "I took the Votimeter test! {party} is the party most similar to me ({affinity}). Discover which is yours:",
   "share_email_subject": "My Votimeter result",
   "none": "None",
   "invalid_state": "Error: Invalid state. Restarting.",
@@ -141,7 +141,7 @@
   "sub_pol_sovereignty_desc": "Deeper European and international integration versus keeping decisions at national level.",
   "web_privacy": "**Privacy:** Votimeter uses no cookies, no analytics and no tracking. Your answers are stored only in your own browser and are never sent anywhere.",
   "web_tie_note": "Tie: these parties are equally close to your answers, so they are listed in alphabetical order.",
-  "share_text_tie": "I took the Votimeter test! I am equally close to {party} ({affinity}). Find out where you stand:",
+  "share_text_tie": "I took the Votimeter test! {party} are the parties most similar to me ({affinity}). Discover which is yours:",
   "web_too_few_title": "Not enough answers yet",
   "web_too_few_text": "You have answered {n} questions. A party match needs at least {min} answers, so that it reflects your views rather than chance.",
   "web_answer_more": "Keep answering",
@@ -170,5 +170,7 @@
   "web_img_cta": "Find out where you stand",
   "web_img_headline": "I sit closest to {party}",
   "web_img_headline_tie": "I'm equally close to {party}",
-  "web_img_me": "Me"
+  "web_img_me": "Me",
+  "web_share_preview_alt": "Preview of the image to share",
+  "web_share_preview_caption": "This is the image you will share"
 }
