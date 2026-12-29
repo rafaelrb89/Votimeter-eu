@@ -688,13 +688,13 @@
         <div class="share-layout">
         <div class="share-main">
         <h2>${esc(t("share_title"))}</h2>
-        <p class="share-text" id="share-text">${esc(shareText)} ${esc(pageUrl)}</p>
+        <p class="share-text" id="share-text">${esc(shareText)}\n\n${esc(pageUrl)}</p>
         <div class="btn-row">
           <button type="button" class="copy" data-action="copy">${esc(t("web_copy_result"))}</button>
           <a href="https://twitter.com/intent/tweet?text=${enc(shareText)}&url=${enc(pageUrl)}&hashtags=${enc(lt("hashtags"))}" target="_blank" rel="noopener">X</a>
-          <a href="https://wa.me/?text=${enc(shareText + " " + pageUrl)}" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://wa.me/?text=${enc(shareText + "\n\n" + pageUrl)}" target="_blank" rel="noopener">WhatsApp</a>
           <a href="https://www.facebook.com/sharer/sharer.php?u=${enc(pageUrl)}" target="_blank" rel="noopener">Facebook</a>
-          <a href="mailto:?subject=${enc(t("share_email_subject"))}&body=${enc(shareText + " " + pageUrl)}">Email</a>
+          <a href="mailto:?subject=${enc(t("share_email_subject"))}&body=${enc(shareText + "\n\n" + pageUrl)}">Email</a>
         </div>
         <div class="btn-row share-image-row">
           <button type="button" class="image-btn" data-share-image="download">⤓ ${esc(t("web_share_download"))}</button>
@@ -776,7 +776,7 @@
       try {
         const blob = cached || await shareImageBlob(imageData());
         if (btn.dataset.shareImage === "share") {
-          await navigator.share({ files: [new File([blob], fileName, { type: "image/png" })], text: `${shareText} ${pageUrl}` });
+          await navigator.share({ files: [new File([blob], fileName, { type: "image/png" })], text: `${shareText}\n\n${pageUrl}` });
           status.textContent = "";
         } else {
           const a = document.createElement("a");
