@@ -167,5 +167,8 @@
   "web_share_preparing": "Preparazione dell'immagine…",
   "web_share_saved": "Immagine salvata.",
   "web_img_full_test": "Fai il test completo per il tuo profilo su {n} sottoassi",
-  "web_img_cta": "Scopri dove ti collochi"
+  "web_img_cta": "Scopri dove ti collochi",
+  "web_img_headline": "Il partito più vicino a me: {party}",
+  "web_img_headline_tie": "I partiti più vicini a me: {party}",
+  "web_img_me": "Io"
 }

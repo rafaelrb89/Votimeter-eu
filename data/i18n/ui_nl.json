@@ -167,5 +167,8 @@
   "web_share_preparing": "Afbeelding wordt gemaakt…",
   "web_share_saved": "Afbeelding opgeslagen.",
   "web_img_full_test": "Doe de volledige test voor je profiel op {n} subassen",
-  "web_img_cta": "Ontdek waar jij staat"
+  "web_img_cta": "Ontdek waar jij staat",
+  "web_img_headline": "Ik sta het dichtst bij {party}",
+  "web_img_headline_tie": "Ik sta even dicht bij {party}",
+  "web_img_me": "Ik"
 }

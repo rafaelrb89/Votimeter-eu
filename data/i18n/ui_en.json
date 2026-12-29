@@ -167,5 +167,8 @@
   "web_share_preparing": "Preparing image…",
   "web_share_saved": "Image saved.",
   "web_img_full_test": "Take the full test for your profile on {n} sub-axes",
-  "web_img_cta": "Find out where you stand"
+  "web_img_cta": "Find out where you stand",
+  "web_img_headline": "I sit closest to {party}",
+  "web_img_headline_tie": "I'm equally close to {party}",
+  "web_img_me": "Me"
 }

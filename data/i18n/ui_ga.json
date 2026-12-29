@@ -167,5 +167,8 @@
   "web_share_preparing": "Íomhá á hullmhú…",
   "web_share_saved": "Íomhá sábháilte.",
   "web_img_full_test": "Déan an tástáil iomlán le haghaidh do phróifíle ar {n} fo-ais",
-  "web_img_cta": "Faigh amach cá seasann tusa"
+  "web_img_cta": "Faigh amach cá seasann tusa",
+  "web_img_headline": "Is é {party} an páirtí is gaire dom",
+  "web_img_headline_tie": "Táim chomh gar céanna do {party}",
+  "web_img_me": "Mise"
 }

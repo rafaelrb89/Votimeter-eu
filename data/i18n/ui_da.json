@@ -167,5 +167,8 @@
   "web_share_preparing": "Forbereder billede…",
   "web_share_saved": "Billede gemt.",
   "web_img_full_test": "Tag den fulde test for din profil på {n} underakser",
-  "web_img_cta": "Find ud af, hvor du står"
+  "web_img_cta": "Find ud af, hvor du står",
+  "web_img_headline": "Jeg er tættest på {party}",
+  "web_img_headline_tie": "Jeg er lige tæt på {party}",
+  "web_img_me": "Mig"
 }

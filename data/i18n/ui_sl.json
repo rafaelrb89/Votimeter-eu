@@ -167,5 +167,8 @@
   "web_share_preparing": "Pripravljam sliko…",
   "web_share_saved": "Slika je shranjena.",
   "web_img_full_test": "Opravite celotni test za profil na {n} podoseh",
-  "web_img_cta": "Poglej, kje si ti"
+  "web_img_cta": "Poglej, kje si ti",
+  "web_img_headline": "Najbližje mi je: {party}",
+  "web_img_headline_tie": "Enako blizu so mi: {party}",
+  "web_img_me": "Jaz"
 }

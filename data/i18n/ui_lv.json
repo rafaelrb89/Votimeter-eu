@@ -167,5 +167,8 @@
   "web_share_preparing": "Gatavo attēlu…",
   "web_share_saved": "Attēls saglabāts.",
   "web_img_full_test": "Izpildi pilno testu, lai redzētu savu profilu {n} apakšasīs",
-  "web_img_cta": "Uzzini, kur esi tu"
+  "web_img_cta": "Uzzini, kur esi tu",
+  "web_img_headline": "Man vistuvākā ir: {party}",
+  "web_img_headline_tie": "Man vienlīdz tuvas ir: {party}",
+  "web_img_me": "Es"
 }

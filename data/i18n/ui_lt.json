@@ -167,5 +167,8 @@
   "web_share_preparing": "Ruošiamas paveikslėlis…",
   "web_share_saved": "Paveikslėlis išsaugotas.",
   "web_img_full_test": "Atlikite visą testą ir pamatysite savo profilį {n} dalinėse ašyse",
-  "web_img_cta": "Sužinokite, kur esate jūs"
+  "web_img_cta": "Sužinokite, kur esate jūs",
+  "web_img_headline": "Man artimiausia: {party}",
+  "web_img_headline_tie": "Man vienodai artimos: {party}",
+  "web_img_me": "Aš"
 }

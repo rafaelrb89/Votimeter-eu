@@ -167,5 +167,8 @@
   "web_share_preparing": "Kép készítése…",
   "web_share_saved": "Kép mentve.",
   "web_img_full_test": "Töltse ki a teljes tesztet a(z) {n} altengelyes profilért",
-  "web_img_cta": "Nézd meg, te hol állsz"
+  "web_img_cta": "Nézd meg, te hol állsz",
+  "web_img_headline": "Hozzám legközelebb: {party}",
+  "web_img_headline_tie": "Hozzám egyformán közel: {party}",
+  "web_img_me": "Én"
 }

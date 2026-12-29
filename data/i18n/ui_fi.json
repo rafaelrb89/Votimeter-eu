@@ -167,5 +167,8 @@
   "web_share_preparing": "Kuvaa valmistellaan…",
   "web_share_saved": "Kuva tallennettu.",
   "web_img_full_test": "Tee koko testi, niin saat profiilisi {n} ala-akselilla",
-  "web_img_cta": "Katso, missä sinä olet"
+  "web_img_cta": "Katso, missä sinä olet",
+  "web_img_headline": "Olen lähimpänä: {party}",
+  "web_img_headline_tie": "Olen yhtä lähellä: {party}",
+  "web_img_me": "Minä"
 }

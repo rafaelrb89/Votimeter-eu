@@ -167,5 +167,8 @@
   "web_share_preparing": "Förbereder bild…",
   "web_share_saved": "Bilden har sparats.",
   "web_img_full_test": "Gör hela testet för din profil på {n} delaxlar",
-  "web_img_cta": "Ta reda på var du står"
+  "web_img_cta": "Ta reda på var du står",
+  "web_img_headline": "Jag står närmast {party}",
+  "web_img_headline_tie": "Jag står lika nära {party}",
+  "web_img_me": "Jag"
 }

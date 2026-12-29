@@ -167,5 +167,8 @@
   "web_share_preparing": "Preparando la imagen…",
   "web_share_saved": "Imagen guardada.",
   "web_img_full_test": "Haz el test completo para ver tu perfil en {n} subejes",
-  "web_img_cta": "Descubre dónde te sitúas"
+  "web_img_cta": "Descubre dónde te sitúas",
+  "web_img_headline": "Estoy más cerca de {party}",
+  "web_img_headline_tie": "Estoy igual de cerca de {party}",
+  "web_img_me": "Yo"
 }

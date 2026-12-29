@@ -167,5 +167,8 @@
   "web_share_preparing": "Priprema slike…",
   "web_share_saved": "Slika je spremljena.",
   "web_img_full_test": "Riješite cijeli test za profil na {n} podosi",
-  "web_img_cta": "Provjeri gdje si ti"
+  "web_img_cta": "Provjeri gdje si ti",
+  "web_img_headline": "Najbliža mi je stranka: {party}",
+  "web_img_headline_tie": "Jednako su mi blizu: {party}",
+  "web_img_me": "Ja"
 }

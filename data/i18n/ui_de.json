@@ -167,5 +167,8 @@
   "web_share_preparing": "Bild wird erstellt…",
   "web_share_saved": "Bild gespeichert.",
   "web_img_full_test": "Machen Sie den vollständigen Test für Ihr Profil auf {n} Unterachsen",
-  "web_img_cta": "Finde heraus, wo du stehst"
+  "web_img_cta": "Finde heraus, wo du stehst",
+  "web_img_headline": "Ich stehe {party} am nächsten",
+  "web_img_headline_tie": "Ich stehe {party} gleich nahe",
+  "web_img_me": "Ich"
 }

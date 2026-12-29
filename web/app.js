@@ -722,7 +722,8 @@
         you: youV === null || youV === undefined ? null : shown(key, youV),
         marks: parties.map((p) => ({ color: p.color, v: p[key] === null || p[key] === undefined ? null : shown(key, p[key]) })) });
       return {
-        headline: t("web_you_sit_with", { party: listText(leaders) }),
+        headline: t(leaders.length > 1 ? "web_img_headline_tie" : "web_img_headline", { party: listText(leaders) }),
+        me: t("web_img_me"),
         title: lt("short_name"),
         national: top,
         europe: state.landscape === "eu" || !eu ? null : { title: textOf(eu, "short_name"), top: topOf(eu, affinity(answers, eu)) },
@@ -802,6 +803,25 @@
     };
 
     ctx.fillStyle = IMG.bg; ctx.fillRect(0, 0, W, H);
+    // Oversized, faint logo watermark (bottom left, partly cropped)
+    ctx.save(); ctx.globalAlpha = 0.045; ctx.strokeStyle = IMG.ink; ctx.lineCap = "round"; ctx.lineWidth = 110;
+    ctx.beginPath(); ctx.arc(150, 1640, 760, Math.PI, 2 * Math.PI); ctx.stroke();
+    ctx.beginPath(); ctx.arc(150, 1640, 400, Math.PI, 2 * Math.PI); ctx.stroke();
+    ctx.fillStyle = IMG.gold; ctx.globalAlpha = 0.06; ctx.beginPath(); ctx.arc(150, 1640, 90, 0, 2 * Math.PI); ctx.fill();
+    ctx.restore();
+    // A parliament of gold seats in the top-right corner, partly cropped
+    ctx.save(); ctx.fillStyle = IMG.gold;
+    const hx = W - 70, hy = 300;
+    for (let r = 150, row = 0; r <= 390; r += 34, row++) {
+      const n = Math.round((Math.PI * r) / 30);
+      for (let k = 0; k <= n; k++) {
+        const a = Math.PI + (k / n) * Math.PI, x = hx + r * Math.cos(a), y = hy + r * Math.sin(a);
+        if (x > W + 12 || y < -12) continue;
+        ctx.globalAlpha = 0.035 + 0.035 * (1 - row / 8);
+        ctx.beginPath(); ctx.arc(x, y, 9, 0, 2 * Math.PI); ctx.fill();
+      }
+    }
+    ctx.restore();
 
     // Header: wordmark and landscape
     ctx.lineWidth = 5; ctx.strokeStyle = IMG.ink; ctx.lineCap = "round";
@@ -834,44 +854,57 @@
       });
     });
 
-    // Compass
+    // Two compasses: economic × social and political × international
     const cTop = 590, cH = 540;
     rrect(M, cTop, W - 2 * M, cH, 22, IMG.panel);
-    const ax = d.compass.axes.x, ay = d.compass.axes.y;
     text(t("compass_title"), M + 28, cTop + 50, { size: 22, weight: 600, color: IMG.muted, caps: true });
-    const S = 400, cx0 = (W - S) / 2 + 30, cy0 = cTop + 80;
-    const X = (v) => cx0 + ((v + 1.1) / 2.2) * S, Y = (v) => cy0 + ((1.1 - v) / 2.2) * S;
-    ctx.strokeStyle = IMG.rule; ctx.lineWidth = 2; ctx.strokeRect(cx0, cy0, S, S);
-    ctx.setLineDash([6, 8]); ctx.beginPath(); ctx.moveTo(X(0), cy0); ctx.lineTo(X(0), cy0 + S); ctx.moveTo(cx0, Y(0)); ctx.lineTo(cx0 + S, Y(0)); ctx.stroke(); ctx.setLineDash([]);
-    text(t(endKeys(ax)[0]), cx0, cy0 + S + 34, { size: 20, weight: 600, color: IMG.muted, caps: true, max: S / 2 - 10 });
-    text(t(endKeys(ax)[1]), cx0 + S, cy0 + S + 34, { size: 20, weight: 600, color: IMG.muted, caps: true, align: "right", max: S / 2 - 10 });
-    ctx.save(); ctx.translate(cx0 - 22, cy0); ctx.rotate(-Math.PI / 2);
-    text(t(AXIS_ENDS[ay][1]), 0, 0, { size: 20, weight: 600, color: IMG.muted, caps: true, align: "right", max: S / 2 - 10 });
-    text(t(AXIS_ENDS[ay][0]), -S, 0, { size: 20, weight: 600, color: IMG.muted, caps: true, max: S / 2 - 10 });
-    ctx.restore();
-    const px = (o) => X(shown(ax, o[ax])), py = (o) => Y(o[ay]);
-    const placed = [];
-    const hit = (b) => placed.some((o) => b.x < o.x + o.w && b.x + b.w > o.x && b.y < o.y + o.h && b.y + b.h > o.y);
-    const ok = (o) => o[ax] !== null && o[ax] !== undefined && o[ay] !== null && o[ay] !== undefined;
-    const parties = d.compass.parties.filter(ok);
-    const youOk = ok(d.compass.you);
-    parties.forEach((p) => placed.push({ x: px(p) - 8, y: py(p) - 8, w: 16, h: 16 }));
-    if (youOk) placed.push({ x: px(d.compass.you) - 14, y: py(d.compass.you) - 14, w: 28, h: 28 });
-    parties.filter((p) => !p.top).forEach((p) => dot(px(p), py(p), 7, p.color, 0.7));
-    parties.filter((p) => p.top).forEach((p) => dot(px(p), py(p), 12, p.color));
-    const label = (str, x, y, size, weight, color, optional) => {
-      font(size, weight);
-      const w = ctx.measureText(str).width + 4, h = size;
-      const boxes = [[x + 14, y - h / 2], [x - 14 - w, y - h / 2], [x - w / 2, y - 16 - h], [x - w / 2, y + 14]]
-        .map(([bx, by]) => ({ x: bx, y: by, w, h })).filter((b) => b.x >= cx0 - 4 && b.x + b.w <= W - M - 10 && b.y >= cTop + 60 && b.y + b.h <= cy0 + S + 8);
-      const box = boxes.find((b) => !hit(b)) || (optional ? null : boxes[0]);
-      if (!box) return;
-      placed.push(box);
-      text(str, box.x, box.y + h * 0.82, { size, weight, color });
+    const chart = (x0, ax, ay) => {
+      const S = 350, y0 = cTop + 92, half = (W - 2 * M) / 2;
+      const X = (v) => x0 + ((v + 1.1) / 2.2) * S, Y = (v) => y0 + ((1.1 - v) / 2.2) * S;
+      ctx.strokeStyle = IMG.rule; ctx.lineWidth = 2; ctx.strokeRect(x0, y0, S, S);
+      ctx.setLineDash([6, 8]); ctx.beginPath(); ctx.moveTo(X(0), y0); ctx.lineTo(X(0), y0 + S); ctx.moveTo(x0, Y(0)); ctx.lineTo(x0 + S, Y(0)); ctx.stroke(); ctx.setLineDash([]);
+      const end = { size: 18, weight: 600, color: IMG.muted, caps: true, max: S / 2 - 8 };
+      text(t(endKeys(ax)[0]), x0, y0 + S + 32, end);
+      text(t(endKeys(ax)[1]), x0 + S, y0 + S + 32, { ...end, align: "right" });
+      ctx.save(); ctx.translate(x0 - 18, y0); ctx.rotate(-Math.PI / 2);
+      text(t(AXIS_ENDS[ay][1]), 0, 0, { ...end, align: "right" });
+      text(t(AXIS_ENDS[ay][0]), -S, 0, end);
+      ctx.restore();
+      const px = (o) => X(shown(ax, o[ax])), py = (o) => Y(o[ay]);
+      const placed = [];
+      const overlap = (b) => placed.reduce((sum, o) => {
+        const dx = Math.min(b.x + b.w, o.x + o.w) - Math.max(b.x, o.x), dy = Math.min(b.y + b.h, o.y + o.h) - Math.max(b.y, o.y);
+        return sum + (dx > 0 && dy > 0 ? dx * dy : 0);
+      }, 0);
+      const ok = (o) => o[ax] !== null && o[ax] !== undefined && o[ay] !== null && o[ay] !== undefined;
+      const parties = d.compass.parties.filter(ok);
+      const youOk = ok(d.compass.you);
+      parties.forEach((p) => placed.push({ x: px(p) - 8, y: py(p) - 8, w: 16, h: 16 }));
+      if (youOk) placed.push({ x: px(d.compass.you) - 13, y: py(d.compass.you) - 13, w: 26, h: 26 });
+      parties.filter((p) => !p.top).forEach((p) => dot(px(p), py(p), 6, p.color, 0.7));
+      parties.filter((p) => p.top).forEach((p) => dot(px(p), py(p), 11, p.color));
+      const label = (str, x, y, size, weight, color, optional) => {
+        font(size, weight);
+        const w = ctx.measureText(str).width + 4, h = size;
+        // right, left, above, below, the diagonals, then a second ring further out
+        const boxes = [[x + 13, y - h / 2], [x - 13 - w, y - h / 2], [x - w / 2, y - 15 - h], [x - w / 2, y + 13],
+          [x + 10, y - 10 - h], [x + 10, y + 10], [x - 10 - w, y - 10 - h], [x - 10 - w, y + 10],
+          [x + 34, y - h / 2], [x - 34 - w, y - h / 2], [x - w / 2, y - 36 - h], [x - w / 2, y + 34],
+          [x + 28, y + 24], [x + 28, y - 24 - h]]
+          .map(([bx, by]) => ({ x: bx, y: by, w, h }))
+          .filter((b) => b.x >= x0 - 4 && b.x + b.w <= x0 + S + (half - S) / 2 && b.y >= cTop + 62 && b.y + b.h <= y0 + S + 6);
+        let box = boxes.find((b) => overlap(b) === 0);
+        if (!box && !optional) box = boxes.reduce((best, b) => (overlap(b) < overlap(best) ? b : best), boxes[0]);
+        if (!box) return;
+        placed.push(box);
+        text(str, box.x, box.y + h * 0.82, { size, weight, color });
+      };
+      if (youOk) { tri(px(d.compass.you), py(d.compass.you), 15); label(d.me, px(d.compass.you), py(d.compass.you), 22, 800, IMG.gold); }
+      parties.filter((p) => p.top).forEach((p) => label(p.code, px(p), py(p), 21, 800, IMG.ink));
+      parties.filter((p) => !p.top).forEach((p) => label(p.code, px(p), py(p), 15, 600, IMG.muted, true));
     };
-    if (youOk) { tri(px(d.compass.you), py(d.compass.you), 16); label(t("you"), px(d.compass.you), py(d.compass.you), 24, 800, IMG.gold); }
-    parties.filter((p) => p.top).forEach((p) => label(p.code, px(p), py(p), 24, 800, IMG.ink));
-    parties.filter((p) => !p.top).forEach((p) => label(p.code, px(p), py(p), 17, 600, IMG.muted, true));
+    chart(M + 74, "economic", "social");
+    chart(M + (W - 2 * M) / 2 + 74, "liberal", "international");
 
     // Detailed profile: one line per axis, the user and the three closest parties
     const pTop = 1160;
@@ -883,7 +916,7 @@
       const w = text(p.code, lx, pTop + 50, { size: 20, weight: 600, color: IMG.ink2, align: "right", max: 140 });
       dot(lx - w - 14, pTop + 43, 8, p.color); lx -= w + 40;
     });
-    const yw = text(t("you"), lx, pTop + 50, { size: 20, weight: 800, color: IMG.gold, align: "right" });
+    const yw = text(d.me, lx, pTop + 50, { size: 20, weight: 800, color: IMG.gold, align: "right" });
     tri(lx - yw - 14, pTop + 44, 10);
 
     const L0 = M + 250, L1 = W - M - 250;

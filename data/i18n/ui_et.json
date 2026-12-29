@@ -167,5 +167,8 @@
   "web_share_preparing": "Pilti valmistatakse…",
   "web_share_saved": "Pilt salvestatud.",
   "web_img_full_test": "Tee täielik test, et näha oma profiili {n} alamteljel",
-  "web_img_cta": "Vaata, kus sina oled"
+  "web_img_cta": "Vaata, kus sina oled",
+  "web_img_headline": "Mulle on kõige lähemal: {party}",
+  "web_img_headline_tie": "Mulle on võrdselt lähedal: {party}",
+  "web_img_me": "Mina"
 }

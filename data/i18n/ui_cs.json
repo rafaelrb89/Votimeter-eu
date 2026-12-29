@@ -167,5 +167,8 @@
   "web_share_preparing": "Připravuji obrázek…",
   "web_share_saved": "Obrázek uložen.",
   "web_img_full_test": "Vyplňte úplný test a získejte profil na {n} dílčích osách",
-  "web_img_cta": "Zjisti, kde stojíš"
+  "web_img_cta": "Zjisti, kde stojíš",
+  "web_img_headline": "Nejblíž mám k: {party}",
+  "web_img_headline_tie": "Stejně blízko mám k: {party}",
+  "web_img_me": "Já"
 }
