@@ -170,5 +170,10 @@
   "web_img_me": "Io",
   "web_share_preview_alt": "Anteprima dell'immagine da condividere",
   "web_share_preview_caption": "Questa è l'immagine che condividerai",
-  "web_compass_caption_two": "Due prospettive sulla tua posizione: economico × sociale e politico × internazionale. La tua posizione è il triangolo dorato."
+  "web_compass_caption_two": "Due prospettive sulla tua posizione: economico × sociale e politico × internazionale. La tua posizione è il triangolo dorato.",
+  "web_label_language": "Lingua:",
+  "web_label_parliament": "Parlamento:",
+  "web_home_change_hint": "Un altro Paese, o il Parlamento europeo? Sceglilo nel menu **Parlamento** in alto.",
+  "web_results_change_hint": "Confrontati con i partiti di un altro Paese: sceglilo nel menu **Parlamento** in alto. Le tue risposte restano salvate, non serve rifare il test.",
+  "web_change": "Cambia"
 }

@@ -170,5 +170,10 @@
   "web_img_me": "Aš",
   "web_share_preview_alt": "Bendrinamo paveikslėlio peržiūra",
   "web_share_preview_caption": "Šį paveikslėlį bendrinsite",
-  "web_compass_caption_two": "Du požiūriai į jūsų padėtį: ekonomika × visuomenė ir politika × tarptautiniai reikalai. Jūsų padėtis – auksinis trikampis."
+  "web_compass_caption_two": "Du požiūriai į jūsų padėtį: ekonomika × visuomenė ir politika × tarptautiniai reikalai. Jūsų padėtis – auksinis trikampis.",
+  "web_label_language": "Kalba:",
+  "web_label_parliament": "Parlamentas:",
+  "web_home_change_hint": "Kita šalis ar Europos Parlamentas? Pasirinkite viršuje esančiame meniu **Parlamentas**.",
+  "web_results_change_hint": "Palyginkite save su kitos šalies partijomis: pasirinkite ją viršuje esančiame meniu **Parlamentas**. Jūsų atsakymai išsaugomi, todėl testo kartoti nereikia.",
+  "web_change": "Keisti"
 }

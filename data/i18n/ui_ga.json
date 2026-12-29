@@ -170,5 +170,10 @@
   "web_img_me": "Mise",
   "web_share_preview_alt": "Réamhamharc ar an íomhá le comhroinnt",
   "web_share_preview_caption": "Seo an íomhá a chomhroinnfidh tú",
-  "web_compass_caption_two": "Dhá radharc ar do sheasamh: geilleagar × sochaí, agus polaitíocht × cúrsaí idirnáisiúnta. Is é an triantán órga do shuíomh."
+  "web_compass_caption_two": "Dhá radharc ar do sheasamh: geilleagar × sochaí, agus polaitíocht × cúrsaí idirnáisiúnta. Is é an triantán órga do shuíomh.",
+  "web_label_language": "Teanga:",
+  "web_label_parliament": "Parlaimint:",
+  "web_home_change_hint": "Tír eile, nó Parlaimint na hEorpa? Roghnaigh sa roghchlár **Parlaimint** ag an mbarr.",
+  "web_results_change_hint": "Cuir tú féin i gcomparáid le páirtithe tíre eile: roghnaigh í sa roghchlár **Parlaimint** ag an mbarr. Coinnítear do fhreagraí, mar sin ní gá an tástáil a dhéanamh arís.",
+  "web_change": "Athraigh"
 }

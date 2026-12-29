@@ -170,5 +170,10 @@
   "web_img_me": "Me",
   "web_share_preview_alt": "Preview of the image to share",
   "web_share_preview_caption": "This is the image you will share",
-  "web_compass_caption_two": "Two views of where you stand: economic × social, and political × international. Your position is the gold triangle."
+  "web_compass_caption_two": "Two views of where you stand: economic × social, and political × international. Your position is the gold triangle.",
+  "web_label_language": "Language:",
+  "web_label_parliament": "Parliament:",
+  "web_home_change_hint": "Want another country, or the European Parliament? Choose it in the **Parliament** menu at the top.",
+  "web_results_change_hint": "Compare yourself with another country's parties: choose it in the **Parliament** menu at the top. Your answers are kept, so there's no need to retake the test.",
+  "web_change": "Change"
 }

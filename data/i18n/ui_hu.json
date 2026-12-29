@@ -170,5 +170,10 @@
   "web_img_me": "Én",
   "web_share_preview_alt": "A megosztandó kép előnézete",
   "web_share_preview_caption": "Ezt a képet fogja megosztani",
-  "web_compass_caption_two": "Két nézet a helyéről: gazdaság × társadalom, valamint politika × nemzetközi ügyek. Az Ön helye az arany háromszög."
+  "web_compass_caption_two": "Két nézet a helyéről: gazdaság × társadalom, valamint politika × nemzetközi ügyek. Az Ön helye az arany háromszög.",
+  "web_label_language": "Nyelv:",
+  "web_label_parliament": "Parlament:",
+  "web_home_change_hint": "Másik ország vagy az Európai Parlament? Válassza ki fent a **Parlament** menüben.",
+  "web_results_change_hint": "Hasonlítsa össze magát egy másik ország pártjaival: válassza ki fent a **Parlament** menüben. A válaszai megmaradnak, nem kell újra kitöltenie a tesztet.",
+  "web_change": "Módosítás"
 }

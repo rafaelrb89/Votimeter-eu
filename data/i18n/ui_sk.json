@@ -170,5 +170,10 @@
   "web_img_me": "Ja",
   "web_share_preview_alt": "Náhľad obrázka na zdieľanie",
   "web_share_preview_caption": "Tento obrázok budete zdieľať",
-  "web_compass_caption_two": "Dva pohľady na vašu pozíciu: ekonomika × spoločnosť a politika × medzinárodné vzťahy. Vaša pozícia je zlatý trojuholník."
+  "web_compass_caption_two": "Dva pohľady na vašu pozíciu: ekonomika × spoločnosť a politika × medzinárodné vzťahy. Vaša pozícia je zlatý trojuholník.",
+  "web_label_language": "Jazyk:",
+  "web_label_parliament": "Parlament:",
+  "web_home_change_hint": "Iná krajina alebo Európsky parlament? Vyberte ich v ponuke **Parlament** hore.",
+  "web_results_change_hint": "Porovnajte sa so stranami inej krajiny: vyberte ju v ponuke **Parlament** hore. Vaše odpovede zostanú uložené, test nemusíte opakovať.",
+  "web_change": "Zmeniť"
 }

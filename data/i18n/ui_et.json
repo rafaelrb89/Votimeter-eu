@@ -170,5 +170,10 @@
   "web_img_me": "Mina",
   "web_share_preview_alt": "Jagatava pildi eelvaade",
   "web_share_preview_caption": "Seda pilti sa jagad",
-  "web_compass_caption_two": "Kaks vaadet sinu asukohale: majandus × ühiskond ning poliitika × rahvusvaheline. Sinu asukoht on kuldne kolmnurk."
+  "web_compass_caption_two": "Kaks vaadet sinu asukohale: majandus × ühiskond ning poliitika × rahvusvaheline. Sinu asukoht on kuldne kolmnurk.",
+  "web_label_language": "Keel:",
+  "web_label_parliament": "Parlament:",
+  "web_home_change_hint": "Mõni teine riik või Euroopa Parlament? Vali see üleval menüüst **Parlament**.",
+  "web_results_change_hint": "Võrdle end teise riigi erakondadega: vali see üleval menüüst **Parlament**. Sinu vastused jäävad alles, testi pole vaja uuesti teha.",
+  "web_change": "Muuda"
 }

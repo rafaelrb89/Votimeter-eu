@@ -278,13 +278,14 @@
   // ------------------------------------------------------------------ chrome
   function renderSwitches() {
     const langSelect = document.getElementById("lang-select");
-    langSelect.setAttribute("aria-label", t("language_label"));
+    const setLabel = (id, key) => { const el = document.getElementById(id); if (el) el.textContent = t(key); };
+    setLabel("lang-label", "web_label_language");
+    setLabel("landscape-label", "web_label_parliament");
     langSelect.innerHTML = Object.entries(DATA.languages)
       .sort(([ca, a], [cb, b]) => (cb === DATA.defaults.lang) - (ca === DATA.defaults.lang) || a.name.localeCompare(b.name))
       .map(([code, l]) => `<option value="${code}" lang="${code}"${code === state.lang ? " selected" : ""}>${esc(l.name)}</option>`)
       .join("");
     const select = document.getElementById("landscape-select");
-    select.setAttribute("aria-label", t("landscape_label"));
     const option = (l) => `<option value="${l.id}"${l.id === state.landscape ? " selected" : ""}>${esc(textOf(l, "short_name"))}</option>`;
     const countries = DATA.landscapes.filter((l) => l.id !== "eu")
       .sort((a, b) => textOf(a, "short_name").localeCompare(textOf(b, "short_name"), state.lang));
@@ -336,7 +337,8 @@
     view.appendChild(hero);
     const fig = hero.querySelector(".chamber");
     drawHemicycle(fig, {});
-    fig.insertAdjacentHTML("beforeend", `${legendHtml()}<figcaption class="small">${esc(lt("hemicycle_note"))}</figcaption>`);
+    fig.insertAdjacentHTML("beforeend", `${legendHtml()}<figcaption class="small">${esc(lt("hemicycle_note"))}</figcaption>
+      <p class="change-hint">${md(t("web_home_change_hint"))}</p>`);
 
     const counts = {};
     DATA.questions.forEach((q) => (counts[questionAxis(q)] = (counts[questionAxis(q)] || 0) + 1));
@@ -503,13 +505,15 @@
     verdict.className = "verdict";
     verdict.innerHTML = `
       <div class="verdict-copy">
-        <p class="eyebrow">${esc(t("web_your_seat"))} · ${esc(lt("short_name"))}</p>
+        <p class="eyebrow">${esc(t("web_your_seat"))} · ${esc(lt("short_name"))}
+          <button type="button" class="change-link" data-action="change-parliament">${esc(t("web_change"))} ↑</button></p>
         <h1 class="verdict-title${tie ? " is-tie" : ""}">${fill(esc(t("web_you_sit_with", { party: "{party}" })), { party: listJoin(leaders, chip) })}</h1>
         <p class="verdict-name">${leaders.map((c) => esc(partyInfo(c).name || "")).filter(Boolean).join(" · ")}</p>
         <p class="verdict-score"><strong>${pctR(top.score)}</strong><span>${esc(t("web_match"))}</span></p>
         ${tie ? `<p class="basis">${esc(t("web_tie_note"))}</p>` : ""}
         ${thinAxes.length ? `<p class="basis">${esc(t("web_axes_missing", { axes: listText(thinAxes.map((a) => t("web_axis_" + a))) }))}</p>` : ""}
         <p class="basis">${esc(basis)}</p>
+        <p class="change-hint">${md(t("web_results_change_hint"))}</p>
       </div>
       <figure class="chamber" style="margin:0"></figure>`;
     view.appendChild(verdict);
@@ -1106,6 +1110,16 @@
       back,
       "see-results": () => { state.mode = "results"; render(); focusView(); },
       continue: continueFull,
+      "change-parliament": () => {
+        // Point at the Parliament menu: scroll up, focus it, highlight it briefly, open it where the browser allows.
+        const sel = document.getElementById("landscape-select");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        sel.focus({ preventScroll: true });
+        const field = sel.closest(".switch-field");
+        field.classList.remove("is-pointed"); void field.offsetWidth; field.classList.add("is-pointed");
+        setTimeout(() => field.classList.remove("is-pointed"), 2400);
+        try { if (sel.showPicker) sel.showPicker(); } catch (e) { /* not allowed here: focus and highlight are enough */ }
+      },
       "answer-more": () => {
         const i = state.sequence.findIndex((id) => state.answers[id] === undefined);
         state.idx = i < 0 ? 0 : i;

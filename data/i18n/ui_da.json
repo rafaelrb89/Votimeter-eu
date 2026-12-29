@@ -170,5 +170,10 @@
   "web_img_me": "Mig",
   "web_share_preview_alt": "Forhåndsvisning af billedet, der deles",
   "web_share_preview_caption": "Det er dette billede, du deler",
-  "web_compass_caption_two": "To blik på, hvor du står: økonomi × samfund og politik × internationalt. Din placering er den gyldne trekant."
+  "web_compass_caption_two": "To blik på, hvor du står: økonomi × samfund og politik × internationalt. Din placering er den gyldne trekant.",
+  "web_label_language": "Sprog:",
+  "web_label_parliament": "Parlament:",
+  "web_home_change_hint": "Et andet land, eller Europa-Parlamentet? Vælg det i menuen **Parlament** øverst.",
+  "web_results_change_hint": "Sammenlign dig med et andet lands partier: vælg det i menuen **Parlament** øverst. Dine svar gemmes, så du behøver ikke tage testen igen.",
+  "web_change": "Skift"
 }

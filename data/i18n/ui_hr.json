@@ -170,5 +170,10 @@
   "web_img_me": "Ja",
   "web_share_preview_alt": "Pregled slike za dijeljenje",
   "web_share_preview_caption": "Ovu ćete sliku podijeliti",
-  "web_compass_caption_two": "Dva pogleda na vaš položaj: gospodarstvo × društvo te politika × međunarodni odnosi. Vaš položaj je zlatni trokut."
+  "web_compass_caption_two": "Dva pogleda na vaš položaj: gospodarstvo × društvo te politika × međunarodni odnosi. Vaš položaj je zlatni trokut.",
+  "web_label_language": "Jezik:",
+  "web_label_parliament": "Parlament:",
+  "web_home_change_hint": "Druga zemlja ili Europski parlament? Odaberite u izborniku **Parlament** na vrhu.",
+  "web_results_change_hint": "Usporedite se sa strankama druge zemlje: odaberite je u izborniku **Parlament** na vrhu. Vaši odgovori ostaju spremljeni, test ne morate ponavljati.",
+  "web_change": "Promijeni"
 }
