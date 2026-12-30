@@ -698,8 +698,9 @@
       return (x) => `${(x * 100).toFixed(dec)}%`;
     };
     const colorIn = (L, code) => (L.parties.find((p) => p.code === code) || {}).color || UNAFFILIATED_COLOR;
-    const nameIn = (L, code) => (((L.text[state.lang] || {}).parties || {})[code] || (L.text.en.parties || {})[code] || {}).name || "";
-    const topOf = (L, list) => { const f = pctOf(list); return list.slice(0, 3).map((r) => ({ code: r.code, pct: f(r.score), color: colorIn(L, r.code), name: nameIn(L, r.code) })); };
+    // On the card: the code where people know the party by it (PS, PAN, FDP), otherwise its usual name.
+    const labelIn = (L, code) => (L.parties.find((p) => p.code === code) || {}).label || code;
+    const topOf = (L, list) => { const f = pctOf(list); return list.slice(0, 3).map((r) => ({ code: r.code, pct: f(r.score), color: colorIn(L, r.code), name: labelIn(L, r.code) })); };
     const imageData = () => {
       const L = landscape();
       const top = topOf(L, ranking);

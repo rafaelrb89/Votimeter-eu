@@ -61,7 +61,7 @@ def build() -> dict:
                 texts[lang] = json.loads(path.read_text(encoding="utf-8"))
         bundle["landscapes"].append({
             "id": landscape_id,
-            "parties": [{"code": p.code, "color": p.color, "url": p.url} for p in landscape.parties],
+            "parties": [{"code": p.code, "color": p.color, "url": p.url, "label": p.label} for p in landscape.parties],
             "positions": {code: landscape.positions.loc[question_ids, code].astype(int).tolist() for code in landscape.party_codes},
             "hemicycle": [list(seat) for seat in landscape.hemicycle],
             "text": texts,
