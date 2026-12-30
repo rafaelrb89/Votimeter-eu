@@ -6,7 +6,7 @@ Layout of ``data/``:
 - ``questions/text_<lang>.csv``     id, text (one file per language)
 - ``i18n/ui_<lang>.json``           interface strings (one file per language)
 - ``landscapes/landscapes.csv``     ordered list of landscape ids
-- ``landscapes/<id>/parties.csv``   code, color, url (language-neutral)
+- ``landscapes/<id>/parties.csv``   code, color, url, optional label (language-neutral)
 - ``landscapes/<id>/positions.csv`` id + one column per party code, values in -2..2
 - ``landscapes/<id>/text_<lang>.json`` landscape strings and party details
 - ``landscapes/<id>/hemicycle.csv`` code, seats, in seating order left to right
@@ -38,6 +38,7 @@ class Party:
     color: str
     url: str
     details: dict
+    label: str = ""  # the name people use, where the code is only an internal abbreviation
 
 
 @dataclass(frozen=True)
@@ -122,7 +123,7 @@ def load_landscape(landscape_id: str, lang: str, data_dir: Path = DATA_DIR) -> L
         raise DataError(f"{landscape_id}/text_{FALLBACK_LANGUAGE}.json: no details for {missing}")
 
     parties = tuple(
-        Party(code=row.code, color=row.color, url=row.url, details=details[row.code])
+        Party(code=row.code, color=row.color, url=row.url, label=getattr(row, "label", "") or "", details=details[row.code])
         for row in parties_df.itertuples(index=False)
     )
     return Landscape(
