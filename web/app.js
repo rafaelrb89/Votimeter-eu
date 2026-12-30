@@ -776,6 +776,34 @@
   const IMG = { W: 1080, H: 1920, M: 60, bg: "#0B1330", panel: "#121C40", rule: "#26315A", ink: "#EEF1F8", ink2: "#BAC1D6", muted: "#8A93AE", gold: "#F7C531" };
   const FONT = "Archivo, 'Helvetica Neue', Arial, sans-serif";
 
+  // Fit a name in maxW: largest single line down to 72% of the size, then wrapped lines (two, or three in
+  // the top row), then an ellipsis as a last resort.
+  function fitName(name, maxW, r, setFont) {
+    const ctx = fitName.ctx || (fitName.ctx = document.createElement("canvas").getContext("2d"));
+    const width = (str, sz) => { setFont.call(null, sz); ctx.font = fitName.font(sz, r.weight); return ctx.measureText(str).width; };
+    for (let sz = r.size; sz >= Math.round(r.size * 0.72); sz--) if (width(name, sz) <= maxW) return { size: sz, lines: [name] };
+    const words = name.split(/\s+/);
+    const wrap = (sz) => {
+      const lines = [""];
+      for (const w of words) {
+        const cand = lines[lines.length - 1] ? `${lines[lines.length - 1]} ${w}` : w;
+        if (width(cand, sz) <= maxW || !lines[lines.length - 1]) lines[lines.length - 1] = cand;
+        else lines.push(w);
+      }
+      return lines;
+    };
+    for (let sz = r.two; sz >= r.min; sz--) {
+      const lines = wrap(sz);
+      if (lines.length <= (r.lines || 2) && lines.every((ln) => width(ln, sz) <= maxW)) return { size: sz, lines };
+    }
+    const lines = wrap(r.min), keep = (r.lines || 2) - 1;
+    const rest = lines.slice(keep).join(" ");
+    let last = rest;
+    while (last.length > 2 && width(last + "…", r.min) > maxW) last = last.slice(0, -1);
+    return { size: r.min, lines: [...lines.slice(0, keep), last + (last !== rest ? "…" : "")].filter(Boolean) };
+  }
+  fitName.font = (sz, weight) => `${weight} ${sz}px ${FONT}`;
+
   async function shareImageBlob(d) {
     try { await Promise.all(["400", "600", "800"].map((w) => document.fonts.load(`${w} 32px Archivo`))); } catch (e) { /* fall back to system fonts */ }
     const c = document.createElement("canvas");
@@ -851,13 +879,18 @@
       const x = M + i * (pw + 30);
       rrect(x, panelTop, pw, panelH, 22, IMG.panel);
       text(pan.title, x + 28, panelTop + 50, { size: 22, weight: 600, color: IMG.muted, caps: true, max: pw - 56 });
+      // Full party names, sized to the space: one line if it fits, otherwise two lines at a smaller size.
+      const rows = [{ top: panelTop + 76, h: 84, size: 44, two: 34, min: 18, weight: 800, lines: 3 },
+        { top: panelTop + 168, h: 58, size: 30, two: 24, min: 16, weight: 600 },
+        { top: panelTop + 230, h: 58, size: 30, two: 24, min: 16, weight: 600 }];
       pan.top.forEach((p, j) => {
-        const big = j === 0, y = panelTop + (big ? 120 : 120 + 30 + j * 58);
-        const size = big ? 46 : 32;
-        dot(x + 40, y - size * 0.33, big ? 14 : 11, p.color);
-        const pctW = text(p.pct, x + pw - 28, y, { size, weight: 600, align: "right" });
-        text(p.code, x + 66, y, { size, weight: big ? 800 : 600, max: pw - 66 - 28 - pctW - 20 });
-        if (big && p.name && p.name !== p.code) text(p.name, x + 66, y + 34, { size: 22, color: IMG.muted, max: pw - 94, min: 0.85 });
+        const r = rows[j], mid = r.top + r.h / 2;
+        dot(x + 40, mid, j === 0 ? 14 : 11, p.color);
+        const pctW = text(p.pct, x + pw - 28, mid + r.size * 0.35, { size: r.size, weight: 600, align: "right" });
+        const maxW = pw - 66 - 28 - pctW - 18;
+        const fit = fitName(p.name || p.code, maxW, r, (sz) => font(sz, r.weight));
+        const lh = fit.size * 1.12, y0 = mid - (fit.lines.length * lh) / 2 + fit.size * 0.86;
+        fit.lines.forEach((ln, k) => text(ln, x + 66, y0 + k * lh, { size: fit.size, weight: r.weight }));
       });
     });
 
